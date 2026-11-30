@@ -1,0 +1,109 @@
+{
+  "approved_independent_evidence_count": 0,
+  "biological_validation_claimed": false,
+  "clinical_profile_approved": false,
+  "core_frequency_descriptive_only": 0.8,
+  "disease_gene_answer_labels_read": false,
+  "evidence": {
+    "approved_independent_evidence_count": 0,
+    "independent_gene_or_locus_units_certified": false,
+    "legacy_retrace": {
+      "input_count": 1695,
+      "link_rows": 1734,
+      "output_count": 1695,
+      "removed_count": 0,
+      "unresolved_identifiers": 0
+    },
+    "legacy_symbol_replay": {
+      "input_count": 2270,
+      "original_lookup_supplied": true,
+      "output_count": 2270,
+      "removed_count": 0,
+      "unresolved_identifiers": 0
+    },
+    "study_grouping": {
+      "input_count": 2270,
+      "operation": "group_preserving_all_raw_record_ids",
+      "output_count": 19,
+      "removed_count": 0,
+      "unresolved_identifiers": 0
+    },
+    "symbol_resolution": {
+      "input_count": 3089,
+      "output_count": 2970,
+      "outside_frozen_ranking_rows": 1157,
+      "raw_input_records": 2270,
+      "removed_count": 119,
+      "resolved_unique_genes": 884,
+      "unresolved_identifiers": 119
+    }
+  },
+  "exploratory_overlap": {
+    "all_excluded_records_retained_in_candidate_table": true,
+    "input_count": 3089,
+    "output_count": 1969,
+    "removed_count": 1120,
+    "summary_group_rows": 16,
+    "unresolved_identifiers": 119
+  },
+  "graph_modified": false,
+  "module_count": 7,
+  "module_membership_modified": false,
+  "primary_ranking_modified": false,
+  "quarantined_external_evidence_read_after_prediction_freeze": true,
+  "raw_gwas": {
+    "input_count": 1188619,
+    "output_count": 2270,
+    "removed_count": 1186349,
+    "unresolved_identifiers": 0
+  },
+  "stability": {
+    "input_count": 490,
+    "output_count": 350,
+    "removed_count": 140,
+    "unresolved_identifiers": 0
+  },
+  "status": "prepared_pending_review_not_independent_validation",
+  "traits": {
+    "Coronary artery disease": {
+      "additional_current_genes_in_frozen_ranking": 30,
+      "current_resolved_gene_rows": 2831,
+      "current_resolved_unique_genes": 877,
+      "legacy_gene_rows": 1607,
+      "legacy_raw_coverage_reasons": {
+        "legacy_mapped_genes_outside_frozen_candidates": 184,
+        "no_mapped_gene_symbol_in_raw": 14,
+        "no_unambiguous_symbol_in_legacy_lookup": 429,
+        "retained_in_legacy": 1449
+      },
+      "legacy_retraced_raw_rows": 1449,
+      "legacy_unique_genes": 536,
+      "raw_association_rows": 2076,
+      "raw_publications": 16,
+      "raw_records_without_current_gene": 14,
+      "significant_current_genes_in_frozen_ranking": 454,
+      "significant_current_unique_genes": 681,
+      "unresolved_symbol_rows": 32
+    },
+    "Coronary atherosclerosis (PheCode 411.4)": {
+      "additional_current_genes_in_frozen_ranking": 4,
+      "current_resolved_gene_rows": 139,
+      "current_resolved_unique_genes": 91,
+      "legacy_gene_rows": 88,
+      "legacy_raw_coverage_reasons": {
+        "legacy_mapped_genes_outside_frozen_candidates": 12,
+        "no_mapped_gene_symbol_in_raw": 87,
+        "no_unambiguous_symbol_in_legacy_lookup": 16,
+        "retained_in_legacy": 79
+      },
+      "legacy_retraced_raw_rows": 79,
+      "legacy_unique_genes": 56,
+      "raw_association_rows": 194,
+      "raw_publications": 3,
+      "raw_records_without_current_gene": 87,
+      "significant_current_genes_in_frozen_ranking": 60,
+      "significant_current_unique_genes": 91,
+      "unresolved_symbol_rows": 87
+    }
+  }
+}

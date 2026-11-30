@@ -1,0 +1,46 @@
+{
+  "advancement_gate_passed": false,
+  "baseline_AP": 0.013384770471528553,
+  "bootstrap_difference_high": 0.009659103886284675,
+  "bootstrap_difference_low": -0.0001961154481997126,
+  "default_changed": false,
+  "module_retest_started": false,
+  "new_blind_validation": false,
+  "next_action": "stop_expression_reranking_keep_context_for_explanation",
+  "null": {
+    "available_genes": 16474,
+    "empirical_upper_p": 0.02,
+    "exchangeability": "degree_type_matched_available_genes_gene_dependencies_not_fully_modeled",
+    "null_draws": 199,
+    "observed_AP_difference": 0.001463380426294533
+  },
+  "parameter_search_performed": false,
+  "positive_hepatic_studies": 3,
+  "primary_AP": 0.014848150897823086,
+  "rules": [
+    {
+      "passed": true,
+      "rule": "primary_relative_AP_gain_at_least_5pct"
+    },
+    {
+      "passed": false,
+      "rule": "primary_bootstrap_difference_lower_above_zero"
+    },
+    {
+      "passed": true,
+      "rule": "primary_top500_hits_not_lower"
+    },
+    {
+      "passed": true,
+      "rule": "degree_matched_permutation_p_at_most_005"
+    },
+    {
+      "passed": false,
+      "rule": "primary_AP_above_mismatched_cell"
+    },
+    {
+      "passed": true,
+      "rule": "three_hepatic_studies_positive_median"
+    }
+  ]
+}

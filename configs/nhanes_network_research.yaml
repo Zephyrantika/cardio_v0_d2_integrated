@@ -1,0 +1,63 @@
+schema_version: 1
+run_id: nhanes_network_20261027_v1
+seed: 42
+parent_input: outputs/nhanes_feasibility/nhanes_2015_2018_20261027_v1
+measurements: data/processed/nhanes_feasibility/nhanes_2015_2018_20261027_v1/common_support_measurements.parquet
+participant_context: data/processed/nhanes_feasibility/nhanes_2015_2018_20261027_v1/participants_audit.parquet
+processed: data/processed/nhanes_network_research/nhanes_network_20261027_v1
+output: outputs/nhanes_network_research/nhanes_network_20261027_v1
+baseline_config: configs/cardio_simplified.yaml
+graph_parent: outputs/evidence_channels/channels_20261023/manifest.json
+baseline_ranking: outputs/cardio_fusion/fusion_20261027_v1/primary_ranking.parquet
+functional_parent: outputs/cardio_functional_validation/functional_20261027_v1
+functional_data: data/processed/cardio_functional_validation/functional_20261027_v1
+encoding:
+  reference_cycle: 2015-2016
+  comparison_cycle: 2017-2018
+  feature_order: [ldl_c, uric_acid, hs_crp]
+  hpo_candidates: ['HP:0003141', 'HP:0002149', 'HP:0011227']
+  value_column: value_2017_scale
+  fit_population: common_support_complete_measurements
+  weight: WTSAF2YR
+  cdf: weighted_midrank_at_observed_knots_linear_interpolation_outside_0_1
+  signal: max_0_2_times_cdf_minus_1
+  zero_at_or_below_reference_midrank_half: true
+  numerical_epsilon: 1.0e-12
+  clinical_threshold: false
+  clinical_HPO_assertion: false
+  refit_on_comparison_cycle: false
+  impute_missing_values: false
+network:
+  solver: existing_clamped_diffusion
+  partition: existing_weighted_Leiden
+  graph_changed: false
+  reference_parameters: inherit_baseline_config
+  additional_HPO_IC_weighting: false
+  zero_signal_HPO: leave_free_not_clamped_negative
+  no_active_signal: no_network_run
+  input_amplitude: preserve_raw_signals_and_sum_separately_L1_normalized_inside_existing_solver
+profiles:
+  grouping: cycle_by_three_bit_positive_signal_pattern
+  continuous: survey_weighted_mean_of_individual_L1_normalized_signal
+  equal: equal_weight_over_same_active_HPO
+  primary_pattern: '111'
+  minimum_primary_group_n: 30
+  representative_cases: reference_cycle_primary_pattern_max_relative_weight_each_feature_tie_lowest_SEQN
+  representative_count: 3
+stability:
+  scope: primary_pattern_both_cycles_both_encodings_only
+  settings: inherit_all_baseline_modes_repetitions_and_gates
+  extra_exact_leave_one_feature_out: true
+evaluation:
+  ranking_comparisons: within_cycle_continuous_vs_equal_and_same_encoding_cross_cycle
+  top_k: [20, 100, 500]
+  functional_recovery_scope: primary_pattern_four_rankings_plus_frozen_historical_fusion
+  functional_endpoints: [neutral_lipid_basal, LDL_rich, LDL_depleted]
+  global_k: [100]
+  measured_k: [100, 500]
+  multiplicity: BH_all_reported_45_enrichment_tests
+  status: previously_exposed_development_functional_material_not_new_blind_validation
+  disease_negative_labels: false
+  retune_by_outcomes: false
+  automatic_default_promotion: false
+  model_accuracy_improvement_established: false

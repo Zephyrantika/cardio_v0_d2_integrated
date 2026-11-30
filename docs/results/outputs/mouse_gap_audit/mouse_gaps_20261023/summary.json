@@ -1,0 +1,84 @@
+{
+  "all_reference_mouse_scores_recomputed_without_new_ranking": true,
+  "assertion_rejections": {
+    "incomplete_supplied_experimental_provenance": 4337,
+    "invalid_assertion_identifier": 1569,
+    "no_unique_one_to_one_ortholog": 2785,
+    "unverified_zero_statistical_p_value": 133
+  },
+  "global_gene_stages": {
+    "all_exported_assertions_rejected": 379,
+    "native_mp_evidence": 7113,
+    "no_assertion_in_frozen_positive_export": 9043,
+    "no_ortholog_in_frozen_protein_coding_snapshot": 177417,
+    "ortholog_not_accepted_one_to_one": 1
+  },
+  "interpretation": "coverage_source_diagnosis_not_new_accuracy_or_causality_evidence",
+  "missing_gene_evidence": {
+    "relations": 345,
+    "stages": {
+      "all_exported_assertions_rejected": 16,
+      "no_assertion_in_frozen_positive_export": 300,
+      "no_ortholog_in_frozen_protein_coding_snapshot": 29
+    },
+    "unique_genes": 243
+  },
+  "missing_gene_relations_with_sex_only_rejected_rows": 11,
+  "missing_query_match": {
+    "maximum_best_unfiltered_ic": 0.6908491058750348,
+    "relations": 49,
+    "stages": {
+      "only_overly_prevalent_shared_ancestors": 49
+    },
+    "unique_genes": 44
+  },
+  "policy": {
+    "absence": "absence_from_frozen_positive_export_not_proof_of_untested_gene_or_negative_result",
+    "catalogue_run": "cross_species_20261023",
+    "external_validation_read": false,
+    "fold_count": 5,
+    "maximum_prevalence": 0.5,
+    "minimum_diseases": 2,
+    "model_or_gate_modified": false,
+    "new_rankings_computed": false,
+    "parent_run": "channels_20261023",
+    "references": "frozen_development_answers_for_diagnostics_only_not_training"
+  },
+  "reference_diseases": 451,
+  "reference_relations": 569,
+  "reference_relations_nonzero_score_confirmed": true,
+  "reference_relations_with_native_mp": 224,
+  "reference_relations_with_nonzero_score": 175,
+  "reference_unique_genes": 417,
+  "sex_only_rejected_values": {
+    "no data": 241,
+    "not_considered": 3939
+  },
+  "source_counts": {
+    "assertion_decisions": {
+      "input_records": 62463,
+      "output_records": 53639,
+      "removed_records": 8824,
+      "unresolved_identifiers": 4354
+    },
+    "raw_assertions": {
+      "input_records": 62463,
+      "output_records": 62463,
+      "removed_records": 0,
+      "unresolved_identifiers": 0
+    },
+    "raw_orthologs": {
+      "input_records": 16537,
+      "output_records": 16537,
+      "removed_records": 0,
+      "unresolved_identifiers": 0
+    },
+    "reference_deduplication": {
+      "input_records": 688,
+      "output_records": 569,
+      "removed_records": 119,
+      "unresolved_identifiers": 0
+    }
+  },
+  "traced_pairs": 45861
+}

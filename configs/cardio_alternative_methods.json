@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "run_id": "alternative_methods_20261126_v1",
+  "seed": 20261126,
+  "plan": "docs/cardio_alternative_methods_plan_20261126.md",
+  "raw": "data/raw/cardio_alternative_methods/alternative_methods_20261126_v1",
+  "processed": "data/processed/cardio_alternative_methods/alternative_methods_20261126_v1",
+  "output": "outputs/cardio_alternative_methods/alternative_methods_20261126_v1",
+  "parent_manifest": "outputs/cardio_model_feasibility/model_feasibility_20261125_v1/completion_manifest.json",
+  "reference_manifest": "outputs/cardio_primary/primary_20261125_v1/acceptance/completion_manifest.json",
+  "c0_config": "configs/cardio_next_inference.json",
+  "current_entry": "configs/cardio_primary_ranking.json",
+  "branches": {
+    "regulatory": "scripts/run_cardio_regulatory_response.py",
+    "coessential": "scripts/run_cardio_coessential_trial.py",
+    "reliability": "scripts/run_cardio_effect_reliability.py"
+  },
+  "policy": {
+    "new_blind_validation": false,
+    "automatic_default_promotion": false,
+    "gpu_required": false,
+    "functional_unlabelled_is_negative": false,
+    "existing_raw_overwrite": false,
+    "branch_results_are_separate_endpoints": true
+  }
+}

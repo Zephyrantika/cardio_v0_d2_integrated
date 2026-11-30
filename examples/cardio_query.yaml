@@ -1,0 +1,18 @@
+# Synthetic interface example, NOT a real patient or curated disease case.
+# Use --engine rwr, or explicit --live-hiphive with an official local service.
+query_id: synthetic_interface_demo
+fold: 0
+phenotypes:
+  - id: HP:0001627
+    weight: 1.0
+    source: synthetic_interface_example
+  - id: HP:0001644
+    weight: 0.8
+    source: synthetic_interface_example
+clinical_measurements: []
+# Future deidentified input, schema only; DOES NOT affect predictions:
+# clinical_measurements:
+#   - feature: ldl_c
+#     value: 3.2
+#     unit: mmol/L
+#     source: approved_cohort

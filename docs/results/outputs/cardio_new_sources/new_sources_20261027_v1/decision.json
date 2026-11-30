@@ -1,0 +1,12 @@
+{
+  "clinical_efficacy_demonstrated": false,
+  "current_experimental_primary_ranking": "hiphive_pops_equal_RRF60",
+  "default_algorithm_replaced": false,
+  "hiPhive_retained": true,
+  "historical_default_entry_unification": "not_changed_in_this_evaluation",
+  "independent_CAD_truth_labels": 0,
+  "new_source_significant_enrichment_is_algorithm_superiority": false,
+  "outcomes_used_for_retuning": false,
+  "reason": "different_endpoints_or_same_study_contexts_no_independent_same_endpoint_training_holdout",
+  "supervised_few_sample_model_fitted": false
+}

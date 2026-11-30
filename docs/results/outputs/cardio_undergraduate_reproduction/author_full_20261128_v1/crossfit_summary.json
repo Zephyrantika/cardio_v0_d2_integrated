@@ -1,0 +1,9 @@
+{
+  "diseases": 434,
+  "heldout_base": 0.7215082659286596,
+  "heldout_refined": 0.8583860481561283,
+  "in_sample_base": 1.5231811945862326,
+  "in_sample_refined": 2.11518871215827,
+  "paired_p": 1.0604716694842345e-18,
+  "wins": 304
+}

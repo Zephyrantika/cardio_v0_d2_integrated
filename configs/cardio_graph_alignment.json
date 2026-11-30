@@ -1,0 +1,23 @@
+{
+  "run_id": "graph_alignment_20261124_v1",
+  "output": "outputs/cardio_graph_alignment/graph_alignment_20261124_v1",
+  "plan": "docs/cardio_graph_alignment_plan_20261124.md",
+  "children": [
+    {
+      "name": "expanded_donors",
+      "script": "scripts/run_cardio_expanded_donors.py",
+      "config": "configs/cardio_expanded_donors.json",
+      "manifest": "outputs/cardio_expanded_donors/expanded_donor_supervision_20261124_v1/completion_manifest.json"
+    },
+    {
+      "name": "affinity_modules",
+      "script": "scripts/run_cardio_affinity_modules.py",
+      "config": "configs/cardio_affinity_modules.json",
+      "manifest": "outputs/cardio_affinity_modules/affinity_modules_20261124_v1/completion_manifest.json"
+    }
+  ],
+  "required_reports": [
+    "CARDIO_GRAPH_ALIGNMENT_ENTRY.md",
+    "docs/cardio_graph_alignment_results_20261124.md"
+  ]
+}

@@ -1,0 +1,9 @@
+includes:
+  - clingen_validity_audit.yaml
+
+phenotype_gap_audit:
+  source_run_id: clingen_only_20261020_final
+  processed_dir: "${PHENOTYPE_NETWORK_PROCESSED_DIR:-data/processed}/phenotype_gaps"
+  outputs_dir: "${PHENOTYPE_NETWORK_OUTPUTS_DIR:-outputs}/phenotype_gaps"
+  hierarchy_transfer: forbidden
+  external_validation_policy: never_read

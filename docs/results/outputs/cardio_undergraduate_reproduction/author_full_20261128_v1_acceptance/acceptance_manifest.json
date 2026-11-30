@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "date": "2026-11-28",
+  "files": {
+    "outputs/cardio_undergraduate_reproduction/author_full_20261128_v1_acceptance/environment.json": "2af15662f165d335d8c7d01ac58d2d7f98088aec45a52830ce0544ad0e021ca3",
+    "outputs/cardio_undergraduate_reproduction/author_full_20261128_v1_acceptance/independent_results_verification.json": "723dd0c13886811f7e58920114c11dbc9198f38bd4e964a88e6f2653de3066c6",
+    "outputs/cardio_undergraduate_reproduction/author_full_20261128_v1_acceptance/input_manifest_crosscheck.json": "dfa52d8bb3a9da67197cdb4fa6f593a98ea1f7fcdcb2a57cbd38239f8b0369d5",
+    "outputs/cardio_undergraduate_reproduction/author_full_20261128_v1_acceptance/recomputed_baseline_verification.json": "124e3d5715b9490664c67272e6246abe048cd2b28110ad7cd64b412630a27a38",
+    "outputs/cardio_undergraduate_reproduction/author_full_20261128_v1_acceptance/recomputed_score_verification.json": "91273c0c1121b7c737928a597fdd3f8aead25ce1b8b4675a794b142087e2deb2",
+    "outputs/cardio_undergraduate_reproduction/author_full_20261128_v1_acceptance/tests.json": "3a2c7f30707649c46878dd2b52b4f15e1b8735260f63c68795460a96c3528144",
+    "outputs/cardio_undergraduate_reproduction/author_full_20261128_v1_acceptance/untruncated_baseline_quality.parquet": "94f1b229b3061e79f5fc0e1e31d984b2c4d64aaff129b4e08585cf24caea4570",
+    "docs/cardio_undergraduate_full_reproduction_results_20261128.md": "66eaeb2948887796da7275f92ae4a2e4a58cc10f6bbb26b1f1f9ae95e5d005a3",
+    "docs/cardio_undergraduate_reproduction_usage_20261128.md": "f3451793e85a24a4d100088ff3c55c135accf30d32516c9674cbdf151e11b752",
+    "outputs/cardio_undergraduate_reproduction/author_full_20261128_v1/completion_manifest.json": "193bf3bc39df33e1c538bbbebc54a33e96d6da3aaac6dfc88764da169db5ad02"
+  }
+}

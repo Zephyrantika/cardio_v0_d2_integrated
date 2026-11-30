@@ -1,0 +1,42 @@
+{
+  "best_prediction": {
+    "arm": "expression32_L2",
+    "balanced_accuracy": 0.35866483579733266,
+    "macro_f1": 0.3445175964333201,
+    "multiclass_log_loss": 1.2728580951959565,
+    "n": 391,
+    "ordinal_mae": 1.0997442455242967,
+    "recall_class0": 0.6323529411764706,
+    "recall_class1": 0.16326530612244897,
+    "recall_class2": 0.05,
+    "recall_class3": 0.589041095890411
+  },
+  "external_review": {
+    "cohort_q_pass": 57,
+    "cohort_tests": 295,
+    "cross_cohort_same_direction_both_q_pass": 0,
+    "functional_q_pass": 3,
+    "functional_tests": 165,
+    "module_membership_selected_using_outcomes": false,
+    "scope": "all_existing_outcomes_previously_exposed_no_new_holdout",
+    "status": "complete"
+  },
+  "full_tests": "1073 passed, 1 warning in 128.68s (0:02:08)",
+  "invalid_DOMINO_versions": [
+    "original_numpy2",
+    "compat_v2_integer_index"
+  ],
+  "prediction_uncertainty": {
+    "arm": "expression32_L2",
+    "ci_high": 0.07586588145532182,
+    "ci_low": -0.011058751411523514,
+    "difference": 0.029469630317880635,
+    "reference": "age_sex_L2",
+    "scope": "paired_stratified_OOF_descriptive_not_external_superiority_test"
+  },
+  "release_id": "targeted_optimization_20261031_v1",
+  "scientific_defaults_replaced": false,
+  "scope": "exposed_public_development_not_new_independent_validation",
+  "status": "complete",
+  "valid_DOMINO_version": "compat_v3"
+}

@@ -1,0 +1,16 @@
+schema_version: 1
+# Stores are relative to --data-root. Each must be independently computed.
+# Missing stores produce a not_ready/partial audit, never reused default scores.
+sources:
+  all:
+    store: data/processed/v1/hiphive/default
+    prioritiser_params: ""
+  human_only:
+    store: data/processed/v1/hiphive/human_only
+    prioritiser_params: human
+  no_human:
+    store: data/processed/v1/hiphive/no_human
+    prioritiser_params: mouse,fish,ppi
+  no_ppi:
+    store: data/processed/v1/hiphive/no_ppi
+    prioritiser_params: human,mouse,fish

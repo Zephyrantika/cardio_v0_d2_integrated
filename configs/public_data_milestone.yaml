@@ -1,0 +1,23 @@
+schema_version: 1
+ranking_run: mgi_ranking_20261024
+channels_run: channels_20261023
+candidate_run: candidate_scope_20261023
+catalogue_run: cross_species_20261023
+scope_run: scope_20261022_final
+reactome_run: reactome_v97_complete_20261023_final
+mgi_run: mgi_evidence_20261023
+case_run: coronary_case_20261022_final
+mechanism_run: mechanism_case_20261024
+validation_run: mechanism_review_20261024_verified
+seed: 42
+bootstrap_iterations: 2000
+case_fold: 0
+arms:
+  - human_rwr
+  - human_mouse_fusion
+  - direct_hpo
+  - direct_rwr_mix
+  - direct_dual_mix
+direct_policy: same_query_seed_times_row_normalized_hpo_gene
+mix_policy: equal_L1_active_channels_no_tuning
+evaluation: reused_development_folds_not_independent_validation

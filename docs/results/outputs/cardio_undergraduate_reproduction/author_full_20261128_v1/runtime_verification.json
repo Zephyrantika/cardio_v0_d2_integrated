@@ -1,0 +1,53 @@
+{
+  "amendments": {
+    "scripts/run_cardio_undergraduate_reproduction.py": {
+      "affected_worker_folds": [
+        2,
+        3,
+        4
+      ],
+      "author_scores_or_parameters_changed": false,
+      "cache_amendment_reason": "The 100-draw score cache was evicted by intervening stability computations. Increase the exact-content LRU from 3 to 8 GiB for later workers after checking available 32 GiB RAM. This changes resource use only, with at most two workers.",
+      "completed_fold_guard_reason": "Return before any work for an existing complete fold, preserving its original counters and convergence audit when users rerun the entrypoint. No active scientific worker was changed by this final guard.",
+      "current_sha256": "4966e4b506232bfd84b108bf484cdf4bffc0fac1f98100daf9a55e1961ca6132",
+      "current_version_rwr_memory_cache_gib": 8,
+      "current_version_worker_folds": [],
+      "date": "2026-11-28",
+      "initial_frozen_receipt_preserved": true,
+      "intermediate_versions": [
+        {
+          "rwr_memory_cache_gib": 3,
+          "sha256": "fda04970874ee96a0486d3f14c402bb971203700479ab8e1e4a7ffea2e35bd1f",
+          "snapshot": "outputs/cardio_undergraduate_reproduction/author_full_20261128_v1/provenance/run_cardio_undergraduate_reproduction_convergence_audit.py",
+          "worker_folds": [
+            2
+          ]
+        },
+        {
+          "rwr_memory_cache_gib": 8,
+          "sha256": "c6c84d32a5d9ea48e782a2f2e1b6dbcfcdd621de2dfec2d5f38786857b1d223b",
+          "snapshot": "outputs/cardio_undergraduate_reproduction/author_full_20261128_v1/provenance/run_cardio_undergraduate_reproduction_large_cache.py",
+          "worker_folds": []
+        },
+        {
+          "rwr_memory_cache_gib": 8,
+          "sha256": "1ad9f85a14cdd8d2f24757f0bbad62298246a105056132429ccde1cbeb650583",
+          "snapshot": "outputs/cardio_undergraduate_reproduction/author_full_20261128_v1/provenance/run_cardio_undergraduate_reproduction_frozen_resume.py",
+          "worker_folds": [
+            3,
+            4
+          ]
+        }
+      ],
+      "original_sha256": "9edbd8ef5f65a2d274807837ce0644c0fba1534b1c984d2cc4db7b97acfb5956",
+      "original_snapshot": "outputs/cardio_undergraduate_reproduction/author_full_20261128_v1/provenance/run_cardio_undergraduate_reproduction_initial.py",
+      "reason": "Author graph.yaml uses max_iterations=500 for stored rankings, but module scripts use the run_rwr default of 200 without checking convergence. Keep the original 200-iteration result and audit the false convergence flags instead of aborting faithful reproduction.",
+      "resume_amendment_reason": "Preserve the initial inputs_frozen.json on resumed execution and verify declared runner amendments; avoid overwriting provenance when users rerun the entrypoint.",
+      "scientific_inputs_changed": false
+    }
+  },
+  "platform": "Windows-10-10.0.26200-SP0",
+  "python": "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:27:10) [MSC v.1944 64 bit (AMD64)]",
+  "scientific_source_modified": false,
+  "verified_files": 129
+}

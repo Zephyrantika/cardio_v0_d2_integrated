@@ -1,0 +1,5 @@
+# Source-only comparison; no fusion/gate/candidate tuning from development labels.
+project_root: ..
+mgi_ranking:
+  parent_run: channels_20261023
+  mgi_run: mgi_evidence_20261023

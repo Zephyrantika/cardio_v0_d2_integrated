@@ -1,0 +1,61 @@
+{
+  "default_replaced": false,
+  "extraction": {
+    "checkpoint_id": "v1plus-stage1-epoch17-update126055",
+    "device": "cuda",
+    "dimensions": 768,
+    "encoder_frozen": true,
+    "endpoint_labels_used_in_extraction": false,
+    "minimum_coverage": 0.9752666099233965,
+    "peak_allocated_GPU_MiB": 1817.10400390625,
+    "precision": "fp32",
+    "samples": 391,
+    "seconds_this_invocation": 611.7179999999935,
+    "status": "complete",
+    "torch": "2.9.1+cu128"
+  },
+  "full_tests": "1068 passed, 1 warning in 140.13s (0:02:20)",
+  "new_arms": [
+    {
+      "balanced_accuracy": 0.31730750519385836,
+      "features": "bulkformer",
+      "head": "HistGradientBoosting_fixed",
+      "macro_f1": 0.29489687055476527,
+      "multiclass_log_loss": 1.5483596765836911,
+      "n": 391,
+      "ordinal_mae": 1.2122762148337596
+    },
+    {
+      "balanced_accuracy": 0.2888062416747521,
+      "features": "bulkformer",
+      "head": "L2_logistic_C1",
+      "macro_f1": 0.28246482464824646,
+      "multiclass_log_loss": 1.9786437896235487,
+      "n": 391,
+      "ordinal_mae": 1.2941176470588236
+    },
+    {
+      "balanced_accuracy": 0.32586914902947484,
+      "features": "bulkformer_plus_modules",
+      "head": "HistGradientBoosting_fixed",
+      "macro_f1": 0.30211863644760956,
+      "multiclass_log_loss": 1.5527471870944258,
+      "n": 391,
+      "ordinal_mae": 1.1892583120204603
+    },
+    {
+      "balanced_accuracy": 0.2786931210840501,
+      "features": "bulkformer_plus_modules",
+      "head": "L2_logistic_C1",
+      "macro_f1": 0.2718434106414716,
+      "multiclass_log_loss": 1.978091926531154,
+      "n": 391,
+      "ordinal_mae": 1.3145780051150895
+    }
+  ],
+  "previous_sealed_release_unchanged": true,
+  "private_data_uploaded": false,
+  "release_id": "bulkformer_recovery_20261031_v1",
+  "scope": "same_registered_development_folds_not_untouched_test",
+  "status": "complete"
+}

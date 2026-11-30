@@ -1,0 +1,7 @@
+{
+  "reason": "metadata_only_inspection_shows_most_target_batches_have_1_to_3_cells; pseudobulk_log_plus1_may_depend_on_depth",
+  "count_expression_outcomes_not_seen": true,
+  "primary_protocol_unchanged": true,
+  "sensitivity": "log2_CPMplus1_each_cell_then_mean_by_target_gemgroup; equal_batch_contrasts_to_all_same_batch_controls; use_full_9624_feature_denominator_before_mapping",
+  "interpretation": "sensitivity_to_summary_method_not_independent_replication; no_p_values_no_gate_override"
+}

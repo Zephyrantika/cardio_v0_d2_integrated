@@ -1,0 +1,70 @@
+{
+  "cleaning": {
+    "all_failed_checks": {
+      "incomplete_genotype_provenance": 0,
+      "invalid_genotype_identifier": 0,
+      "invalid_mouse_marker_identifier": 0,
+      "invalid_mp_identifier": 0,
+      "invalid_or_missing_allele_identifier": 0,
+      "missing_or_invalid_pubmed_reference": 64142,
+      "multiple_gene_genotype": 2,
+      "no_frozen_one_to_one_ortholog": 23190,
+      "normal_or_root_phenotype_not_positive": 3245,
+      "outside_fixed_candidate_pool": 0,
+      "unresolved_mp_identifier": 0,
+      "wild_type_genotype": 0
+    },
+    "connected_genes": 9187,
+    "disease_labels_read": false,
+    "duplicate_edge_records": 42996,
+    "edge_weight": "binary_not_assertion_or_paper_count",
+    "input_records": 283483,
+    "mp_terms": 10551,
+    "multi_gene_attribution": "reject_not_split",
+    "output_records": 201646,
+    "output_unique_edges": 158650,
+    "removal_reasons": {
+      "missing_or_invalid_pubmed_reference": 64142,
+      "multiple_gene_genotype": 2,
+      "no_frozen_one_to_one_ortholog": 15010,
+      "normal_or_root_phenotype_not_positive": 2683
+    },
+    "removed_records": 81837,
+    "replaced_mp_records": 0,
+    "unresolved_identifiers": 23190
+  },
+  "comparison": {
+    "added_edges": 157512,
+    "baseline_connected_genes": 7113,
+    "baseline_edges": 37255,
+    "baseline_edges_removed": 0,
+    "baseline_mp_terms": 598,
+    "candidate_genes": 65692,
+    "genes_with_added_terms": 9185,
+    "mgi_connected_genes": 9187,
+    "mgi_edges": 158650,
+    "mgi_mp_terms": 10551,
+    "newly_covered_genes": 5323,
+    "overlapping_edges": 1138,
+    "remaining_zero_evidence_genes": 53256,
+    "union_connected_genes": 12436,
+    "union_edges": 194767,
+    "union_mp_terms": 10584,
+    "unresolved_identifiers": 0
+  },
+  "default_modified": false,
+  "distinct_retained_genotypes": 29273,
+  "evaluation_labels_read": false,
+  "external_validation_read": false,
+  "gate_passed": true,
+  "impc_policy_changed": false,
+  "independent_validation": false,
+  "ranking_computed": false,
+  "source": {
+    "input_records": 283483,
+    "output_records": 283483,
+    "removed_records": 0,
+    "unresolved_identifiers": 0
+  },
+  "status": "coverage_ready_not_ranked"
+}

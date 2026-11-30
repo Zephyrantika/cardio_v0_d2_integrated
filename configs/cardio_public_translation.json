@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "run_id": "public_translation_20261027_v1",
+  "seed": 42,
+  "output": "outputs/cardio_public_translation/public_translation_20261027_v1",
+  "raw": "data/raw/cardio_public_translation/public_translation_20261027_v1",
+  "processed": "data/processed/cardio_public_translation/public_translation_20261027_v1",
+  "parent_config": "configs/cardio_new_sources.yaml",
+  "parent_cards": "data/processed/cardio_source_repair/source_repair_cycle_20261027_v1/candidate_evidence_cards.parquet",
+  "reference_knots": "data/processed/nhanes_network_research/nhanes_network_20261027_v1/reference_knots.parquet",
+  "module": {"branch": "lipid", "module_id": "M006", "all_members": true, "selected_development_hits": ["147007", "51606", "23335"]},
+  "studies": [
+    {"key": "hamilton2023", "pmcid": "PMC10203276", "role": "hepatic_LDL_uptake_selected_library_universe_required"},
+    {"key": "lucero2022", "pmcid": "PMC8953622", "doi": "10.1016/j.jlr.2021.100160", "role": "hepatic_LDL_uptake_genomewide"},
+    {"key": "kraehling2016", "pmcid": "PMC5121336", "doi": "10.1038/ncomms13516", "role": "endothelial_context_generalization_not_hepatic_replication"}
+  ],
+  "evaluation": {
+    "top_k_measured": [100, 500],
+    "directions": ["KO_decreases_uptake", "KO_increases_uptake"],
+    "module_continuous_test": "one_sided_Mann_Whitney_module_vs_other_measured_genes_both_directions",
+    "binary_hit_rule": "only_explicit_author_primary_screen_thresholds_frozen_before_outcomes",
+    "module_binary_test": "hypergeometric_measured_universe",
+    "rank_binary_test": "hypergeometric_top_measured_100_and_500",
+    "multiplicity": "BH_joint_all_reported_new_endpoint_direction_module_and_ranking_tests",
+    "unmeasured_as_negative": false,
+    "outcome_retuning": false,
+    "model_promotion": false,
+    "clinical_validation": false
+  }
+}

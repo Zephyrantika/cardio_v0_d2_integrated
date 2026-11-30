@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "run_id": "perturbation_transcriptome_20261106_v1",
+  "seed": 20261106,
+  "parent": "outputs/cardio_hepatic_gapfill/hepatic_gapfill_20261106_v1",
+  "candidates": "outputs/cardio_hepatic_gapfill/hepatic_gapfill_20261106_v1/candidate_cards.csv",
+  "catalog": "data/processed/candidate_scope/candidate_scope_20261023/candidates.parquet",
+  "reactome": "data/processed/reactome_snapshot/reactome_v97_complete_20261023_final",
+  "priority_genes": ["PLTP", "LIPG", "SORT1", "PSRC1"],
+  "pathways": ["R-HSA-191273", "R-HSA-1655829", "R-HSA-8964038", "R-HSA-8856828"],
+  "rules": {
+    "first_priority": "existing_four_candidates_in_human_hepatic_context",
+    "fallback_scope": "existing_lipid_candidates_with_explicitly_matched_context_and_perturbation",
+    "accept": "full_assayed_gene_matrix_not_DEG_only_with_sample_design_control_and_repeats",
+    "allow_microarray": "retain_platform_and_probe_mapping_audit_no_RNAseq_claim",
+    "nonhuman_or_nonhepatic": "separate_context_support_no_hepatic_chain_upgrade",
+    "exclude": ["reporter_RNA_as_endogenous_expression", "observational_expression_as_gene_perturbation", "inferred_L1000_as_measured_full_transcriptome", "drug_as_gene_specific_knockout"],
+    "outcomes_already_exposed": true,
+    "new_blind_validation": false,
+    "fixed_programs_target_excluded": true,
+    "no_outcome_based_model_tuning": true,
+    "old_phenotype_gate_preserved": true,
+    "private_gateway": "docs/cardio_cohort_gateway.md"
+  }
+}

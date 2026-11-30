@@ -1,0 +1,17 @@
+{
+  "seed": 999,
+  "variants": [
+    {
+      "A": 84,
+      "diseases": 419,
+      "fraction_A": 0.20047732696897375,
+      "variant": "baseline"
+    },
+    {
+      "A": 208,
+      "diseases": 419,
+      "fraction_A": 0.4964200477326969,
+      "variant": "r1"
+    }
+  ]
+}

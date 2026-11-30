@@ -1,0 +1,11 @@
+{
+  "default_changed": false,
+  "fusion_eligible": false,
+  "fusion_run": false,
+  "new_independent_studies": 0,
+  "next_action": "retain_C0_qualify_condition_matched_complete_functional_study",
+  "parameter_search": false,
+  "reason": "strict_compatible_core_training_absent",
+  "strict_available_for_both_core_studies": false,
+  "strict_cross_study_pairs": 0
+}

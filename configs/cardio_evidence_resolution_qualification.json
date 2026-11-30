@@ -1,0 +1,33 @@
+{
+  "run_id": "evidence_resolution_qualification_20261124_v1",
+  "seed": 20261124,
+  "processed": "data/processed/cardio_evidence_resolution/evidence_resolution_20261124_v1/qualification",
+  "output": "outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/qualification",
+  "plan": "docs/cardio_evidence_resolution_plan_20261124.md",
+  "protocol": "docs/cardio_evidence_resolution_protocol_20261124.md",
+  "reference": "data/processed/cardio_expanded_donors/expanded_donor_supervision_20261124_v1",
+  "shared": "data/processed/cardio_broad_evidence/broad_evidence_20261124_v1/pretraining",
+  "mondo": "data/raw/mondo/mondo-2026-07-06.obo",
+  "hpo_edges": "data/processed/hpo_edges.parquet",
+  "graph": "data/graphs/evidence_channels/channels_20261023/fold_0/human_complete",
+  "feature_reference": "data/processed/cardio_node_calibrated_modules/node_calibrated_20261124_v1/semantic_family_audit.parquet",
+  "queries": [
+    {"name":"lipid","hpo_ids":["HP:0003141"],"weights":[1.0]},
+    {"name":"urate","hpo_ids":["HP:0002149"],"weights":[1.0]},
+    {"name":"inflammation","hpo_ids":["HP:0011227"],"weights":[1.0]},
+    {"name":"lipid_inflammation","hpo_ids":["HP:0003141","HP:0011227"],"weights":[0.5,0.5]}
+  ],
+  "sources": [
+    {"name":"Orphadata_DG","kind":"gene","path":"data/processed/orphadata/orphadata_20261020/gene_decisions.parquet","qualification":"existing_eligible_assessed_germline_disease_causing"},
+    {"name":"Orphadata_HPO","kind":"phenotype","path":"data/processed/orphadata/orphadata_20261020/phenotype_decisions.parquet","qualification":"existing_eligible_positive_nonconflicting_annotation"},
+    {"name":"ClinGen","kind":"gene","path":"data/processed/gene_validity/clingen_only_20261020/assertion_decisions.parquet","qualification":"existing_eligible_definitive_strong_moderate_resolved_MOI_nonadverse"},
+    {"name":"G2P_cardiac","kind":"gene","path":"data/processed/g2p/g2p_cardiac_20261020/assertion_decisions.parquet","qualification":"existing_eligible_strong_definitive_nonadverse"},
+    {"name":"G2P_cardiac_HPO","kind":"phenotype","path":"data/processed/g2p/g2p_cardiac_20261020/phenotype_decisions.parquet","qualification":"existing_eligible_parent_qualified_positive_annotation"},
+    {"name":"HiPhive_DG","kind":"gene","path":"data/processed/hiphive_knowledge/hiphive_knowledge_20261020/gene_decisions.parquet","qualification":"existing_eligible_verifiable_positive_nonadverse_disease_relation"},
+    {"name":"HiPhive_HPO","kind":"phenotype","path":"data/processed/hiphive_knowledge/hiphive_knowledge_20261020/phenotype_decisions.parquet","qualification":"existing_eligible_positive_parent_corroborated_annotation"}
+  ],
+  "mouse": "data/processed/mouse_data_repair/format_v1/mouse_edges.parquet",
+  "functional_sources": "data/processed/cardio_seed_recovery/seed_recovery_20261121_v1/functional_source_records.parquet",
+  "pool": {"root":"HP:0001939","fine_anchor_depth":2,"counts":{"calibration":128,"development":16,"evaluation":999},"sampling":"fixed_role_population_with_replacement_unique_and_effective_support_reported","maximum_component_sd":2.0,"minimum_fraction_within":0.95,"maximum_median_distance":2.5},
+  "policy": {"development_labels_unchanged":true,"new_source_is_new_to_shared_not_new_biological_discovery":true,"source_specific_background_qualification_not_mendelian_relabelling":true,"new_sources_require_all_source_mondo_closure":true,"forbidden_training_sources":["GO","BioGRID","GTEx"],"default_changed":false,"independent_validation_added":0}
+}

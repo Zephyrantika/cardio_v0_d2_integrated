@@ -1,0 +1,94 @@
+{
+  "catalogue": {
+    "included_type_counts": {
+      "ncRNA": 22747,
+      "other": 846,
+      "protein-coding": 20575,
+      "pseudo": 17512,
+      "rRNA": 781,
+      "scRNA": 4,
+      "snRNA": 175,
+      "snoRNA": 1200,
+      "tRNA": 655,
+      "unknown": 1197
+    },
+    "input_records": 193953,
+    "output_records": 65692,
+    "protein_coding_candidates": 20575,
+    "removed_records": 128261,
+    "unresolved_identifiers": 0
+  },
+  "default_modified": false,
+  "evaluation_labels_read": false,
+  "external_validation_read": false,
+  "gate_passed": true,
+  "historical_candidate_scope_changed": true,
+  "historical_results_reusable_as_matched_control": false,
+  "identity_gate_passed": true,
+  "labels_read": false,
+  "legacy": {
+    "canonical_unique_candidates": 16403,
+    "collapsed_duplicate_records": 1,
+    "decision_counts": {
+      "excluded_confirmed_nonhuman": 202,
+      "included_current_human_gene": 16402,
+      "included_unique_history_replacement": 2
+    },
+    "input_records": 16606,
+    "nonhuman_taxon_counts": {
+      "10243": 1,
+      "10245": 1,
+      "10280": 1,
+      "10298": 1,
+      "10359": 130,
+      "1048245": 34,
+      "11676": 8,
+      "1194168": 1,
+      "12336": 1,
+      "198214": 2,
+      "211044": 1,
+      "212717": 1,
+      "227984": 1,
+      "237561": 2,
+      "261594": 3,
+      "2697049": 9,
+      "333761": 1,
+      "37296": 1,
+      "99287": 3
+    },
+    "output_records": 16404,
+    "removed_records": 202,
+    "unresolved_identifiers": 0
+  },
+  "metadata": {
+    "input_records": 202,
+    "output_records": 202,
+    "removed_records": 0,
+    "unresolved_identifiers": 0
+  },
+  "mouse": {
+    "input_genes": 7113,
+    "input_records": 37255,
+    "output_records": 37255,
+    "removed_records": 0,
+    "retained_genes": 7113,
+    "unresolved_identifiers": 0
+  },
+  "new_candidates": 49289,
+  "ranking_computed": false,
+  "reactome_full_source_certified": false,
+  "reactome_malformed_source_requires_review": true,
+  "reactome_trace": {
+    "human_pathway_label_records": 1599,
+    "input_records": 534483,
+    "legacy_processed_records": 936,
+    "malformed_records": 1,
+    "malformed_requested_records": 0,
+    "output_records": 1634,
+    "outside_requested_scope_records": 532848,
+    "removed_records": 532849,
+    "requested_identifiers": 202,
+    "unresolved_identifiers": 0
+  },
+  "status": "entity_scope_passed_not_ranked"
+}

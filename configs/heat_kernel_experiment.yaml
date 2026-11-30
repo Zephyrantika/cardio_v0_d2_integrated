@@ -1,0 +1,11 @@
+includes:
+  - background_expansion.yaml
+
+heat_kernel_experiment:
+  outputs_dir: "${PHENOTYPE_NETWORK_OUTPUTS_DIR:-outputs}/heat_kernel_experiment"
+  diffusion_times: [1.0, 2.0, 4.0, 8.0, 16.0]
+  rwr_alphas: [0.1, 0.2, 0.3, 0.5, 0.7]
+  selection_metric: mrr
+  selection_tie_break: smaller_parameter
+  batch_size: 16
+  bootstrap_iterations: 2000

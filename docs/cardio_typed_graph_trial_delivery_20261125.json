@@ -1,0 +1,23 @@
+{
+  "run_id": "typed_graph_trial_20261125_v1",
+  "status": "complete_and_verified",
+  "manifest": "outputs/cardio_typed_graph_trial/typed_graph_trial_20261125_v1/completion_manifest.json",
+  "manifest_sha256": "168c39c023f3ca00935500dc64f735778e191886ae4fbdb402daa598c9c66254",
+  "inputs": 2645,
+  "outputs": 1562,
+  "verification_working_directory": "C:/Users/ChenMingJun",
+  "verification_entry": "scripts/run_cardio_typed_graph_trial_compatible.py --stage verify",
+  "verification_exit_code": 0,
+  "verification_was_read_only": true,
+  "full_pytest_passed": 1652,
+  "new_synthetic_tests": 31,
+  "all_3235_baseline_metric_checks_exact": true,
+  "independent_pilots_exact": 4,
+  "maximum_boundary_error": 0,
+  "maximum_fixed_point_residual": 6.99834894896112e-11,
+  "input_freeze_sha256": "5e86160fb6e47fab146c794e119f4b93fc9b3a2bb446765e2536a430edd8d170",
+  "default_changed": false,
+  "linux_execution_verified": false,
+  "new_archive_created": false,
+  "written_after_sealing": true
+}

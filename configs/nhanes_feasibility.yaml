@@ -1,0 +1,34 @@
+schema_version: 1
+run_id: nhanes_2015_2018_20261027_v1
+raw: data/raw/nhanes_feasibility/nhanes_2015_2018_20261027_v1
+processed: data/processed/nhanes_feasibility/nhanes_2015_2018_20261027_v1
+output: outputs/nhanes_feasibility/nhanes_2015_2018_20261027_v1
+cycles:
+  - {year: 2015, suffix: I, label: 2015-2016, role: development_input_audit}
+  - {year: 2017, suffix: J, label: 2017-2018, role: cross_cycle_feasibility_not_blind_model_test}
+components: [DEMO, TRIGLY, BIOPRO, HSCRP, FASTQX, BPQ, MCQ, BMX]
+population:
+  minimum_age: 20
+  examined_status: 2
+  exclude_known_pregnancy: true
+  pregnancy_unknown_is_nonpregnant: false
+  require_positive_fasting_weight: true
+  impute_missing_laboratory_values: false
+features:
+  ldl_c: {variable: LBDLDL, si_variable: LBDLDLSI, unit: mg/dL, si_unit: mmol/L, hpo_id: 'HP:0003141', measurement: calculated_Friedewald_common_to_both_cycles}
+  uric_acid: {variable: LBXSUA, si_variable: LBDSUASI, unit: mg/dL, si_unit: umol/L, hpo_id: 'HP:0002149', measurement: serum_uricase}
+  hs_crp: {variable: LBXHSCRP, unit: mg/L, hpo_id: 'HP:0011227', measurement: high_sensitivity_CRP}
+analysis:
+  primary_scope: descriptive_feasibility_no_disease_prediction_or_network_fit
+  primary_weight: WTSAF2YR
+  combined_weight: WTSAF2YR_divided_by_2_descriptive_two_equal_length_cycles_only
+  preserve_survey_design: [SDMVSTRA, SDMVPSU]
+  laboratory_scale: retain_raw_and_add_official_2017_instrument_scale
+  hs_crp_2015_forward: {slope: 0.8695, intercept: 0.2954, maximum_supported_input_mg_L: 23}
+  hs_crp_above_bridge_range: retain_original_exclude_from_harmonized_summary
+  uric_acid_adjustment: require_official_BIOPRO_J_bridging_table_before_any_transformation
+  below_detection_limit: preserve_CDC_fill_value_and_comment_flag
+  survey_weighted_CI: not_computed_in_descriptive_feasibility_audit
+  disease_history_role: separate_self_reported_context_not_input_or_confirmed_CAD_truth
+  graph_or_primary_ranking_changed: false
+  clinical_calibration_approved: false

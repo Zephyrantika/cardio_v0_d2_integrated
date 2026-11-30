@@ -1,0 +1,13 @@
+{
+  "both_gate_modules": 0,
+  "candidate_modules": 63,
+  "default_changed": false,
+  "draft_complete": false,
+  "independent_studies_added": 0,
+  "matching_all_qualified": false,
+  "posthoc_readout_only": true,
+  "scores_exact": true,
+  "stable_modules": 19,
+  "stop_parameter_search": true,
+  "trajectory_exact": true
+}

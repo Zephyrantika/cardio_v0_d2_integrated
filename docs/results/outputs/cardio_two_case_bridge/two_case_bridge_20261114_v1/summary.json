@@ -1,0 +1,65 @@
+{
+  "counts": {
+    "dhcr24_card": {
+      "input_count": 1,
+      "output_count": 1,
+      "removed_count": 0,
+      "unresolved_identifiers": 0
+    },
+    "dhcr24_effects": {
+      "input_count": 54864,
+      "output_count": 1,
+      "removed_count": 54863,
+      "unresolved_identifiers": 0
+    },
+    "dhcr24_programs": {
+      "input_count": 12,
+      "output_count": 4,
+      "removed_count": 8,
+      "unresolved_identifiers": 0
+    },
+    "dhcr24_samples": {
+      "input_count": 15,
+      "output_count": 3,
+      "removed_count": 12,
+      "unresolved_identifiers": 0
+    },
+    "dhcr24_uptake": {
+      "input_count": 9,
+      "output_count": 9,
+      "removed_count": 0,
+      "unresolved_identifiers": 0
+    },
+    "hmgcr_card": {
+      "input_count": 14,
+      "output_count": 1,
+      "removed_count": 13,
+      "unresolved_identifiers": 0
+    },
+    "hmgcr_uptake": {
+      "input_count": 52,
+      "output_count": 13,
+      "removed_count": 39,
+      "unresolved_identifiers": 0
+    }
+  },
+  "dhcr24": {
+    "direct_wells": 3,
+    "own_gene_delta_log2": -3.2224000000000004,
+    "programs": 4,
+    "uptake_conditions": 9,
+    "uptake_studies": 5
+  },
+  "hmgcr": {
+    "detected_studies": [
+      "Goedeke2021"
+    ],
+    "lipid_l2g": 0.8242135643959045,
+    "uptake_conditions": 13,
+    "uptake_studies": 5
+  },
+  "new_complete_mechanisms": 0,
+  "new_independent_validations": 0,
+  "ranking_or_graph_modified": false,
+  "status": "postfreeze_exploratory_bridge_not_validation"
+}

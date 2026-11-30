@@ -1,0 +1,18 @@
+{
+  "source_summary": "docs/cardio_teacher_progress_20261027.md",
+  "source_sha256": "cc32921a762e2a409bf8bf6b72d593230c26c66ca6bb8dce1c5125e1cae01224",
+  "documents": [
+    {
+      "path": "D:\\projects\\phenotype-network-v0\\docs\\教师汇报_20261027\\01_心血管项目完整口头汇报稿.docx",
+      "bytes": 44068,
+      "sha256": "d4a1dfb4201ce75f7c9a36b785e19343ef9a07d39c075ac3443514e1247599fd"
+    },
+    {
+      "path": "D:\\projects\\phenotype-network-v0\\docs\\教师汇报_20261027\\02_心血管项目教师展示材料.docx",
+      "bytes": 46472,
+      "sha256": "41fa9efaada3379d2c7ca79b47cc8cdab7629d15c564c02b05372b0aee86e446"
+    }
+  ],
+  "new_model_training": false,
+  "historical_results_modified": false
+}

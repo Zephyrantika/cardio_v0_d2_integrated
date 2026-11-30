@@ -1,0 +1,277 @@
+{
+  "arms": {
+    "cohort_legacy": {
+      "annotated_candidate_genes": 236,
+      "direct_query_edges": 3,
+      "direct_query_genes": 3,
+      "distinct_module_genes": 299,
+      "effective_module_stability_runs": [
+        50
+      ],
+      "gene_pathway_edges": 52894,
+      "graph_nodes": 38233,
+      "graph_pathways": 1791,
+      "graph_transformations": {
+        "hpo_edges": {
+          "duplicate_records": 0,
+          "input_count": 24378,
+          "output_count": 24378,
+          "removed_count": 0,
+          "unresolved_identifiers": 0
+        },
+        "pathway_hierarchy": {
+          "duplicate_records": 0,
+          "input_count": 1678,
+          "output_count": 1678,
+          "removed_count": 0,
+          "unresolved_identifiers": 0
+        },
+        "reactome_gene_pathway": {
+          "duplicate_records": 0,
+          "input_count": 52894,
+          "output_count": 52894,
+          "removed_count": 0,
+          "unresolved_identifiers": 0
+        },
+        "string_edges": {
+          "duplicate_records": 0,
+          "input_count": 232868,
+          "output_count": 232867,
+          "removed_count": 1,
+          "unresolved_identifiers": 1
+        }
+      },
+      "module_stability_mean_jaccard": [
+        0.7201660300733127,
+        0.5523608369726638,
+        0.741963045365562,
+        0.6478396991517598,
+        0.5616920053184783
+      ],
+      "modules": 5,
+      "positive_hpo_gene_edges": 8792,
+      "primary_ranking_unchanged": true,
+      "primary_top10_in_module": 1,
+      "primary_top10_with_bounded_path": 1,
+      "projection": {
+        "allowed_diseases": 246,
+        "contributing_diseases": 238,
+        "input_gene_records": 367,
+        "input_phenotype_records": 6731,
+        "output_connected_genes": 236,
+        "output_edges": 8792,
+        "outside_candidate_gene_records": 12,
+        "removed_edges_outside_candidates": 387,
+        "unresolved_identifiers": 0
+      },
+      "query_terms_with_direct_edges": 1,
+      "sources": {
+        "genes": {
+          "input_count": 13103,
+          "output_count": 367,
+          "removed_count": 12736,
+          "unresolved_identifiers": 0
+        },
+        "phenotypes": {
+          "input_count": 218253,
+          "output_count": 6731,
+          "removed_count": 211522,
+          "unresolved_identifiers": 0
+        }
+      },
+      "transition_sha256": "e2c7b9381a02df9d44127327f77bdf0e6310930a0974e174c3270c49d910b2f6"
+    },
+    "expanded_complete": {
+      "annotated_candidate_genes": 4925,
+      "direct_query_edges": 29,
+      "direct_query_genes": 29,
+      "distinct_module_genes": 293,
+      "effective_module_stability_runs": [
+        50
+      ],
+      "gene_pathway_edges": 101634,
+      "graph_nodes": 38578,
+      "graph_pathways": 2136,
+      "graph_transformations": {
+        "hpo_edges": {
+          "duplicate_records": 0,
+          "input_count": 24378,
+          "output_count": 24378,
+          "removed_count": 0,
+          "unresolved_identifiers": 0
+        },
+        "pathway_hierarchy": {
+          "duplicate_records": 0,
+          "input_count": 1912,
+          "output_count": 1912,
+          "removed_count": 0,
+          "unresolved_identifiers": 0
+        },
+        "reactome_gene_pathway": {
+          "duplicate_records": 0,
+          "input_count": 102202,
+          "output_count": 101634,
+          "removed_count": 568,
+          "unresolved_identifiers": 568
+        },
+        "string_edges": {
+          "duplicate_records": 0,
+          "input_count": 232868,
+          "output_count": 232867,
+          "removed_count": 1,
+          "unresolved_identifiers": 1
+        }
+      },
+      "module_stability_mean_jaccard": [
+        0.816139801511539,
+        0.5178108164631624,
+        0.6899335963044411,
+        0.7282019461845028,
+        0.7264249816015049,
+        0.8013201719848779,
+        0.785405382982876
+      ],
+      "modules": 7,
+      "positive_hpo_gene_edges": 261430,
+      "primary_ranking_unchanged": true,
+      "primary_top10_in_module": 10,
+      "primary_top10_with_bounded_path": 10,
+      "projection": {
+        "allowed_diseases": 7390,
+        "contributing_diseases": 7177,
+        "input_gene_records": 13103,
+        "input_phenotype_records": 218253,
+        "output_connected_genes": 4925,
+        "output_edges": 261430,
+        "outside_candidate_gene_records": 420,
+        "removed_edges_outside_candidates": 10638,
+        "unresolved_identifiers": 0
+      },
+      "query_terms_with_direct_edges": 1,
+      "sources": {
+        "genes": {
+          "input_count": 13103,
+          "output_count": 13103,
+          "removed_count": 0,
+          "unresolved_identifiers": 0
+        },
+        "phenotypes": {
+          "input_count": 218253,
+          "output_count": 218253,
+          "removed_count": 0,
+          "unresolved_identifiers": 0
+        }
+      },
+      "transition_sha256": "52a18fdf75ff41633e347f9696c4569b09d67cfb2901f94dd8a0ca76ef3b780d"
+    },
+    "expanded_legacy": {
+      "annotated_candidate_genes": 4925,
+      "direct_query_edges": 29,
+      "direct_query_genes": 29,
+      "distinct_module_genes": 293,
+      "effective_module_stability_runs": [
+        50
+      ],
+      "gene_pathway_edges": 52894,
+      "graph_nodes": 38233,
+      "graph_pathways": 1791,
+      "graph_transformations": {
+        "hpo_edges": {
+          "duplicate_records": 0,
+          "input_count": 24378,
+          "output_count": 24378,
+          "removed_count": 0,
+          "unresolved_identifiers": 0
+        },
+        "pathway_hierarchy": {
+          "duplicate_records": 0,
+          "input_count": 1678,
+          "output_count": 1678,
+          "removed_count": 0,
+          "unresolved_identifiers": 0
+        },
+        "reactome_gene_pathway": {
+          "duplicate_records": 0,
+          "input_count": 52894,
+          "output_count": 52894,
+          "removed_count": 0,
+          "unresolved_identifiers": 0
+        },
+        "string_edges": {
+          "duplicate_records": 0,
+          "input_count": 232868,
+          "output_count": 232867,
+          "removed_count": 1,
+          "unresolved_identifiers": 1
+        }
+      },
+      "module_stability_mean_jaccard": [
+        0.8496002260091194,
+        0.6901717138538427,
+        0.6904663749720661,
+        0.7986935092813451,
+        0.7427133913748807,
+        0.7416228032522132,
+        0.8175927524281085,
+        0.8107627379184958
+      ],
+      "modules": 8,
+      "positive_hpo_gene_edges": 261430,
+      "primary_ranking_unchanged": true,
+      "primary_top10_in_module": 10,
+      "primary_top10_with_bounded_path": 10,
+      "projection": {
+        "allowed_diseases": 7390,
+        "contributing_diseases": 7177,
+        "input_gene_records": 13103,
+        "input_phenotype_records": 218253,
+        "output_connected_genes": 4925,
+        "output_edges": 261430,
+        "outside_candidate_gene_records": 420,
+        "removed_edges_outside_candidates": 10638,
+        "unresolved_identifiers": 0
+      },
+      "query_terms_with_direct_edges": 1,
+      "sources": {
+        "genes": {
+          "input_count": 13103,
+          "output_count": 13103,
+          "removed_count": 0,
+          "unresolved_identifiers": 0
+        },
+        "phenotypes": {
+          "input_count": 218253,
+          "output_count": 218253,
+          "removed_count": 0,
+          "unresolved_identifiers": 0
+        }
+      },
+      "transition_sha256": "bf9b7a0178c7f8a752c73e7cb2b1a113103a958ae6842723087424f6a7c8f179"
+    }
+  },
+  "case": {
+    "independent_validation_available": false,
+    "input_count": 14,
+    "literature_full_text_review_performed": false,
+    "output_count": 1,
+    "patient_data_used": false,
+    "quarantined_count": 13,
+    "removed_count": 13,
+    "unresolved_identifiers": 0
+  },
+  "case_family_embargo_count": 24,
+  "case_family_removed_allowed_diseases": 0,
+  "evaluation_labels_read": false,
+  "external_validation_read": false,
+  "independent_validation_available": false,
+  "mouse": {
+    "duplicate_records": 0,
+    "input_count": 194767,
+    "output_count": 185509,
+    "removed_count": 9258,
+    "unresolved_identifiers": 9258
+  },
+  "mouse_supported_candidates": 3955,
+  "primary_ranking_modified": false,
+  "query_mouse_match_rows": 109
+}

@@ -1,0 +1,10 @@
+{
+  "default_changed": false,
+  "independent_studies_added": 0,
+  "mechanism_modules_retested": false,
+  "module_retest_required": false,
+  "new_blind_validation": false,
+  "next_action": "retain_C0_use_factorial_diagnosis_do_not_search_weights",
+  "qualified_ranking_candidates": [],
+  "source_independence_established": false
+}

@@ -1,0 +1,9 @@
+{
+  "default_changed": false,
+  "mechanism_retest_required": false,
+  "new_blind_validation": false,
+  "new_independent_studies": 0,
+  "next_action": "retain_C0_record_evidence_and_input_endpoint_gaps",
+  "parameter_search": false,
+  "qualification_passed": []
+}

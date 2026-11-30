@@ -1,0 +1,56 @@
+{
+  "release_id": "public_background_20261101_v1",
+  "seed": 20261101,
+  "processed": "data/processed/cardio_public_background/public_background_20261101_v1",
+  "output": "outputs/cardio_public_background/public_background_20261101_v1",
+  "raw": "data/raw/cardio_public_background/public_background_20261101_v1",
+  "baseline_config": "configs/cardio_simplified.yaml",
+  "parent_config": "configs/cardio_focused_improvement.json",
+  "parent_seal": "outputs/cardio_focused/focused_improvement_20261031_v1/completion_manifest.json",
+  "source_contributions": "data/processed/cardio_source_repair/source_repair_cycle_20261027_v1/disease_edge_contributions.parquet",
+  "ontology_edges": "data/processed/hpo_edges.parquet",
+  "plan": "docs/cardio_draft_execution_plan_20261101.md",
+  "private_gateway": "docs/cardio_cohort_gateway.md",
+  "queries": [
+    {"name": "lipid", "hpo_ids": ["HP:0003141"], "weights": [1.0]},
+    {"name": "urate", "hpo_ids": ["HP:0002149"], "weights": [1.0]},
+    {"name": "inflammation", "hpo_ids": ["HP:0011227"], "weights": [1.0]},
+    {"name": "lipid_inflammation", "hpo_ids": ["HP:0003141", "HP:0011227"], "weights": [0.5, 0.5]}
+  ],
+  "background": {
+    "calibration_draws": 32,
+    "evaluation_draws": 199,
+    "eligible_pool_cap": 600,
+    "degree_ratio_limit": 2.0,
+    "global_calibration_fraction": 0.3333333333333333,
+    "sd_floor_positive_quantile": 0.05,
+    "batch_size": 16,
+    "module_statistic": "sum_gene_z_div_sqrt_member_count_undefined_module_stat0",
+    "null_statistic": "maximum_nonnegative_module_stat_after_complete_selection_pipeline",
+    "primary_BH_family": "four_profiles_times_two_methods",
+    "module_BH_family": "all_observed_modules_max_null_FWER_p",
+    "sampling_budget_fixed_before_results": true
+  },
+  "stability": {
+    "graph_modes": ["edge_noise", "network_subsample"],
+    "runs_per_mode": 20,
+    "random_seed_runs": 10,
+    "threshold_mode_mean_jaccard": 0.6,
+    "core_frequency": 0.8,
+    "minimum_core_genes": 5,
+    "recalibrate_on_each_perturbed_graph": true
+  },
+  "explanations": {"top_nodes_per_module": 10, "maximum_deletions_per_query_method": 5, "maximum_path_edges": 6},
+  "external": {
+    "minimum_module_genes": 5, "minimum_module_fraction": 0.5, "minimum_people": 20,
+    "only_structurally_eligible_modules": true,
+    "identical_gene_sets_deduplicated": true,
+    "candidate_accessions": ["GSE180081", "GSE180082"],
+    "existing_cohorts_previously_exposed": true,
+    "covariates_fixed_before_outcomes": true,
+    "functional_endpoints": ["neutral_lipid_basal", "LDL_rich", "LDL_depleted"],
+    "functional_ranking_k": [100, 500],
+    "global_ranking_k": [100]
+  },
+  "policy": {"private_data_used": false, "automatic_default_promotion": false, "overwrite_history": false}
+}

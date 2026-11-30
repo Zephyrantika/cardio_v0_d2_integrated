@@ -1,0 +1,46 @@
+schema_version: 1
+run_id: entry_20261027_v1
+baseline_config: configs/cardio_simplified.yaml
+baseline_run: outputs/cardio_simplified/simplified_compare_20261026_final
+parent_run: outputs/cardio_node_contribution/contribution_20261027_v1
+parent_data: data/processed/cardio_node_contribution/contribution_20261027_v1
+output: outputs/cardio_entry_ablation/entry_20261027_v1
+processed: data/processed/cardio_entry_ablation/entry_20261027_v1
+query_hpo: HP:0001677
+targets:
+  - {gene_id: '2053', symbol: EPHX2, module: M008}
+  - {gene_id: '338', symbol: APOB, module: M005}
+  - {gene_id: '336', symbol: APOA2, module: M005}
+interventions:
+  - {name: EPHX2_entry, genes: ['2053']}
+  - {name: APOB_entry, genes: ['338']}
+  - {name: APOA2_entry, genes: ['336']}
+  - {name: M005_joint_entries, genes: ['338', '336']}
+  - {name: all_three_entries, genes: ['2053', '338', '336']}
+seed: 42
+primary_operator: remove_both_hpo_gene_relation_directions_then_rebuild_normalization
+fixed_operator_diagnostic: remove_bidirectional_query_gene_kernel_entries_without_renormalizing_base_graph_only
+preserve_gene_interactions_and_pathways: true
+primary_signal: raw_potential_sum_of_other_original_module_genes_excluding_intervened_gene_in_reference
+keep_full_module_signal_as_secondary: true
+robustness:
+  edge_noise_runs: 20
+  network_subsample_runs: 20
+  leiden_seed_runs: 10
+  replay_exact_parent_scenarios: true
+  graph_effective_runs_per_intervention_are_reported: true
+  absent_edge_not_counted_as_effective_removal: true
+  positive_effect_fraction_is_descriptive_not_significance: true
+  hpo_dropout_evaluable: false
+interpretation:
+  targets_selected_from_exposed_previous_deletion_results: true
+  edge_effect_plus_remaining_node_effect_is_algebraic_identity_not_causal_decomposition: true
+  ratio_denominator_must_exceed_numerical_error: true
+  no_clipping_of_ratios: true
+  indirect_hpo_knowledge_still_available: true
+  no_source_independence_claim: true
+validation:
+  new_ranking: false
+  labels_used: false
+  independent_validation_records: 0
+  patient_data: false

@@ -1,0 +1,53 @@
+{
+  "accuracy_improvement_established": false,
+  "active_hpo_count": 1,
+  "approved_independent_validation_records": 0,
+  "clamped": {
+    "accepted_gene_count": 56,
+    "accepted_mean_jaccard": 0.7879410861536118,
+    "accepted_modules": 2,
+    "accepted_stable_core_gene_count": 37,
+    "all_candidate_mean_jaccard": 0.5863844419838686,
+    "candidate_gene_count": 275,
+    "candidate_modules": 12,
+    "effective_perturbations": 50,
+    "hpo_dropout_evaluable": false,
+    "model_path_found_count": 16,
+    "model_path_target_count": 16,
+    "primary_top10_with_model_path": 10
+  },
+  "clinical_draft_acceptance_complete": false,
+  "clinical_measurements_used_by_model": false,
+  "comparison_scope": "same_graph_candidates_seeds_module_parameters_and_seeded_disturbances_no_labels",
+  "mode": "full",
+  "optional_rwr": {
+    "accepted_gene_count": 23,
+    "accepted_mean_jaccard": 0.7815288477406951,
+    "accepted_modules": 1,
+    "accepted_stable_core_gene_count": 18,
+    "all_candidate_mean_jaccard": 0.7267218836825788,
+    "candidate_gene_count": 290,
+    "candidate_modules": 8,
+    "effective_perturbations": 50,
+    "hpo_dropout_evaluable": false
+  },
+  "patient_data_used": false,
+  "primary_candidates": 65692,
+  "primary_engine": "official_hiphive",
+  "primary_ranking_changed_by_mechanism": false,
+  "primary_scored_candidates": 19813,
+  "protocol": "knowledge_assisted",
+  "run_id": "simplified_compare_20261026",
+  "rwr_called_by_default": false,
+  "rwr_enabled": true,
+  "strict_novel_gene_discovery_claim_allowed": false,
+  "timings": {
+    "clamped_single_fit_and_partition_seconds": 0.18382170000040787,
+    "clamped_stability_seconds": 9.681931099999929,
+    "ranking_from_verified_frozen_store_seconds": 0.35390909999841824,
+    "rwr_single_fit_and_partition_seconds": 0.18931899999734014,
+    "rwr_stability_seconds": 10.546940299998823,
+    "total_seconds": 23.337879099999554,
+    "verified_graph_loading_seconds": 0.30618800000229385
+  }
+}

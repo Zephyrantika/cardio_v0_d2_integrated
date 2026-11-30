@@ -1,0 +1,28 @@
+{
+  "import_counts": {
+    "input_member_tokens": 10974,
+    "input_modules": 452,
+    "output_members": 10949,
+    "output_modules": 451,
+    "reason_counts": {
+      "disease_outside_local_cohort": 1,
+      "fold_disagreement": 160
+    },
+    "removed_member_tokens": 25,
+    "removed_modules": 1,
+    "unresolved_records": 1
+  },
+  "labels_input_rows": 688,
+  "labels_output_pairs": 553,
+  "labels_removed_rows": 135,
+  "labels_unresolved_records": 16,
+  "ppi_input_rows": 232869,
+  "ppi_output_undirected_edges": 232869,
+  "ppi_removed_records": 0,
+  "ppi_unresolved_records": 0,
+  "prediction_audit_rows": 0,
+  "prediction_input_diseases": 451,
+  "prediction_output_diseases": 451,
+  "prediction_removed_diseases": 0,
+  "prediction_unresolved_records": 0
+}

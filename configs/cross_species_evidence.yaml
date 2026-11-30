@@ -1,0 +1,40 @@
+includes:
+  - default.yaml
+
+# Coverage-first experiment. No disease-gene labels or external validation inputs.
+cross_species_evidence:
+  source_run: scope_20261022_final
+  mouse_raw_dir: data/raw/mouse_phenotype_expansion/2026-10-19
+  raw_dir: data/raw/cross_species_evidence/2026-10-23
+  maximum_p_value: 0.0001
+  minimum_mapping_confidence: 0.9
+  supplied_policy: upstream_assertion_binary
+  minimum_training_disease_count: 2
+  maximum_training_prevalence: 0.5
+  sources:
+    gene_info:
+      filename: Homo_sapiens.gene_info.gz
+      url: https://ftp.ncbi.nlm.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz
+      version: rolling NCBI snapshot; frozen at acquisition, not a historical release
+      maximum_bytes: 20000000
+    gene_history:
+      filename: gene_history.gz
+      url: https://ftp.ncbi.nlm.nih.gov/gene/DATA/gene_history.gz
+      version: rolling NCBI snapshot; frozen at acquisition, human rows only in processed data
+      maximum_bytes: 250000000
+    mp:
+      filename: mp-base.v2026-09-23.obo
+      url: https://api.github.com/repos/mgijax/mammalian-phenotype-ontology/releases/assets/584543155?download=1
+      transport: curl_ipv4_ranges
+      expected_bytes: 7779730
+      version: v2026-09-23
+      sha256: 3f1188b1aeccb265113469a78a2e2d7d3b68cd90f96c529ebd459701e0c5463f
+      maximum_bytes: 10000000
+    upheno:
+      filename: upheno-full.v2026-10-19.obo
+      url: https://api.github.com/repos/obophenotype/upheno/releases/assets/657371401?download=1
+      transport: curl_ipv4_ranges
+      expected_bytes: 113752443
+      version: v2026-10-19
+      sha256: 834380727b1002b5e463b76b109b29ee8fc023cab4b73ba5a806c5c2969d242a
+      maximum_bytes: 150000000

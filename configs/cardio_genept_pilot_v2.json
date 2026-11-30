@@ -1,0 +1,63 @@
+{
+  "api_smoke": {
+    "maximum_public_gene_texts": 3,
+    "maximum_total_input_characters": 12000,
+    "model": "text-embedding-3-large",
+    "private_data_allowed": false
+  },
+  "api_smoke_receipt": "outputs/cardio_genept/genept_pilot_20261027_v1/api_smoke_receipt.json",
+  "assay_nondetected_is_disease_negative": false,
+  "baseline_features": "data/processed/cardio_holdout_round2/holdout_round2_20261027_v1/legacy_linear_fusion_features.parquet",
+  "candidates": "data/processed/candidate_scope/candidate_scope_20261023/candidates.parquet",
+  "canonical_precedence": true,
+  "classifier": {
+    "C": 1.0,
+    "class_weight": "balanced",
+    "max_iter": 3000,
+    "random_state": 42,
+    "solver": "lbfgs"
+  },
+  "comparators": [
+    "three_ranks_same_covered_training",
+    "genept_pca32",
+    "three_ranks_plus_genept_pca32"
+  ],
+  "embedding_source": {
+    "alternative_embedding_models_searched": false,
+    "bytes": 574395233,
+    "chosen_member_basename": "GenePT_gene_embedding_ada_text.pickle",
+    "chosen_model": "text-embedding-ada-002",
+    "filename": "GenePT_emebdding_v2.zip",
+    "md5": "3f6ce4317e3a0091978ae5cb8fbf05a3",
+    "record_api": "https://zenodo.org/api/records/10833191"
+  },
+  "evaluation": {
+    "automatic_promotion": false,
+    "both_effect_directions_reported": true,
+    "clinical_validation": false,
+    "embedding_text_can_contain_previously_published_assay_and_CAD_knowledge": true,
+    "endpoint_outcomes_used_for_fitting_or_hyperparameter_selection": false,
+    "full_candidate_ranking_for_uncovered_genes": "not_emitted;report_coverage_no_imputation",
+    "independent_validation_claim": false,
+    "previously_analyzed_studies_are_new_holdout": false,
+    "primary": "Goedeke_decreased_uptake_hits_in_measured_top100_on_common_embedding_coverage",
+    "secondary": "Goedeke_top500_and_Lucero_signed_effect_top100_top500"
+  },
+  "evaluation_assays": {
+    "goedeke2021": "data/processed/cardio_holdout_round2/holdout_round2_20261027_v1/assays/goedeke2021_measured.parquet",
+    "lucero2022": "data/processed/cardio_holdout_round2/holdout_round2_20261027_v1/assays/lucero2022_measured.parquet"
+  },
+  "legacy_linear_ranking": "data/processed/cardio_holdout_round2/holdout_round2_20261027_v1/legacy_linear_fusion_ranking.parquet",
+  "legacy_protocol": "outputs/cardio_public_translation/public_translation_20261027_v1/protocol.json",
+  "mapping": "unique_current_official_symbol_precedes_alias;otherwise_unique_alias_only;ambiguous_alias_duplicates_excluded",
+  "output": "outputs/cardio_genept/genept_pilot_20261027_v2",
+  "pca_components": 32,
+  "pca_fit_scope": "Emmer_training_genes_with_embeddings_only",
+  "processed": "data/processed/cardio_genept/genept_pilot_20261027_v2",
+  "raw": "data/raw/cardio_genept/genept_pilot_20261027_v1",
+  "run_id": "genept_pilot_20261027_v2",
+  "schema_version": 1,
+  "seed": 42,
+  "training_assay": "data/processed/cardio_source_repair/source_repair_cycle_20261027_v1/assays/LDL_rich_measured.parquet",
+  "training_label": "Emmer_author_negative_FDR_lt_0.05"
+}

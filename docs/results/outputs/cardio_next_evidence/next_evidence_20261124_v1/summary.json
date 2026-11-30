@@ -1,0 +1,83 @@
+{
+  "crossref_verified_publications": 4,
+  "functional_decisions": {
+    "conference_abstract_without_measured_universe": 1,
+    "different_lipoprotein_endpoint": 1,
+    "duplicate_discovery_record": 2,
+    "existing_publication_family": 1,
+    "followup_of_existing_screen_not_new_universe": 1
+  },
+  "functional_discovery_rows": 6,
+  "functional_unique_dois": 4,
+  "genetic_assertions_with_existing_publication": 25,
+  "genetic_assertions_with_locus_QC_flags": 75,
+  "genetic_assertions_without_available_summary_statistics": 10,
+  "genetic_exact_assertions_already_present": 1,
+  "genetic_exact_assertions_not_previously_present": 74,
+  "genetic_raw_assertions": 75,
+  "genetic_source_decisions": {
+    "existing_exact_study_locus_gene_assertion": 1,
+    "provenance_resolved_l2g_candidate_not_functional_or_colocalized": 74
+  },
+  "genetic_trait_samples": [
+    {
+      "decision": "bounded_sample_not_complete_resource",
+      "disease_id": "EFO_0004611",
+      "fetched_assertions": 25,
+      "matching_resource_assertions": 5513,
+      "query_trait": "LDL cholesterol measurement",
+      "resource_associated_targets": 3457,
+      "sample_targets": 25,
+      "sampling": "first_25_associated_targets_then_first_25_raw_gwas_evidence_assertions_per_trait; qualification_sample_not_complete_resource",
+      "whole_resource_downloaded": false
+    },
+    {
+      "decision": "bounded_sample_not_complete_resource",
+      "disease_id": "EFO_0004531",
+      "fetched_assertions": 25,
+      "matching_resource_assertions": 641,
+      "query_trait": "urate measurement",
+      "resource_associated_targets": 2971,
+      "sample_targets": 25,
+      "sampling": "first_25_associated_targets_then_first_25_raw_gwas_evidence_assertions_per_trait; qualification_sample_not_complete_resource",
+      "whole_resource_downloaded": false
+    },
+    {
+      "decision": "bounded_sample_not_complete_resource",
+      "disease_id": "EFO_0004458",
+      "fetched_assertions": 25,
+      "matching_resource_assertions": 700,
+      "query_trait": "C-reactive protein measurement",
+      "resource_associated_targets": 1972,
+      "sample_targets": 25,
+      "sampling": "first_25_associated_targets_then_first_25_raw_gwas_evidence_assertions_per_trait; qualification_sample_not_complete_resource",
+      "whole_resource_downloaded": false
+    }
+  ],
+  "genetic_unique_publications": 25,
+  "genetic_unique_studies": 51,
+  "genetic_unique_trait_gene_pairs": 14,
+  "graph_changed": false,
+  "license_status": "official_API_retrieval_for_local_qualification_only; upstream_redistribution_not_verified",
+  "new_independent_functional_studies": 0,
+  "new_independent_validation_claimed": false,
+  "new_model_metrics": null,
+  "new_training_assertions": 0,
+  "next_action": "retain_audited_external_candidates; no_graph_augmentation_or_performance_claim_from_this_sample",
+  "raw_redistribution_license_verified": false,
+  "run_id": "next_evidence_20261124_v1",
+  "runtime": {
+    "distributions": {
+      "PyYAML": "6.0.3",
+      "igraph": "1.0.0",
+      "leidenalg": "0.12.0",
+      "numpy": "2.4.6",
+      "pandas": "3.0.5",
+      "pyarrow": "25.0.0",
+      "scipy": "1.17.1"
+    },
+    "platform": "Windows-10-10.0.26200-SP0",
+    "python": "3.11.15"
+  },
+  "status": "complete"
+}

@@ -1,0 +1,28 @@
+{
+  "run_id": "evidence_resolution_ranking_20261124_v1",
+  "processed": "data/processed/cardio_evidence_resolution/evidence_resolution_20261124_v1/ranking",
+  "output": "outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/ranking",
+  "plan": "docs/cardio_evidence_resolution_plan_20261124.md",
+  "reference_config": "configs/cardio_expanded_donors.json",
+  "expanded_processed": "data/processed/cardio_expanded_donors/expanded_donor_supervision_20261124_v1",
+  "expanded_manifest": "outputs/cardio_expanded_donors/expanded_donor_supervision_20261124_v1/completion_manifest.json",
+  "restricted_processed": "data/processed/cardio_shared_supervision/shared_supervision_20261124_v4",
+  "restricted_manifest": "outputs/cardio_shared_supervision/shared_supervision_20261124_v4/completion_manifest.json",
+  "seed": 20261124,
+  "batch_size": 8,
+  "bootstrap_draws": 1000,
+  "formal_candidates": ["C0_top500_semantic", "RRF_60"],
+  "selection_order": ["mrr", "hit_at_20", "recall_at_500"],
+  "selection_tie_preference": "C0_top500_semantic",
+  "rrf_k": 60,
+  "policy": {
+    "default_changed": false,
+    "counterfactual_labels_for_diagnosis_only": true,
+    "inner_only_method_selection": true,
+    "additional_gating_stopped_no_prespecified_independent_confidence_rule": true,
+    "source_fix_requires_separate_frozen_protocol_after_factor_diagnosis": true,
+    "functional_labels_used": false,
+    "new_independent_validation": false,
+    "full_candidate_universe_retained": true
+  }
+}

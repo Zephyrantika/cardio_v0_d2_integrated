@@ -1,0 +1,28 @@
+{
+  "run_id": "node_calibrated_20261124_v1",
+  "seed": 20261124,
+  "plan": "docs/cardio_next_cycle_plan_20261124.md",
+  "processed": "data/processed/cardio_node_calibrated_modules/node_calibrated_20261124_v1",
+  "output": "outputs/cardio_node_calibrated_modules/node_calibrated_20261124_v1",
+  "parent": "outputs/cardio_broad_evidence/broad_evidence_20261124_v1/completion_manifest.json",
+  "task_config": "configs/cardio_task_evidence.json",
+  "ontology": "data/processed/hpo_edges.parquet",
+  "phenotype_assertions": "data/processed/background_scope/scope_20261022_final/fold_0/all_disease/phenotype_sources.parquet",
+  "allowed_diseases": "data/processed/background_scope/scope_20261022_final/fold_0/all_disease/allowed_diseases.parquet",
+  "queries": [
+    {"name":"lipid","hpo_ids":["HP:0003141"],"weights":[1.0]},
+    {"name":"urate","hpo_ids":["HP:0002149"],"weights":[1.0]},
+    {"name":"inflammation","hpo_ids":["HP:0011227"],"weights":[1.0]},
+    {"name":"lipid_inflammation","hpo_ids":["HP:0003141","HP:0011227"],"weights":[0.5,0.5]}
+  ],
+  "pool_counts":{"calibration":128,"development":16,"evaluation":999},
+  "matching":{"maximum_component_sd":2.0,"minimum_fraction_within":0.95,"maximum_median_distance":2.5},
+  "batch_size":8,
+  "penalty":{"quantile":0.95,"factor":0.1},
+  "solver":{"continuation":0.7,"tolerance":1e-10,"max_iterations":500,"trajectory_steps":20},
+  "modules":{"minimum_genes":5,"maximum_genes":150},
+  "stability":{"runs_per_mode":20,"drop_fraction":0.15,"edge_noise_sigma":0.1,"minimum_mean_jaccard":0.6,"core_frequency":0.8},
+  "explanations":{"nodes_per_method":4,"maximum_edges":6},
+  "evaluation":{"top_k":[10,20,100,500],"bootstrap_draws":500},
+  "policy":{"default_changed":false,"functional_label_fitting":false,"parameter_search":false,"new_independent_validation":false,"null_scope":"exploratory_cross_semantic_family"}
+}

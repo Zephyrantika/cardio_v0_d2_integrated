@@ -1,0 +1,29 @@
+{
+  "base_original_M001_best_jaccard": 0.17543859649122806,
+  "clinical_prediction": false,
+  "default_promoted": false,
+  "functional_accuracy_improvement_established": false,
+  "functional_tests": 0,
+  "historical_M001_rescued": false,
+  "methods": {
+    "ensemble_consensus": {
+      "accepted_structural_modules": 2,
+      "covered_genes": 182,
+      "modules": 16,
+      "primary_extra_pass": false,
+      "primary_graph_pass": false
+    },
+    "weighted_leiden": {
+      "accepted_structural_modules": 6,
+      "covered_genes": 296,
+      "modules": 10,
+      "primary_extra_pass": false,
+      "primary_graph_pass": false
+    }
+  },
+  "new_biological_holdout": false,
+  "old_M001_consensus_edge_noise_mean_J": 0.1666517989889979,
+  "old_M001_consensus_subsample_mean_J": 0.14506341833543532,
+  "ranking_changed": false,
+  "status": "no_primary_consensus_stability_upgrade"
+}

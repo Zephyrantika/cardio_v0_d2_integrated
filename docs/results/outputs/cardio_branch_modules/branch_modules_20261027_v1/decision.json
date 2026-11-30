@@ -1,0 +1,14 @@
+{
+  "accuracy_improvement_established": false,
+  "clinical_prediction_available": false,
+  "functional_significant_q_lt_0_05": 0,
+  "functional_tests": 33,
+  "gene_ranking_changed": false,
+  "historical_mixed_result_revised": false,
+  "leiden_secondary_structural_candidates": 8,
+  "local_modules_passing_graph_gate": 0,
+  "minimum_functional_q": 0.14451828527821992,
+  "module_records": 41,
+  "primary_modules_passing_graph_gate": 0,
+  "status": "retain_leiden_no_local_algorithm_promotion"
+}

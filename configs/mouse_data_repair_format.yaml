@@ -1,0 +1,12 @@
+includes:
+  - mouse_phenotype_expansion.yaml
+
+# Prespecified ablation 1: recover only a verified absent final optional cell.
+# Same frozen raw files, candidates, IC, source share and RWR settings.
+mouse_phenotype_expansion:
+  data_dir: "${PHENOTYPE_NETWORK_PROCESSED_DIR:-data/processed}/mouse_data_repair/format_v1"
+  graphs_dir: "${PHENOTYPE_NETWORK_GRAPHS_DIR:-data/graphs}/mouse_data_repair/format_v1"
+  outputs_dir: "${PHENOTYPE_NETWORK_OUTPUTS_DIR:-outputs}/mouse_data_repair/format_v1"
+  data_repair: true
+  repair_trailing_optional: true
+  supplied_policy: exclude

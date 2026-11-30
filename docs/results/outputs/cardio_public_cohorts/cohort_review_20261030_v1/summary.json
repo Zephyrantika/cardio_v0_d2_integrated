@@ -1,0 +1,23 @@
+{
+  "all_requested_biomarkers_plus_omics_plus_IVUS_in_one_open_file_verified": false,
+  "clinical_mechanism_validation_claimed": false,
+  "cohorts_merged_as_same_people": false,
+  "mesa_CAC_observed": 1141,
+  "mesa_both_outcomes": 1073,
+  "mesa_current_genes": 20664,
+  "mesa_current_module_members_measured": 825,
+  "mesa_expression_probes": 47278,
+  "mesa_expression_values": 56828156,
+  "mesa_gene_mapped_probes": 31144,
+  "mesa_plaque_observed": 1115,
+  "mesa_samples": 1202,
+  "mesa_unmapped_or_ambiguous_matrix_probes": 16134,
+  "new_accuracy_claimed": false,
+  "nhanes_all_cause_deaths": 127,
+  "nhanes_disease_of_heart_death_records": 33,
+  "nhanes_followup_eligible": 4272,
+  "nhanes_followup_end": "2019-12-31",
+  "nhanes_followup_ineligible": 17,
+  "nhanes_input_people": 4289,
+  "run_id": "cohort_review_20261030_v1"
+}

@@ -1,0 +1,51 @@
+schema_version: 1
+project_root: ..
+seed: 42
+parent_run: outputs/cardio_optimization/optimization_20261027_v1
+parent_data: data/processed/cardio_optimization/optimization_20261027_v1
+baseline_run: outputs/cardio_simplified/simplified_compare_20261026_final
+baseline_config: configs/cardio_simplified.yaml
+output_root: outputs/cardio_fusion
+processed_root: data/processed/cardio_fusion
+raw_root: data/raw/cardio_fusion
+ranking:
+  primary_method: rrf_hiphive_cad2022
+  k: 60
+  equal_channel_weights: true
+  equal_score_ranks: mean
+  missing_channel: no_support_contribution_not_confirmed_negative
+  final_tie_break: original_hiphive_rank
+  methods: [hiphive, pops_cad2022, rrf_hiphive_cad2022]
+  promote_global_default: false
+supplemental:
+  full_pops_official_index: https://www.finucanelab.org/data
+  full_pops_selection: exact_CAD_trait_only_if_identifiable_preserve_study_version_and_coverage
+  l2g_endpoint: https://api.platform.opentargets.org/api/v4/graphql
+  l2g_disease: EFO_0001645
+  l2g_expected_name: coronary artery disease
+  l2g_scope: broader_CAD_evidence_not_exact_equivalence_to_MONDO_0021661
+  l2g_indirect_disease_expansion: false
+  l2g_gene_aggregation: maximum_over_retained_credible_sets_no_summing_correlated_studies
+  l2g_minimum_score: 0.05
+  l2g_comparisons_if_available: [l2g_only, rrf_hiphive_l2g, rrf_hiphive_cad2022_l2g]
+  missing_external_channel: report_unavailable_do_not_silently_substitute
+background:
+  controls: reuse_exact_100_parent_matched_HPOs
+  solvers: [clamped, rwr]
+  statistic: per_gene_L1_normalized_signal
+  corrected_ranking: empirical_control_tail_fraction_ascending_then_excess_descending_then_numeric_gene_id
+  tail_fraction: (1+control_signal_ge_target_count)/(1+control_count)
+  zero_background_variance: undefined_z_and_explicit_status
+  overwrite_target_modules: false
+  add_as_fusion_channel: false
+evaluation:
+  primary_metric: recall_at_20
+  recall_ks: [5, 10, 20, 50, 100]
+  labels: parent_ST29_positive_control_gene_only
+  all_30_denominator_retained: true
+  existing_labels_and_prior_RRF_results_exposed: true
+  status: retrospective_development_not_new_blind_test
+  parameter_search: false
+  independent_validation_records: 0
+  source_overlap_automatically_approved: false
+  patient_or_IVUS_claim_allowed: false

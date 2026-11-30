@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "run_id": "data_opt_20261116_v1",
+  "seed": 20261116,
+  "plan": "docs/cardio_data_optimization_complete_plan_20261116.md",
+  "raw": "data/raw/cardio_data_optimization/data_opt_20261116_v1",
+  "interim": "data/interim/cardio_data_optimization/data_opt_20261116_v1",
+  "processed": "data/processed/cardio_data_optimization/data_opt_20261116_v1",
+  "output": "outputs/cardio_data_optimization/data_opt_20261116_v1",
+  "parent_config": "configs/cardio_data_chain.json",
+  "review": "outputs/cardio_data_plan_review/data_plan_review_20261116_v1",
+  "acquisition": {
+    "timeout_seconds": 20,
+    "attempts": 2,
+    "maximum_file_bytes": 524288000,
+    "maximum_metadata_bytes": 20000000,
+    "maximum_total_bytes": 2147483648,
+    "maximum_dynamic_files": 3
+  },
+  "sources": [
+    {"id":"CCLE_GSE36133", "filename":"GSE36133_series_matrix.txt.gz", "url":"https://ftp.ncbi.nlm.nih.gov/geo/series/GSE36nnn/GSE36133/matrix/GSE36133_series_matrix.txt.gz", "role":"context_reference", "family":"CCLE2012", "metadata":false},
+    {"id":"CCLE_platform", "filename":"GPL15308.txt", "url":"https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL15308&targ=self&view=full&form=text", "role":"context_reference", "family":"CCLE2012", "metadata":true},
+    {"id":"liver_GSE115469", "filename":"GSE115469_Data.csv.gz", "url":"https://ftp.ncbi.nlm.nih.gov/geo/series/GSE115nnn/GSE115469/suppl/GSE115469_Data.csv.gz", "role":"context_reference", "family":"MacParland2018", "metadata":false},
+    {"id":"liver_annotation", "filename":"GSE115469_CellClusterType.txt.gz", "url":"https://ftp.ncbi.nlm.nih.gov/geo/series/GSE115nnn/GSE115469/suppl/GSE115469_CellClusterType.txt.gz", "role":"context_reference", "family":"MacParland2018", "metadata":true},
+    {"id":"tissue_GSE100927", "filename":"GSE100927_series_matrix.txt.gz", "url":"https://ftp.ncbi.nlm.nih.gov/geo/series/GSE100nnn/GSE100927/matrix/GSE100927_series_matrix.txt.gz", "role":"retrospective_holdout", "family":"Steenman2018", "metadata":false},
+    {"id":"tissue_platform", "filename":"GPL17077.txt", "url":"https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL17077&targ=self&view=full&form=text", "role":"retrospective_holdout", "family":"Steenman2018", "metadata":true},
+    {"id":"liver_GSE115469_metadata", "filename":"GSE115469.txt", "url":"https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE115469&targ=self&view=full&form=text", "role":"context_reference", "family":"MacParland2018", "metadata":true}
+  ],
+  "context": {
+    "CCLE_samples": {"GSM887149":"HuH-7", "GSM887079":"Hep G2"},
+    "primary_liver_types": ["Hepatocyte", "Macrophage"],
+    "rows_per_chunk": 128,
+    "minimum_rank_overlap": 100
+  },
+  "genetics": {"target_ensembl":"ENSG00000130164", "minimum_maf":0.05, "colocalization_requires_reference_check":true},
+  "policy": {"new_blind_validation":false, "automatic_default_promotion":false, "functional_labels_used_to_fit":false, "same_study_controls":"retrospective_development_only", "whole_external_study_embargo":true}
+}

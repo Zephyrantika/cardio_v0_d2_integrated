@@ -1,0 +1,39 @@
+includes:
+  - default.yaml
+
+reactome_snapshot:
+  version: "97"
+  candidate_run: candidate_scope_20261023
+  catalogue_run: cross_species_20261023
+  raw_dir: data/raw/reactome_snapshot/v97_2026-10-23
+  gene_history_file: data/raw/cross_species_evidence/2026-10-23/gene_history.gz
+  legacy_gene_pathway_file: data/raw/reactome/NCBI2Reactome_All_Levels.v97.txt
+  legacy_metadata_file: data/raw/reactome/ReactomePathways.v97.txt
+  legacy_hierarchy_file: data/raw/reactome/ReactomePathwaysRelation.v97.txt
+  legacy_processed_file: data/processed/reactome_gene_pathway.parquet
+  minimum_genes: 5
+  maximum_genes: 500
+  sources:
+    gene_pathway:
+      filename: NCBI2Reactome_All_Levels.txt
+      url: https://download.reactome.org/97/NCBI2Reactome_All_Levels.txt
+      version: "Reactome archived release 97"
+      transport: curl_ipv4
+      expected_bytes: 98024930
+      maximum_bytes: 100000000
+    metadata:
+      filename: ReactomePathways.txt
+      url: https://download.reactome.org/97/ReactomePathways.txt
+      version: "Reactome archived release 97"
+      transport: curl_ipv4
+      expected_bytes: 1592393
+      maximum_bytes: 2000000
+      sha256: f6d7a2bf89b5bcfe0250a0bc7f51bff94641447911712b8ff129f5b55e52df3a
+    hierarchy:
+      filename: ReactomePathwaysRelation.txt
+      url: https://download.reactome.org/97/ReactomePathwaysRelation.txt
+      version: "Reactome archived release 97"
+      transport: curl_ipv4
+      expected_bytes: 634259
+      maximum_bytes: 1000000
+      sha256: fd49a624d80c14eb37ae57a02e141d574d5ede3f60022bb99edbd909448a3f1e

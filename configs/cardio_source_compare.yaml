@@ -1,0 +1,55 @@
+schema_version: 1
+run_id: source_compare_20261027_v2
+baseline_config: configs/cardio_simplified.yaml
+channel_run: channels_20261023
+scope_run: scope_20261022_final
+parent_entry: outputs/cardio_entry_ablation/entry_20261027_v1
+parent_contribution: outputs/cardio_node_contribution/contribution_20261027_v1
+output: outputs/cardio_source_compare/source_compare_20261027_v2
+processed: data/processed/cardio_source_compare/source_compare_20261027_v2
+mondo: data/raw/mondo/mondo-2026-07-06.obo
+methods: [clamped, rwr, heat]
+parameters:
+  continuation: 0.7
+  restart: 0.3
+  heat_time: 2.3333333333333335
+  tolerance: 1.0e-10
+  max_iterations: 500
+  heat_batch_size: 8
+  benchmark_batch_size: 8
+parameter_selection: none_fixed_before_new_predictions
+heat_time_rationale: matches_RWR_expected_walk_steps_continuation_over_restart
+seed: 42
+source_groups:
+  baseline: []
+  EPHX2_APOA2_source: ['MONDO:0007750']
+  APOB_sources: ['MONDO:0007751', 'MONDO:0018328']
+  all_three_sources: ['MONDO:0007750', 'MONDO:0007751', 'MONDO:0018328']
+  extended_family_publication: ['MONDO:0007750', 'MONDO:0007751', 'MONDO:0018328']
+extended_group: source_ancestors_and_descendants_then_one_shared_PMID_or_original_disease_ID_expansion
+benchmark:
+  folds: 5
+  expected_diseases: 451
+  candidate_count: 65692
+  shared_publication_policy: remove_whole_background_disease_sources_sharing_explicit_PMID_with_validation_or_test_queries
+  ic_policy: recompute_original_train_IC_after_removing_newly_blocked_training_diseases
+  primary_metric: recall_at_20
+  secondary_metrics: [mrr, recall_at_100, recall_at_500]
+  bootstrap_family_repeats: 2000
+  already_exposed_development_cohort: true
+  independent_validation: false
+  promote_to_default: false
+case_stability:
+  edge_noise: 20
+  network_subsample: 20
+  leiden_seed: 10
+  identical_random_stream_per_source_graph_and_method: true
+  hpo_dropout_evaluable: false
+policy:
+  frozen_human_candidate_universe: true
+  labels_read_only_after_all_new_predictions_frozen: true
+  no_GWAS_PoPS_L2G_or_HiPhive_scores_in_new_comparison: true
+  HiPhive_pretrained_source_removal_not_claimed: true
+  no_unlabelled_as_negative: true
+  clinical_measurements_available: false
+  independent_validation_records: 0

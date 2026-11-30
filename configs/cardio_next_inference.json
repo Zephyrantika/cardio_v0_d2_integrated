@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "default_method": "C0_clamped_Leiden",
+  "seed": 20261114,
+  "assets": {
+    "nodes": "data/graphs/evidence_channels/channels_20261023/fold_0/human_complete/node_map.parquet",
+    "ontology": "data/processed/hpo_edges.parquet",
+    "hpo_hpo": "data/graphs/evidence_channels/channels_20261023/fold_0/human_complete/A_hpo_hpo.npz",
+    "hpo_gene": "data/graphs/evidence_channels/channels_20261023/fold_0/human_complete/A_hpo_gene.npz",
+    "gene_hpo": "data/graphs/evidence_channels/channels_20261023/fold_0/human_complete/A_gene_hpo.npz",
+    "gene_gene": "data/graphs/evidence_channels/channels_20261023/fold_0/human_complete/A_gene_gene.npz",
+    "gene_pathway": "data/graphs/evidence_channels/channels_20261023/fold_0/human_complete/A_gene_pathway.npz",
+    "pathway_gene": "data/graphs/evidence_channels/channels_20261023/fold_0/human_complete/A_pathway_gene.npz",
+    "pathway_pathway": "data/graphs/evidence_channels/channels_20261023/fold_0/human_complete/A_pathway_pathway.npz"
+  },
+  "asset_hashes": {
+    "data/graphs/evidence_channels/channels_20261023/fold_0/human_complete/node_map.parquet": "89ee244a6e82258db72be59a8bce8127d7f7a05bbd3aa733b6b7d424cd6dd100",
+    "data/processed/hpo_edges.parquet": "15494d25e81cd66b387c1498a7241d8362505a422a6483229798dc8ef2cc6246",
+    "data/graphs/evidence_channels/channels_20261023/fold_0/human_complete/A_hpo_hpo.npz": "9f7a55e11d920f3ed93a71dd69474e0b9fd9f194ca08c0ceedc40a29f3457018",
+    "data/graphs/evidence_channels/channels_20261023/fold_0/human_complete/A_hpo_gene.npz": "d7921799ce293fa704e90be6a13fe5f32bf97fb4ba0b3cbfe47387856f8ba00c",
+    "data/graphs/evidence_channels/channels_20261023/fold_0/human_complete/A_gene_hpo.npz": "43ca4ea58e8179cd15609aa791d4dd15f32c6ba6bc6f9678c731d08d43e467e8",
+    "data/graphs/evidence_channels/channels_20261023/fold_0/human_complete/A_gene_gene.npz": "2ce4df57b250c8d8fc22c21b68be45996b0fc5b43b201291b158fcc44db6ccde",
+    "data/graphs/evidence_channels/channels_20261023/fold_0/human_complete/A_gene_pathway.npz": "64032346b275ec7ff2240ec974fdffb97ba48831c42fd5c02d5cfdfc1314f898",
+    "data/graphs/evidence_channels/channels_20261023/fold_0/human_complete/A_pathway_gene.npz": "7db344b6e2675d1b8b8e5a9811b2c58235c1c1cf995e895ae58e7aea858e5c9f",
+    "data/graphs/evidence_channels/channels_20261023/fold_0/human_complete/A_pathway_pathway.npz": "7ccdfa76b319fbd2581e513651b22245572dfc0d277840e09ce53e514a34276c"
+  },
+  "relation_budget": {
+    "phenotype": {"phenotype_is_a_phenotype": 0.4, "phenotype_associated_with_gene": 0.6},
+    "gene": {"gene_associated_with_phenotype": 0.15, "gene_interacts_with_gene": 0.6, "gene_participates_in_pathway": 0.25},
+    "pathway": {"pathway_contains_gene": 0.7, "pathway_part_of_pathway": 0.3}
+  },
+  "solver": {"continuation": 0.7, "tolerance": 1e-10, "max_iterations": 500, "trajectory_steps": 20},
+  "modules": {"top_genes": 300, "top_pathways": 80, "minimum_genes": 5, "maximum_genes": 150, "resolution": 1.0},
+  "maximum_path_edges": 6,
+  "policy": {"new_nulls_required_for_module_significance": true, "raw_clinical_values_automatically_mapped": false, "private_training_data_used": false}
+}

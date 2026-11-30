@@ -1,0 +1,46 @@
+schema_version: 1
+run_id: signal_edge_diagnostics_20261027_v1
+seed: 42
+baseline_config: configs/cardio_simplified.yaml
+parent_branch: outputs/cardio_branch_modules/branch_modules_20261027_v1
+parent_network: outputs/nhanes_network_research/nhanes_network_20261027_v1
+participant_signals: data/processed/nhanes_network_research/nhanes_network_20261027_v1/participant_research_signals.parquet
+profiles: data/processed/nhanes_network_research/nhanes_network_20261027_v1/research_profiles.parquet
+processed: data/processed/cardio_diagnostics/signal_edge_diagnostics_20261027_v1
+output: outputs/cardio_diagnostics/signal_edge_diagnostics_20261027_v1
+features: [ldl_c, uric_acid, hs_crp]
+hpo_ids: ['HP:0003141', 'HP:0002149', 'HP:0011227']
+branches: [lipid, urate, inflammation]
+amplitude:
+  model: unnormalized_positive_boundary_harmonic_extension
+  active_anchors: identical_to_parent_positive_HPO_only
+  zero_proxy: free_node_not_negative_label
+  no_positive_proxy: no_network_signature
+  basis_patterns: ['100', '010', '001', '110', '101', '011', '111']
+  preserve_rank_by_scalar_multiplication: true
+  new_rank_improvement_claimed: false
+  participant_outputs: raw_total_gene_support_and_preexisting_module_support_not_clinical_risk
+  module_targets: eight_previously_structurally_stable_Leiden_modules_fixed_before_diagnosis
+edge_attribution:
+  mode: network_subsample
+  runs: 20
+  graph_seeds: exact_parent_network_subsample_attempts
+  paired_masks: reuse_full_parent_Bernoulli_draws_keep_only_selected_family
+  families:
+    ontology: [hpo_hpo]
+    phenotype_gene: [hpo_gene, gene_hpo]
+    ppi: [gene_gene]
+    gene_pathway: [gene_pathway, pathway_gene]
+    pathway_hierarchy: [pathway_pathway]
+  all_relation_controls: [joint, propagation_only, module_edges_only]
+  partition: unchanged_weighted_Leiden_seed42
+  primary: frozen_parent_M001_never_reselected
+  secondary: fixed_parent_structurally_stable_modules
+  comparison: paired_descriptive_not_additive_causal_decomposition
+  broad_hyperparameter_search: false
+acceptance:
+  read_functional_outcomes: false
+  new_functional_significance_tests: 0
+  clinical_prediction: false
+  change_default_algorithm: false
+  declare_accuracy_gain_from_score_scale: false

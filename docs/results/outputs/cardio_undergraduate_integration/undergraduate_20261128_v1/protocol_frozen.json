@@ -1,0 +1,71 @@
+{
+  "config": {
+    "archive": "data/raw/cardio_undergraduate_integration/undergraduate_20261128_v1/direction2_v2_full_2026-11-25d.zip",
+    "bootstrap_draws": 2000,
+    "candidate_catalog": "data/processed/candidate_scope/candidate_scope_20261023/candidates.parquet",
+    "folds": "data/folds/disease_fold_assignments.parquet",
+    "labels": "data/processed/cardiovascular_disease_genes.parquet",
+    "members": "outputs/modules/module_members.parquet",
+    "modules": "outputs/modules/modules.parquet",
+    "output": "outputs/cardio_undergraduate_integration/undergraduate_20261128_v1",
+    "phenotypes": "data/processed/cardiovascular_disease_phenotypes.parquet",
+    "plan": "docs/cardio_undergraduate_integration_protocol_20261128.md",
+    "policy": {
+      "all_existing_outcomes_exposed": true,
+      "author_grades_are_unverified_metadata": true,
+      "automatic_default_promotion": false,
+      "full_author_pareto_pipeline_reproduced": false,
+      "labels_used_for_selection": false,
+      "new_blind_validation": false
+    },
+    "ppi": "data/processed/string_gene_edges_700.parquet",
+    "processed": "data/processed/cardio_undergraduate_integration/undergraduate_20261128_v1",
+    "protected_defaults": [
+      "configs/cardio_primary_ranking.json",
+      "configs/cardio_next_inference.json"
+    ],
+    "refinement": {
+      "backgrounds": 20,
+      "lambda": 1.0,
+      "mu": 1.0,
+      "size": 25,
+      "steps": 10,
+      "top_k": 200
+    },
+    "run_id": "undergraduate_20261128_v1",
+    "schema_version": 1,
+    "seed": 20261128,
+    "source_commit": "09af266f927b748693584fbfba461d7e4f66538b",
+    "source_root": ".external_sources/cvd_v1_d2_09af266"
+  },
+  "exact_upstream_pipeline": false,
+  "import_fold_agreement": 291,
+  "initial_inputs": {
+    ".external_sources/cvd_v1_d2_09af266/code/101_g3_ks_test.py": "043b22d3b9b0e8f63bb2d1317b7d64d50878a1472700328bb4fac78496a92ccb",
+    ".external_sources/cvd_v1_d2_09af266/code/60_lam_refine.py": "b80e83f8a8b4a565534a56e87acd6bbeccbb8f5f7b63bb778a7dbc2fb7e0d3ed",
+    ".external_sources/cvd_v1_d2_09af266/code/73_refined_grading.py": "6d66aaab8f577d8d3d4983bb4c3948ddd9d9c8f9b09063afd8f272ae53305b99",
+    ".external_sources/cvd_v1_d2_09af266/code/85_pareto_r1.py": "2d9fcce9670a63448c4c6b94a22bdb3ea0483b7b575087167bfcf48d86a012d1",
+    ".external_sources/cvd_v1_d2_09af266/docs/INTEGRATION_SPEC.md": "d03fa8114aa0619711e5b0c20ddd8b57e65e1db06166f3c27629cc4cf3bd1308",
+    "AGENTS.md": "a7c3511a06007e0ca672b4a9516b18b2bd25ff1fc7c267fab8a0da2b821cd8f2",
+    "configs/cardio_next_inference.json": "b7e802287ff8c1e32005d5814b3f5428e37dd1aed8b2f9a70bcf511905180500",
+    "configs/cardio_primary_ranking.json": "78a86108eb47d8eb59396dade1a4adf5fe396350a71283a03ab186481521c34e",
+    "configs/cardio_undergraduate_integration.json": "41e8e472be5022dba5ebf0d07a462cd0f1ba91b8c8c911199baa99fcd4e55c44",
+    "data/folds/disease_fold_assignments.parquet": "cb41f17c1e36113d44e11e9e0f37281ae30baa71156111ea3525bd00970130ce",
+    "data/processed/candidate_scope/candidate_scope_20261023/candidates.parquet": "a81c2b3af2ac33ff1ec19d04adc84a842d46d695237eb887dc08a0a1deb55868",
+    "data/processed/cardiovascular_disease_phenotypes.parquet": "5f668c338ae877460ec44bc4e22b82e58d9e156e3cc53ff5167248f0154357e7",
+    "data/processed/string_gene_edges_700.parquet": "218ea39b0531dd4da33cfa351fae16e1d19b08a90c91ac3c0bcfa7043861e065",
+    "data/raw/cardio_undergraduate_integration/undergraduate_20261128_v1/direction2_v2_full_2026-11-25d.zip": "4c5a73478682a2d8ea735dd1dcbc50ea80ad7f658aa9ddc506645d2dbe499451",
+    "docs/cardio_undergraduate_integration_protocol_20261128.md": "c323f23255326ddd1cf348653d2caffdebdedab81e0651961cd52ae475126ea6",
+    "outputs/modules/module_members.parquet": "0d24e27a6eb230046766709d53b713e17f3143a511ab2bd97cb6118f8b3e808d",
+    "outputs/modules/modules.parquet": "70add307b99b8d928f00d6a1a9495141301400ed70fabff5e4b4af3a012e3e3e",
+    "scripts/run_cardio_undergraduate_integration.py": "e56bebfd9812fb6d6dc8c2c46e4d23082cfe97e499946f8c6f00e938a63b1525",
+    "src/cardio_mechanism_system/undergraduate_integration.py": "449c86cad726c27ad4d20dad6d940b3d8ac97aa2366a43b22510f017cd15768d",
+    "tests/cardio_system/test_undergraduate_integration.py": "e872a9da17a9b102082ae644368afb15284ff66441ce780f2f94f0978e136a10"
+  },
+  "labels_opened": false,
+  "protected_defaults": {
+    "configs/cardio_next_inference.json": "b7e802287ff8c1e32005d5814b3f5428e37dd1aed8b2f9a70bcf511905180500",
+    "configs/cardio_primary_ranking.json": "78a86108eb47d8eb59396dade1a4adf5fe396350a71283a03ab186481521c34e"
+  },
+  "source_module_rows": 452
+}

@@ -1,0 +1,2 @@
+# Preserve exact bytes used by audit manifests on Windows and Linux.
+* -text

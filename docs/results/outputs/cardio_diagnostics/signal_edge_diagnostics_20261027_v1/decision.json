@@ -1,0 +1,14 @@
+{
+  "accuracy_improvement_established": false,
+  "amplitude_signatures": 3602,
+  "clinical_prediction": false,
+  "default_promoted": false,
+  "functional_tests": 0,
+  "input_people": 4289,
+  "legacy_profiles_top100_preserved": 31,
+  "new_family_propagations": 300,
+  "next_priority": "lipid_module_consensus_and_phenotype_gene_evidence_independent_evaluation",
+  "no_positive_signal_people": 687,
+  "normalized_vs_raw_top100_preserved": 31,
+  "status": "amplitude_channel_added_no_ranking_upgrade"
+}

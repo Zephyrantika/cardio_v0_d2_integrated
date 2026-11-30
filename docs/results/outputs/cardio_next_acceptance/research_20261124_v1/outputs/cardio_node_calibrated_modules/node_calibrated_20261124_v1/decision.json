@@ -1,0 +1,12 @@
+{
+  "both_gate_modules": 0,
+  "candidate_modules": 2,
+  "causal_biology_demonstrated": false,
+  "default_changed": false,
+  "draft_complete": false,
+  "independent_studies_added": 0,
+  "matching_all_qualified": false,
+  "null_scope": "exploratory_cross_semantic_family_not_independent_confirmation",
+  "stable_modules": 0,
+  "stop_threshold_search": true
+}

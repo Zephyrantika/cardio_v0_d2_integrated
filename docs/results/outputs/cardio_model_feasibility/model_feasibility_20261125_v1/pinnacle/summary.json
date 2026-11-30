@@ -1,0 +1,86 @@
+{
+  "article_license": null,
+  "article_version": null,
+  "candidate_coverage": null,
+  "exact_cell_context_verified": false,
+  "input_counts": {
+    "http_attempts": 3,
+    "official_entries": 3
+  },
+  "module": "PINNACLE",
+  "official_file_count": 0,
+  "official_metadata_available": false,
+  "output_counts": {
+    "file_inventory_rows": 0,
+    "qualification_rows": 6,
+    "response_receipts": 3,
+    "unresolved_identifiers": null
+  },
+  "rankings_generated": false,
+  "raw_sha256": {
+    "figshare_api.attempt1.bin": "58bf2215b395dcac74c009aa98701854e43cbe54a1cd3a95fee6a647ca9910d4",
+    "figshare_api.receipt.json": "9ae16014b6ff7e8ef4e12b30761ddcb2398a9a635511650d796b8fbfb85ee714",
+    "figshare_page.attempt1.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "figshare_page.receipt.json": "62bd55c7e83db3e34570485c8ca81bdd933b2d33639ade63a7a271933e8371e9",
+    "official_readme.attempt1.bin": "f1edba5e3f809e0eea022fae1ff59f34d95efa6c88a97dde4185ca452c270c57",
+    "official_readme.receipt.json": "caba4b2962cfeffe38e52483616e8fa10947fe6878ed6791b54f94ae33013902"
+  },
+  "removed_records": 0,
+  "resource_attempts": [
+    {
+      "attempt": 1,
+      "body_file": "official_readme.attempt1.bin",
+      "bytes": 8479,
+      "content_type": "text/plain; charset=utf-8",
+      "final_url": "https://raw.githubusercontent.com/mims-harvard/PINNACLE/main/README.md",
+      "http_status": 200,
+      "sha256": "f1edba5e3f809e0eea022fae1ff59f34d95efa6c88a97dde4185ca452c270c57",
+      "source": "official_readme",
+      "status": "success",
+      "truncated": false,
+      "url": "https://raw.githubusercontent.com/mims-harvard/PINNACLE/main/README.md",
+      "utc": "2026-11-25T13:40:05.867981+00:00"
+    },
+    {
+      "attempt": 1,
+      "body_file": "figshare_api.attempt1.bin",
+      "bytes": 118,
+      "content_type": "text/html",
+      "final_url": "https://api.figshare.com/v2/articles/22708126",
+      "http_status": 403,
+      "sha256": "58bf2215b395dcac74c009aa98701854e43cbe54a1cd3a95fee6a647ca9910d4",
+      "source": "figshare_api",
+      "status": "http_error",
+      "truncated": false,
+      "url": "https://api.figshare.com/v2/articles/22708126",
+      "utc": "2026-11-25T13:40:05.868961+00:00"
+    },
+    {
+      "attempt": 1,
+      "body_file": "figshare_page.attempt1.bin",
+      "bytes": 0,
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://figshare.com/articles/software/PINNACLE/22708126",
+      "http_status": 202,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "figshare_page",
+      "status": "success",
+      "truncated": false,
+      "url": "https://figshare.com/articles/software/PINNACLE/22708126",
+      "utc": "2026-11-25T13:40:05.868961+00:00"
+    }
+  ],
+  "run_id": "model_feasibility_20261125_v1",
+  "scientific_claim": "No functional improvement or mechanism validation established.",
+  "status": "stopped_input_gate",
+  "stop_reasons": [
+    "official_article_inventory",
+    "precomputed_numeric_embeddings",
+    "exact_HuH7_context",
+    "NCBI_gene_mapping_and_coverage",
+    "resource_license"
+  ],
+  "target_task": "HuH7_LDL_uptake",
+  "trained": false,
+  "unresolved_identifier_reason": "not_estimable_without_protein_rows"
+}

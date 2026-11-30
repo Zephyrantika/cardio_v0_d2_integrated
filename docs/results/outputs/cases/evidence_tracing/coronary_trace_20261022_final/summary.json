@@ -1,0 +1,108 @@
+{
+  "accuracy_evaluated": false,
+  "all_candidates": {
+    "candidate_count": 16606,
+    "has_current_direct_query_edge": 3,
+    "has_own_fish_model": 2482,
+    "has_own_human_exact_qualified": 33,
+    "has_own_human_exact_query": 40,
+    "has_own_human_model": 3276,
+    "has_own_human_susceptibility": 200,
+    "has_own_mouse_model": 9633,
+    "has_own_qualified_embargoed_evidence": 188,
+    "has_own_reviewable_absent_exact_support": 13,
+    "has_ppi_neighbour_model": 12415,
+    "own_human_reason_gene_counts_overlapping": {
+      "heldout_disease_or_family": 188,
+      "outside_current_training_cohort": 2791,
+      "present_other_source": 33,
+      "present_same_source": 138,
+      "unqualified_source_assertion": 568,
+      "unresolved_disease": 37
+    },
+    "qualified_exact_reason_gene_counts_overlapping": {
+      "heldout_disease_or_family": 20,
+      "outside_current_training_cohort": 13,
+      "present_same_source": 2
+    },
+    "scored_candidates": 15804,
+    "unique_own_human_original_disease_gene_hpo": 6168
+  },
+  "default_graph_modified": false,
+  "duplicate_match_rows": 3276,
+  "evidence_occurrences": 47774,
+  "independent_validation": false,
+  "model_scores_are_additive_attribution": false,
+  "ranking_modified": false,
+  "top_100": {
+    "candidate_count": 100,
+    "has_current_direct_query_edge": 3,
+    "has_own_fish_model": 43,
+    "has_own_human_exact_qualified": 33,
+    "has_own_human_exact_query": 40,
+    "has_own_human_model": 86,
+    "has_own_human_susceptibility": 13,
+    "has_own_mouse_model": 93,
+    "has_own_qualified_embargoed_evidence": 26,
+    "has_own_reviewable_absent_exact_support": 13,
+    "has_ppi_neighbour_model": 87,
+    "own_human_reason_gene_counts_overlapping": {
+      "heldout_disease_or_family": 26,
+      "outside_current_training_cohort": 59,
+      "present_other_source": 4,
+      "present_same_source": 17,
+      "unqualified_source_assertion": 21
+    },
+    "qualified_exact_reason_gene_counts_overlapping": {
+      "heldout_disease_or_family": 20,
+      "outside_current_training_cohort": 13,
+      "present_same_source": 2
+    },
+    "scored_candidates": 100,
+    "unique_own_human_original_disease_gene_hpo": 252
+  },
+  "trace_reason_counts_occurrences_not_independent": {
+    "cross_species_not_direct_hpo_edge": 28033,
+    "heldout_disease_or_family": 1656,
+    "outside_current_training_cohort": 14727,
+    "present_other_source": 53,
+    "present_same_source": 1208,
+    "unqualified_source_assertion": 2033,
+    "unresolved_disease": 64
+  },
+  "transformations": {
+    "candidate_coverage": {
+      "input_count": 16606,
+      "output_count": 16606,
+      "removed_count": 0,
+      "unresolved_identifiers": 802
+    },
+    "evidence_matches": {
+      "all_rejected_rows_retained": true,
+      "audit_records": 0,
+      "input_count": 47774,
+      "output_count": 47774,
+      "removed_count": 0,
+      "unresolved_identifiers": 64
+    },
+    "parent_assertion_selection": {
+      "input_count": 402262,
+      "output_count": 5837,
+      "removed_count": 396425,
+      "removed_reason": "not_referenced_by_case_match_trace",
+      "unresolved_identifiers": 0
+    },
+    "reviewable_exact_assertion_selection": {
+      "all_source_rows_retained_in_full_trace": true,
+      "approval_to_import": false,
+      "input_count": 47774,
+      "output_count": 15,
+      "removed_count": 47759,
+      "removed_reasons": {
+        "not_own_qualified_permitted_absent_exact_support": 47748,
+        "repeated_original_disease_gene_hpo": 11
+      },
+      "unresolved_identifiers": 0
+    }
+  }
+}

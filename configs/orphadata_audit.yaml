@@ -1,0 +1,41 @@
+includes:
+  - clingen_validity_audit.yaml
+
+orphadata_audit:
+  raw_dir: "${PHENOTYPE_NETWORK_RAW_DIR:-data/raw}/orphadata/orphadata-2026-10-20"
+  interim_dir: "${PHENOTYPE_NETWORK_INTERIM_DIR:-data/interim}/orphadata"
+  processed_dir: "${PHENOTYPE_NETWORK_PROCESSED_DIR:-data/processed}/orphadata"
+  outputs_dir: "${PHENOTYPE_NETWORK_OUTPUTS_DIR:-outputs}/orphadata"
+  clingen_run_id: clingen_only_20261020_final
+  gap_run_id: clingen_gaps_20261020
+  reference_data_dir: "${PHENOTYPE_NETWORK_PROCESSED_DIR:-data/processed}/clingen_rwr/clingen_rwr_20261020"
+  reference_outputs_dir: "${PHENOTYPE_NETWORK_OUTPUTS_DIR:-outputs}/clingen_rwr/clingen_rwr_20261020"
+  external_validation_policy: never_read
+  hierarchy_transfer: forbidden
+  association_policy: assessed_germline_disease_causing_only
+  frequency_policy: hpo_category_midpoints_unknown_excluded
+  sources:
+    phenotypes:
+      url: https://www.orphadata.com/data/xml/en_product4.xml
+      filename: en_product4.xml
+      max_bytes: 250000000
+    genes:
+      url: https://www.orphadata.com/data/xml/en_product6.xml
+      filename: en_product6.xml
+      max_bytes: 250000000
+    phenotype_schema:
+      url: https://www.orphadata.com/xsd-jpg/Product4_HPO_2020_full_v3.xsd
+      filename: product4.xsd
+      max_bytes: 2000000
+    gene_schema:
+      url: https://www.orphadata.com/xsd-jpg/product6_2020_v2_evo.xsd
+      filename: product6.xsd
+      max_bytes: 2000000
+    phenotype_terms:
+      url: https://sciences.orphadata.com/phenotypes/
+      filename: phenotype_terms.html
+      max_bytes: 5000000
+    gene_terms:
+      url: https://sciences.orphadata.com/genes/
+      filename: gene_terms.html
+      max_bytes: 5000000

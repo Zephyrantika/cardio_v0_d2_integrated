@@ -1,0 +1,78 @@
+schema_version: 1
+project_root: ..
+seed: 42
+output_root: outputs/cardio_system
+graph_root: data/graphs/cardio_system
+
+ranking:
+  engine: hiphive
+  protocol: knowledge_assisted
+  store: data/processed/v1/hiphive/default
+  endpoint: http://127.0.0.1:8085/exomiser-prioritiser/api/v1/prioritise/gene
+  prioritiser_params: ""
+  timeout: 600
+  resource_versions:
+    exomiser: "15.1.0"
+    phenotype_database: "2512"
+
+relation_budget:
+  phenotype:
+    phenotype_is_a_phenotype: 0.40
+    phenotype_associated_with_gene: 0.60
+  gene:
+    gene_associated_with_phenotype: 0.15
+    gene_interacts_with_gene: 0.60
+    gene_participates_in_pathway: 0.25
+  pathway:
+    pathway_contains_gene: 0.70
+    pathway_part_of_pathway: 0.30
+
+propagation:
+  alpha: 0.30
+  tolerance: 1.0e-10
+  max_iterations: 500
+
+modules:
+  rounds: 3
+  top_genes: 300
+  top_pathways: 80
+  minimum_genes: 5
+  maximum_genes: 150
+  resolution: 1.0
+  # Feedback is experimental, not assumed to improve primary ranking.
+  feedback_strength: 0.0
+
+stability:
+  runs_per_mode: 20
+  leiden_seed_runs: 10
+  drop_fraction: 0.15
+  edge_noise_sigma: 0.10
+
+statistics:
+  enabled: true
+  degree_null_runs: 200
+  fdr_threshold: 0.05
+  annotation_minimum_genes: 5
+
+benchmark:
+  feedback_strengths: [0.0, 0.1, 0.25, 0.5]
+  selection_metric: recall_at_20
+  bootstrap_runs: 1000
+  confidence_level: 0.95
+  selection_excluded_diseases: [MONDO:0012011, MONDO:0012586, MONDO:0008542]
+
+explanations:
+  top_nodes: 10
+  top_edges: 10
+  top_ranked_genes: 10
+  paths_per_gene: 3
+  beam_width: 200
+
+evidence:
+  gwas_disease_map: null
+  independent_table: null
+  gwas_version: "2026-08-03"
+  gtex_version: "v10"
+  gwas_p_threshold: 5.0e-8
+  strict_independence: true
+  ranker_sources: [HPO, OMIM, Orphanet, Monarch, MGI, ZFIN, STRING]

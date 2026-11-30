@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "run_id": "next_evidence_20261124_v1",
+  "seed": 20261124,
+  "raw": "data/raw/cardio_next_evidence/next_evidence_20261124_v1",
+  "processed": "data/processed/cardio_next_evidence/next_evidence_20261124_v1",
+  "output": "outputs/cardio_next_evidence/next_evidence_20261124_v1",
+  "plan": "docs/cardio_next_cycle_plan_20261124.md",
+  "existing_functional_sources": "data/processed/cardio_seed_recovery/seed_recovery_20261121_v1/functional_source_records.parquet",
+  "hgnc": "data/raw/gene_validity/clingen-2026-10-20/hgnc_complete_set.txt",
+  "maximum_rounds": 2,
+  "maximum_candidates_per_round": 3,
+  "functional_queries": ["LDL uptake CRISPR screen", "genome-wide LDL uptake HepG2 knockout screen"],
+  "genetic_traits": ["LDL cholesterol measurement", "urate measurement", "C-reactive protein measurement"],
+  "maximum_genetic_rows_per_trait": 25,
+  "genetic_trait_identities": {
+    "LDL cholesterol measurement": "EFO_0004611",
+    "urate measurement": "EFO_0004531",
+    "C-reactive protein measurement": "EFO_0004458"
+  },
+  "genetic_sampling": "first_25_associated_targets_then_first_25_raw_gwas_evidence_assertions_per_trait; qualification_sample_not_complete_resource",
+  "existing_l2g_lineage": "data/processed/cardio_fusion/fusion_20261027_v1/l2g_record_lineage.parquet",
+  "existing_exact_trait_genetics": "data/processed/cardio_data_optimization/data_opt_20261116_v1/trait_gene_evidence.parquet",
+  "maximum_response_bytes": 8388608,
+  "opentargets_graphql": "https://api.platform.opentargets.org/api/v4/graphql",
+  "discovery_metadata_probed_before_contract": true,
+  "policy": {
+    "all_new_sources_external_candidates_only": true,
+    "new_sources_in_training": false,
+    "functional_outcomes_used_for_model_selection": false,
+    "require_complete_measured_universe_for_functional_validation": true,
+    "unknown_independence_is_not_proven_independent": true,
+    "generic_l2g_is_not_colocalization": true,
+    "raw_redistribution_authorized": false,
+    "literature_mcp_available": false,
+    "discovery_workflow": "nature-academic-search multi-source-search; OpenAlex fallback and official source verification",
+    "forbidden_training_sources": ["GO", "BioGRID", "GTEx"]
+  }
+}

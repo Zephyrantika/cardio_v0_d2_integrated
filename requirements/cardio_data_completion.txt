@@ -1,0 +1,4 @@
+# Additional dependency for recovering page-anchored U2 supplementary PDF text.
+# Use Python 3.11 and install the repository's normal CPU dependencies first.
+# Version observed in the completed local audit; no installation ran in this task.
+PyMuPDF==2.0

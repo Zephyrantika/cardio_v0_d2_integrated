@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "run_id": "alternative_methods_20261126_v1",
+  "seed": 20261125,
+  "minimum_training_targets": 5,
+  "qr_relative_tolerance": 1e-8,
+  "maximum_condition_number": 100000000,
+  "near_zero_log2_delta": 0.1,
+  "methods": ["signed_MLM", "unsigned_MLM", "permuted_MLM", "zero", "training_mean"],
+  "contrasts": [
+    {"target": "DHCR24", "gene_id": "1718", "role": "primary"},
+    {"target": "CYP51A1", "gene_id": "1595", "role": "prespecified_sensitivity"},
+    {"target": "SC5D", "gene_id": "6309", "role": "prespecified_sensitivity"}
+  ],
+  "expression": "data/processed/cardio_perturbation_transcriptome/perturbation_transcriptome_20261106_v1/gene_expression_author_RMA.parquet",
+  "samples": "data/processed/cardio_perturbation_transcriptome/perturbation_transcriptome_20261106_v1/sample_design.parquet",
+  "network": "data/processed/cardio_modular/modular_pilot_20261031_v1/networks/collectri_mapped.parquet",
+  "external_python": ".external_envs/cardio_modular/Scripts/python.exe",
+  "processed": "data/processed/cardio_alternative_methods/alternative_methods_20261126_v1/regulatory",
+  "output": "outputs/cardio_alternative_methods/alternative_methods_20261126_v1/regulatory",
+  "protocol": "docs/cardio_regulatory_response_protocol_20261126.md",
+  "policy": {
+    "default_changed": false,
+    "new_blind_validation": false,
+    "functional_endpoint_prediction": false,
+    "heldout_values_used_for_selection": false,
+    "hyperparameter_search": false,
+    "culture_wells_are_independent_donors": false
+  }
+}

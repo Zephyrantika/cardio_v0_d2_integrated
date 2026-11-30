@@ -1,0 +1,13 @@
+{
+  "run_id": "graph_audit_20261118_v1",
+  "seed": 20261118,
+  "plan": "docs/cardio_graph_audit_protocol_20261118.md",
+  "processed": "data/processed/cardio_graph_audit/graph_audit_20261118_v1",
+  "output": "outputs/cardio_graph_audit/graph_audit_20261118_v1",
+  "parent": "outputs/cardio_task_evidence/task_evidence_20261118_v1/completion_manifest.json",
+  "task_config": "configs/cardio_task_evidence.json",
+  "canonical_PPI": "data/processed/cardio_network_evidence/network_evidence_20261117_v1/canonical_source_edges.parquet",
+  "solver": {"continuation": 0.7, "tolerance": 1e-10, "max_iterations": 500, "trajectory_steps": 20},
+  "evaluation": {"top_k": [10, 20, 100, 500], "bootstrap_draws": 500},
+  "policy": {"default_changed": false, "new_downloads": false, "outcome_selected_edges": false, "new_blind_validation": false}
+}

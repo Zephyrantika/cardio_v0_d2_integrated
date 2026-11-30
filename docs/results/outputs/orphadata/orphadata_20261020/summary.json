@@ -1,0 +1,265 @@
+{
+  "default_graph_modified": false,
+  "folds": [
+    {
+      "decisions": {
+        "eligible": 526829,
+        "outside_fixed_candidates": 17031
+      },
+      "fold": 0,
+      "forbidden_projection_rows": 0,
+      "gap_candidate_pairs_recovered_and_scope_permitted": 0,
+      "gap_pairs_recovered_and_scope_permitted": 0,
+      "input_records": 543860,
+      "interpretation": "Unweighted evidence support only; no ranking or performance claim",
+      "new_control_canonical_triples": 14058,
+      "new_hpo_gene_support_pairs_beyond_clingen": 2692,
+      "new_hpo_gene_support_pairs_vs_control": 10823,
+      "newly_annotated_candidates_beyond_clingen": 8,
+      "newly_annotated_candidates_vs_control": 9,
+      "output_records": 526829,
+      "removed_records": 17031,
+      "scope_accounting": {
+        "clingen": {
+          "embargoed_disease_or_family": 361,
+          "permitted": 2452
+        },
+        "gaps": {
+          "embargoed_disease_or_family": 291,
+          "permitted": 707
+        },
+        "genes": {
+          "embargoed_disease_or_family": 252,
+          "permitted": 6175
+        },
+        "phenotypes": {
+          "embargoed_disease_or_family": 2992,
+          "permitted": 111824
+        }
+      },
+      "unaccounted_records": 0,
+      "unique_positive_projection_triples": 239246,
+      "unresolved_identifiers": 0
+    },
+    {
+      "decisions": {
+        "eligible": 527582,
+        "outside_fixed_candidates": 16528
+      },
+      "fold": 1,
+      "forbidden_projection_rows": 0,
+      "gap_candidate_pairs_recovered_and_scope_permitted": 0,
+      "gap_pairs_recovered_and_scope_permitted": 0,
+      "input_records": 544110,
+      "interpretation": "Unweighted evidence support only; no ranking or performance claim",
+      "new_control_canonical_triples": 14037,
+      "new_hpo_gene_support_pairs_beyond_clingen": 2750,
+      "new_hpo_gene_support_pairs_vs_control": 10774,
+      "newly_annotated_candidates_beyond_clingen": 9,
+      "newly_annotated_candidates_vs_control": 9,
+      "output_records": 527582,
+      "removed_records": 16528,
+      "scope_accounting": {
+        "clingen": {
+          "embargoed_disease_or_family": 373,
+          "permitted": 2440
+        },
+        "gaps": {
+          "embargoed_disease_or_family": 301,
+          "permitted": 697
+        },
+        "genes": {
+          "embargoed_disease_or_family": 266,
+          "permitted": 6161
+        },
+        "phenotypes": {
+          "embargoed_disease_or_family": 3034,
+          "permitted": 111782
+        }
+      },
+      "unaccounted_records": 0,
+      "unique_positive_projection_triples": 239151,
+      "unresolved_identifiers": 0
+    },
+    {
+      "decisions": {
+        "eligible": 533742,
+        "nonpositive_or_missing_training_ic": 23,
+        "outside_fixed_candidates": 16453
+      },
+      "fold": 2,
+      "forbidden_projection_rows": 0,
+      "gap_candidate_pairs_recovered_and_scope_permitted": 0,
+      "gap_pairs_recovered_and_scope_permitted": 0,
+      "input_records": 550218,
+      "interpretation": "Unweighted evidence support only; no ranking or performance claim",
+      "new_control_canonical_triples": 13932,
+      "new_hpo_gene_support_pairs_beyond_clingen": 2784,
+      "new_hpo_gene_support_pairs_vs_control": 10705,
+      "newly_annotated_candidates_beyond_clingen": 9,
+      "newly_annotated_candidates_vs_control": 9,
+      "output_records": 533742,
+      "removed_records": 16476,
+      "scope_accounting": {
+        "clingen": {
+          "embargoed_disease_or_family": 504,
+          "permitted": 2309
+        },
+        "gaps": {
+          "embargoed_disease_or_family": 430,
+          "permitted": 568
+        },
+        "genes": {
+          "embargoed_disease_or_family": 341,
+          "permitted": 6086
+        },
+        "phenotypes": {
+          "embargoed_disease_or_family": 2830,
+          "permitted": 111986
+        }
+      },
+      "unaccounted_records": 0,
+      "unique_positive_projection_triples": 240631,
+      "unresolved_identifiers": 0
+    },
+    {
+      "decisions": {
+        "eligible": 533300,
+        "nonpositive_or_missing_training_ic": 23,
+        "outside_fixed_candidates": 16957
+      },
+      "fold": 3,
+      "forbidden_projection_rows": 0,
+      "gap_candidate_pairs_recovered_and_scope_permitted": 0,
+      "gap_pairs_recovered_and_scope_permitted": 0,
+      "input_records": 550280,
+      "interpretation": "Unweighted evidence support only; no ranking or performance claim",
+      "new_control_canonical_triples": 13832,
+      "new_hpo_gene_support_pairs_beyond_clingen": 2742,
+      "new_hpo_gene_support_pairs_vs_control": 10694,
+      "newly_annotated_candidates_beyond_clingen": 9,
+      "newly_annotated_candidates_vs_control": 11,
+      "output_records": 533300,
+      "removed_records": 16980,
+      "scope_accounting": {
+        "clingen": {
+          "embargoed_disease_or_family": 513,
+          "permitted": 2300
+        },
+        "gaps": {
+          "embargoed_disease_or_family": 436,
+          "permitted": 562
+        },
+        "genes": {
+          "embargoed_disease_or_family": 319,
+          "permitted": 6108
+        },
+        "phenotypes": {
+          "embargoed_disease_or_family": 3494,
+          "permitted": 111322
+        }
+      },
+      "unaccounted_records": 0,
+      "unique_positive_projection_triples": 240482,
+      "unresolved_identifiers": 0
+    },
+    {
+      "decisions": {
+        "eligible": 527399,
+        "outside_fixed_candidates": 16963
+      },
+      "fold": 4,
+      "forbidden_projection_rows": 0,
+      "gap_candidate_pairs_recovered_and_scope_permitted": 0,
+      "gap_pairs_recovered_and_scope_permitted": 0,
+      "input_records": 544362,
+      "interpretation": "Unweighted evidence support only; no ranking or performance claim",
+      "new_control_canonical_triples": 13883,
+      "new_hpo_gene_support_pairs_beyond_clingen": 2684,
+      "new_hpo_gene_support_pairs_vs_control": 10718,
+      "newly_annotated_candidates_beyond_clingen": 8,
+      "newly_annotated_candidates_vs_control": 10,
+      "output_records": 527399,
+      "removed_records": 16963,
+      "scope_accounting": {
+        "clingen": {
+          "embargoed_disease_or_family": 437,
+          "permitted": 2376
+        },
+        "gaps": {
+          "embargoed_disease_or_family": 338,
+          "permitted": 660
+        },
+        "genes": {
+          "embargoed_disease_or_family": 311,
+          "permitted": 6116
+        },
+        "phenotypes": {
+          "embargoed_disease_or_family": 3816,
+          "permitted": 111000
+        }
+      },
+      "unaccounted_records": 0,
+      "unique_positive_projection_triples": 239488,
+      "unresolved_identifiers": 0
+    }
+  ],
+  "genes": {
+    "decisions": {
+      "association_not_assessed": 364,
+      "conflicting_clingen_adverse_pair": 15,
+      "eligible": 6427,
+      "not_prespecified_germline_disease_causing": 1219,
+      "unresolved_gene": 39,
+      "unresolved_or_ambiguous_disease": 439
+    },
+    "input_records": 8503,
+    "output_records": 6427,
+    "removed_records": 2076,
+    "unaccounted_records": 0,
+    "unresolved_identifiers": 478
+  },
+  "global": {
+    "gap_diseases_input": 398,
+    "gap_diseases_recovered": 0,
+    "gap_pairs_input": 998,
+    "gap_pairs_recovered": 0,
+    "gap_pairs_unrecovered": 998,
+    "novel_canonical_dg_pairs": 101,
+    "novel_canonical_pheno_pairs": 1015,
+    "qualified_orphadata_dg_pairs": 6397,
+    "qualified_orphadata_pheno_pairs": 114753
+  },
+  "hgnc_mapping": {
+    "decision_counts": {
+      "ambiguous_gene_mapping": 4,
+      "mapped": 44493,
+      "unresolved_ncbi_gene": 780
+    },
+    "input_records": 45277,
+    "malformed_records": 0,
+    "output_records": 44493,
+    "removed_records": 784,
+    "unaccounted_records": 0,
+    "unresolved_identifiers": 784
+  },
+  "independence": "Orphanet overlaps HPOA and ClinGen literature; not independent validation",
+  "phenotypes": {
+    "decisions": {
+      "conflicting_frozen_hpoa_parent": 66,
+      "duplicate_source_assertion": 31,
+      "eligible": 114816,
+      "negative_or_zero_frequency": 723,
+      "not_phenotypic_abnormality": 194,
+      "unresolved_hpo": 3,
+      "unresolved_or_ambiguous_disease": 831
+    },
+    "input_records": 116664,
+    "output_records": 114816,
+    "removed_records": 1848,
+    "unaccounted_records": 0,
+    "unresolved_identifiers": 834
+  },
+  "ranking_evaluated": false,
+  "weight_caution": "New support pairs are not a new weighted graph; weights/ranking untested"
+}

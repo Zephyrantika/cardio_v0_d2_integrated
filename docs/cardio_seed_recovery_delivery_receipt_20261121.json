@@ -1,0 +1,28 @@
+{
+  "run_id": "seed_recovery_20261121_v1",
+  "manifest": "outputs/cardio_seed_recovery/seed_recovery_20261121_v1/completion_manifest.json",
+  "manifest_sha256": "457e95bdfba51d747d71d5fc36056ea14487e54459384ebc29b4dcb2b23b352d",
+  "findings": "docs/cardio_seed_recovery_findings_20261121.md",
+  "findings_sha256": "5b760824779dc2fafe9ec9a406693ea56e6548414ef9b125503abe2076f5f321",
+  "sealed_input_count": 1169,
+  "sealed_output_count": 59,
+  "outside_repository_verification": {
+    "command": "python scripts/run_cardio_seed_recovery.py --stage verify",
+    "working_directory_was_outside_repository": true,
+    "exit_code": 0
+  },
+  "tests": {
+    "command": "python -m pytest -q",
+    "passed": 1478,
+    "warnings": 1,
+    "warning_scope": "existing pytest cache directory permission"
+  },
+  "diagnostic_splits": 20,
+  "matched_random_seed_sets": 1980,
+  "formal_phenotype_model_performance": false,
+  "default_changed": false,
+  "graph_modified": false,
+  "draft_complete": false,
+  "independent_studies_added": 0,
+  "scope": "post-seal interpretation binding; sealed files unchanged"
+}

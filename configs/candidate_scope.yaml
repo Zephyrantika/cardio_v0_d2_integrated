@@ -1,0 +1,24 @@
+includes:
+  - default.yaml
+
+# Entity scope is fixed before inspecting any ranking or disease-gene answers.
+candidate_scope:
+  source_run: cross_species_20261023
+  raw_dir: data/raw/candidate_scope/2026-10-23
+  reactome_file: data/raw/reactome/NCBI2Reactome_All_Levels.v97.txt
+  reactome_processed_file: data/processed/reactome_gene_pathway.parquet
+  reactome_qc_file: outputs/qc/pathway_qc.json
+  metadata_batch_size: 50
+  included_gene_types:
+    - protein-coding
+    - ncRNA
+    - pseudo
+    - rRNA
+    - scRNA
+    - snRNA
+    - snoRNA
+    - tRNA
+    - other
+    - unknown
+  excluded_gene_types:
+    - biological-region

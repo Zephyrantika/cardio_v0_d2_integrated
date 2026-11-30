@@ -1,0 +1,36 @@
+{
+  "NE_status": "original_support_spectral_approximation_not_full_NE",
+  "PCSF_all_solutions_proven_to_gap": false,
+  "PCSF_status": "alternative_MILP_solver_module_pilot",
+  "default_changed": false,
+  "exposed_endpoint_comparison_only": true,
+  "module_validation_complete": false,
+  "new_blind_validation": false,
+  "ranking_gates": [
+    {
+      "descriptive_two_endpoint_gate": false,
+      "method": "GM_learned"
+    },
+    {
+      "descriptive_two_endpoint_gate": false,
+      "method": "GM_prior"
+    },
+    {
+      "descriptive_two_endpoint_gate": false,
+      "method": "NE128"
+    },
+    {
+      "descriptive_two_endpoint_gate": false,
+      "method": "NE128_support_control"
+    },
+    {
+      "descriptive_two_endpoint_gate": false,
+      "method": "NE64"
+    },
+    {
+      "descriptive_two_endpoint_gate": false,
+      "method": "NE64_support_control"
+    }
+  ],
+  "weighting_status": "GeneMANIA_inspired_positive_only_adaptation"
+}

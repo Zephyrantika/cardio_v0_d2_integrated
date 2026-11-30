@@ -1,0 +1,12 @@
+includes:
+  - background_expansion.yaml
+
+qdgp_experiment:
+  outputs_dir: "${PHENOTYPE_NETWORK_OUTPUTS_DIR:-outputs}/qdgp_experiment"
+  seed_gene_count: 20
+  qdgp_times: [0.01, 0.02, 0.03, 0.04, 0.05]
+  qdgp_seed_diagonals: [0.0, 5.0, 10.0]
+  ppi_rwr_alphas: [0.1, 0.3, 0.5, 0.7]
+  selection_metric: mrr
+  selection_tie_break: smaller_parameters
+  bootstrap_iterations: 2000

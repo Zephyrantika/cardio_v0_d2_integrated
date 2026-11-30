@@ -1,0 +1,49 @@
+schema_version: 1
+run_id: source_repair_cycle_20261027_v1
+seed: 42
+baseline_config: configs/cardio_simplified.yaml
+branch_config: configs/cardio_branch_modules.yaml
+ranking_config: configs/cardio_new_sources.yaml
+processed: data/processed/cardio_source_repair/source_repair_cycle_20261027_v1
+graphs: data/graphs/cardio_source_repair/source_repair_cycle_20261027_v1
+output: outputs/cardio_source_repair/source_repair_cycle_20261027_v1
+phenotypes: data/processed/background_scope/scope_20261022_final/fold_0/all_disease/phenotype_sources.parquet
+genes: data/processed/evidence_channels/channels_20261023/fold_0/gene_sources.parquet
+identity_audit: data/processed/evidence_channels/channels_20261023/fold_0/identity_decisions.parquet
+raw_phenotypes: data/raw/hpo/phenotype.hpoa
+raw_genes: data/raw/hpo/genes_to_disease.txt
+branch_parent: outputs/cardio_branch_modules/branch_modules_20261027_v1
+functional_parent: data/processed/cardio_functional_validation/functional_20261027_v1
+new_source_parent: data/processed/cardio_new_sources/new_sources_20261027_v1
+clip_quantile: 0.99
+evaluation:
+  mapping_policy: unique_ncbi_synonym_sensitivity
+  current_symbol_priority: true
+  ensembl_symbol_conflicts: exclude
+  primary_endpoints: [LDL_rich, LDL_depleted]
+  supplemental_endpoints: [neutral_lipid_basal, Huh7_Lpa_uptake, HepG2_lovastatin_GI, HeLa_lovastatin_GI]
+  global_top_k: [100]
+  measured_top_k: [100, 500]
+  lipid_module_ids: [M003, M006]
+  module_endpoints: [LDL_rich, LDL_depleted, neutral_lipid_basal, Huh7_Lpa_uptake]
+  expected_ranking_tests: 90
+  expected_module_tests: 8
+  multiple_testing: BH_joint98_repeated_development_analyses
+  unmeasured_as_negative: false
+  independent_holdout_available: false
+source_sensitivity:
+  selection: maximum_raw_direct_query_support_to_each_accepted_module_tie_disease_id
+  intervention: remove_all_HPO_gene_contributions_of_selected_disease
+  scale: fixed_A0_global_log_clip_cap
+  refit_IC: false
+  graph_comparator_arm: false
+  independent_study_removal: false
+  jaccard_flag_below: 0.60
+  absolute_support_change_flag_above: 0.50
+acceptance:
+  A1: max_frequency_per_disease_HPO_and_unique_disease_gene
+  A2: skip_without_verified_gene_association_study_metadata
+  stability_trials: reuse_only_after_exact_A0_reproduction_and_parent_hash_verification
+  module_failure_blocks_delivery: false
+  few_sample_learning_requires_separate_same_endpoint_studies: true
+  automatic_background_schedule: false

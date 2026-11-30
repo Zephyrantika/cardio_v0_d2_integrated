@@ -1,0 +1,10 @@
+# Fixed before reading this experiment's evaluation labels.
+project_root: ..
+evidence_channels:
+  scope_run: scope_20261022_final
+  catalogue_run: cross_species_20261023
+  candidate_run: candidate_scope_20261023
+  reactome_run: reactome_v97_complete_20261023_final
+  batch_size: 16
+  bootstrap_iterations: 2000
+  seed: 42

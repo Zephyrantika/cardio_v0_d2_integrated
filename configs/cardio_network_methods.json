@@ -1,0 +1,17 @@
+{
+  "run_id": "network_methods_20261118_v1",
+  "seed": 20261118,
+  "plan": "docs/cardio_network_methods_protocol_20261118.md",
+  "processed": "data/processed/cardio_network_methods/network_methods_20261118_v1",
+  "output": "outputs/cardio_network_methods/network_methods_20261118_v1",
+  "parent": "outputs/cardio_graph_audit/graph_audit_20261118_v1/completion_manifest.json",
+  "task_config": "configs/cardio_task_evidence.json",
+  "canonical_PPI": "data/processed/cardio_network_evidence/network_evidence_20261117_v1/canonical_source_edges.parquet",
+  "ne": {"ranks": [64, 128], "neighbors": 20, "alpha": 0.9},
+  "weighting": {"minimum_seeds": 8, "maximum_seeds": 80, "holdout_fraction": 0.2, "ridge": 0.1},
+  "pcsf": {"terminal_genes": 50, "beta": 1.0, "omega": 2.0, "edge_cost_floor": 0.05, "prize_cap": 5.0,
+    "time_limit": 30.0, "edge_noise_runs": 5, "edge_noise_sigma": 0.1},
+  "evaluation": {"top_k": [10, 20, 100, 500], "bootstrap_draws": 500},
+  "policy": {"default_changed": false, "outcome_fitting": false, "new_blind_validation": false,
+    "negative_genes_inferred": false, "combine_routes": false}
+}

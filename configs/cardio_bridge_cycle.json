@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "run_id": "bridge_cycle_20261106_v1",
+  "seed": 20261106,
+  "plan": "docs/cardio_evidence_chain_bridge_plan_20261106_v2.md",
+  "candidate_cards": "outputs/cardio_endpoint_concordance/endpoint_concordance_20261106_v1/candidate_endpoint_cards.csv",
+  "endpoint_parent": "outputs/cardio_endpoint_concordance/endpoint_concordance_20261106_v1",
+  "catalog": "data/processed/candidate_scope/candidate_scope_20261023/candidates.parquet",
+  "reactome": "data/processed/reactome_snapshot/reactome_v97_complete_20261023_final",
+  "genetic_facts": "data/processed/cardio_connection_audit/connection_audit_20261105_v2/curated_genetic_facts.parquet",
+  "pathways": ["R-HSA-191273", "R-HSA-1655829", "R-HSA-8964038", "R-HSA-8856828"],
+  "program_analysis": {
+    "batch": "1",
+    "conditions": ["SER", "SS"],
+    "replicates": ["1", "2"],
+    "control": "CTRL",
+    "minimum_members": 5,
+    "minimum_coverage": 0.5,
+    "primary_remove_target_gene": true,
+    "score": "mean_member_log2_1plus_RPM_minus_same_condition_control_mean",
+    "inference": "descriptive_no_p_values_no_mediation",
+    "non_batch1_targets": "coverage_only_not_program_effects",
+    "author_excluded_RAB10_RNA": "excluded_from_biological_support"
+  },
+  "rankings": {
+    "HiPhive": "outputs/cardio_fusion/fusion_20261027_v1/rankings/hiphive.parquet",
+    "PoPS_CAD2022": "outputs/cardio_fusion/fusion_20261027_v1/rankings/pops_cad2022.parquet",
+    "HiPhive_PoPS_RRF": "outputs/cardio_fusion/fusion_20261027_v1/primary_ranking.parquet",
+    "lipid_clamped_propagation": "outputs/cardio_branch_modules/branch_modules_20261027_v1/branches/lipid/mechanism_support_ranking.parquet"
+  },
+  "comparison": {
+    "k": 100,
+    "primary_scope": "common_scored_measured",
+    "scopes": ["common_scored_measured", "all_measured", "method_scored_measured", "catalog_top"],
+    "binary_directions": ["any", "increase", "decrease"],
+    "continuous_only": "report_within_assay_signed_medians_no_new_hit_rule",
+    "ties": "frozen_order_plus_exact_score_boundary_expectation",
+    "condition_summary": "study_level_min_max_not_independent_repeats",
+    "p_values": "hypergeometric_vs_random_not_method_difference",
+    "multiplicity": "BH_all_reported_binary_enrichment_tests",
+    "all_results_previously_exposed": true,
+    "new_blind_validation": false
+  },
+  "sources": [
+    {
+      "name": "hepatic_rpm.csv.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE229nnn/GSE229650/suppl/GSE229650_Hepg2_rnaseq_RPM.csv.gz",
+      "sha256": "3f54af6b21872755ee7333ef0dedfc99c93de1d26da0c0028d293b4e8e4a680d"
+    },
+    {
+      "name": "hepatic_family.soft.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE229nnn/GSE229650/soft/GSE229650_family.soft.gz"
+    },
+    {
+      "name": "cholesterol_table_S3.xlsx",
+      "url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1186%2Fs13059-025-03531-8/MediaObjects/13059_2025_3531_MOESM4_ESM.xlsx",
+      "sha256": "a1ebd28f8940a669624d29954424e8877ff4e8d977eb1ed0c9cc896d4aef642c"
+    }
+  ],
+  "decisions": {
+    "do_not_force_HMGCR_chain": true,
+    "known_controls": ["3949", "3156", "255738", "29116"],
+    "D_requires": "specific_failure_and_independent_untreated_hepatic_context_not_current_functional_outcomes",
+    "E_requires": "covered_exploratory_target_and_complete_regional_statistics",
+    "automatic_default_replacement": false,
+    "old_module_phenotype_gate_preserved": true,
+    "private_gateway": "docs/cardio_cohort_gateway.md"
+  }
+}

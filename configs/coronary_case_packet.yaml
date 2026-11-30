@@ -1,0 +1,199 @@
+schema_version: 1
+project_root: ..
+curated_on: "2026-10-22"
+case_id: coronary_atherosclerosis
+disease:
+  id: MONDO:0021661
+  name: coronary atherosclerosis
+  name_zh: 冠状动脉粥样硬化
+  defining_hpo: HP:0001677
+  scope: 冠状动脉壁的粥样硬化；不是所有冠状动脉疾病，也不是早发单基因亚型。
+  broader_disease_id: MONDO:0005010
+  broader_disease_name: coronary artery disorder
+paths:
+  hpo_nodes: data/processed/hpo_nodes.parquet
+  obsolete_mapping: data/interim/obsolete_hpo_mapping.parquet
+  mondo_obo: data/raw/mondo/mondo-2026-07-06.obo
+  disease_phenotypes: data/processed/cardiovascular_disease_phenotypes.parquet
+  disease_genes: data/processed/cardiovascular_disease_genes.parquet
+  gwas: data/processed/gwas_gene_support.parquet
+  folds: data/folds
+  processed_root: data/processed/coronary_case_packets
+  source_root: data/interim/coronary_case_sources
+  output_root: outputs/cases/coronary_case_packets
+sources:
+  - id: hpo
+    kind: local_ontology
+    path_key: hpo_nodes
+    version: v2026-06-23
+    url: https://github.com/obophenotype/human-phenotype-ontology/releases/tag/v2026-06-23
+    use: identifier_and_definition
+  - id: mondo
+    kind: local_ontology
+    path_key: mondo_obo
+    version: releases/2026-07-06
+    url: https://github.com/monarch-initiative/mondo/releases/tag/v2026-07-06
+    use: disease_scope
+  - id: cad_rads
+    kind: consensus
+    doi: 10.1148/ryct.220183
+    pmid: "36339062"
+    title: CAD-RADS 2.0 — 2022 Coronary Artery Disease — Reporting and Data System
+    use: phenotype_scope_not_gene_validation
+    location: Abstract, classification framework
+    claim: 冠脉 CTA 报告分别描述狭窄、斑块负荷及修饰信息；不能将三者等同或假定所有病例均存在。
+  - id: scot_heart
+    kind: randomized_trial
+    doi: 10.1056/nejmoa1805971
+    pmid: "30145934"
+    title: Coronary CT Angiography and 5-Year Risk of Myocardial Infarction
+    use: symptoms_and_outcome_context
+    location: Abstract, Methods and primary endpoint
+    claim: 研究纳入稳定胸痛就诊者，心梗是随访结局；不能推出所有冠脉粥样硬化患者都有胸痛或心梗。
+  - id: low_attenuation
+    kind: post_hoc_cohort_analysis
+    doi: 10.1161/circulationaha.119.044720
+    pmid: "32174130"
+    title: Low-Attenuation Noncalcified Plaque on Coronary Computed Tomography Angiography Predicts Myocardial Infarction
+    use: imaging_context_not_gene_validation
+    location: Abstract, Methods and Results
+    claim: SCOT-HEART 的事后分析分别测量低衰减斑块、钙化和狭窄，并观察未来心梗；不是独立于 SCOT-HEART 的第二队列。
+  - id: ctt_ldl
+    kind: individual_participant_meta_analysis
+    doi: 10.1016/s0140-6736(10)61350-5
+    pmid: "21067804"
+    title: Efficacy and safety of more intensive lowering of LDL cholesterol
+    use: risk_factor_context
+    location: Abstract, Methods and Interpretation
+    claim: 降 LDL 干预降低血管事件风险；不能反推每个疾病病例都具有高胆固醇表型。
+  - id: aragam_cad
+    kind: gwas
+    doi: 10.1038/s41588-022-01233-6
+    pmid: "36474045"
+    title: Discovery and systematic characterization of risk variants and genes for coronary artery disease in over a million participants
+    use: quarantined_gene_evidence_candidate
+    location: Abstract, CAD GWAS and gene prioritization
+    claim: 研究范围是 CAD，包含多策略候选基因优先化；不能自动等同精确 MONDO 病种或当作已验证致病基因。
+  - id: mvp
+    kind: multi_trait_gwas
+    doi: 10.1126/science.adj1182
+    pmid: "39024449"
+    title: Diversity and scale — Genetic architecture of 2068 traits in the VA Million Veteran Program
+    use: quarantined_gene_evidence_candidate
+    location: Abstract; exact PheCode trait needs supplementary phenotype-definition review
+    claim: 多性状 GWAS 的文章摘要不能确认单个 PheCode 的病例定义；本地精确 trait 匹配仍需疾病范围和 variant-to-gene 核验。
+phenotypes:
+  - id: HP:0001677
+    label_zh: 冠状动脉粥样硬化
+    role: defining
+    references: [hpo, mondo]
+    location: HPO definition; MONDO term definition
+    note: 仅用于疾病定义性研究查询，不是患者记录、频率标注或完整表型谱。
+  - id: HP:0005145
+    label_zh: 冠状动脉狭窄
+    role: conditional_imaging
+    references: [hpo, cad_rads]
+    location: HPO definition; CAD-RADS abstract classification
+    note: 仅在有粥样硬化所致狭窄的独立观测或预先限定的影像研究场景中加入；不代表所有病变均阻塞。
+  - id: HP:0001717
+    label_zh: 冠状动脉钙化
+    role: conditional_imaging
+    references: [hpo, low_attenuation]
+    location: HPO definition; abstract Methods
+    note: HPO 包含内膜或中膜钙化；必须确认与冠脉斑块有关，非钙化斑块也存在。
+  - id: HP:0005292
+    label_zh: 冠状动脉内膜增厚
+    role: conditional_imaging
+    references: [hpo]
+    location: HPO label only; frozen ontology definition is empty
+    note: 术语存在不代表已建立该疾病的通用关联；需补充病理或影像出处及专家确认。
+  - id: HP:0001681
+    label_zh: 心绞痛
+    role: conditional_symptom
+    references: [hpo, scot_heart]
+    location: HPO definition; trial abstract Methods
+    note: 稳定胸痛队列不等于所有病例；需明确缺血性心绞痛，不可把所有胸痛直接映射过来。
+  - id: HP:0003124
+    label_zh: 高胆固醇血症
+    role: risk_factor
+    references: [hpo, ctt_ldl]
+    location: HPO definition; meta-analysis abstract
+    note: 默认不进入疾病核心查询；只有真实观测后才可作为分层或临床扩展输入。
+  - id: HP:0001658
+    label_zh: 心肌梗死
+    role: complication
+    references: [hpo, scot_heart, low_attenuation]
+    location: HPO definition; trial endpoint and cohort outcome
+    note: 不是每例均存在；研究未来心梗时不得把未来结局作为当前输入。
+  - id: HP:0033678
+    label_zh: 急性冠脉综合征
+    role: complication
+    references: [hpo]
+    location: HPO definition
+    note: 急性事件场景需另定义，不能并入所有稳定冠脉粥样硬化病例。
+  - id: HP:0005181
+    label_zh: 早发冠状动脉粥样硬化
+    role: subtype
+    references: [hpo]
+    location: HPO definition
+    note: 冻结 HPO 定义为 45 岁前；不能把早发或家族性亚型特征转移到广义疾病。
+  - id: HP:0012436
+    label_zh: 非闭塞性冠状动脉粥样硬化
+    role: subtype
+    references: [hpo]
+    location: HPO definition
+    note: 仅适用于预先限定的非闭塞亚型，不自动与阻塞性场景混用。
+  - id: HP:0100749
+    label_zh: 胸痛
+    role: nonspecific
+    references: [hpo, scot_heart]
+    location: HPO definition; trial inclusion setting
+    note: 低特异性主诉，不能据疾病名称自动推定存在，也不与心绞痛重复计权。
+  - id: HP:0002621
+    label_zh: 动脉粥样硬化
+    role: nonspecific
+    references: [hpo]
+    location: HPO definition
+    note: 更宽泛概念，默认不与冠脉特异 HPO 叠加以免冗余计权。
+  - id: HP:0004761
+    label_zh: 冠脉成形术后再狭窄
+    role: intervention_outcome
+    references: [hpo]
+    location: HPO label
+    note: 依赖治疗史，不是原始疾病的通用表型。
+  - id: HP:0025497
+    label_zh: 冠状动脉痉挛
+    role: alternative_mechanism
+    references: [hpo]
+    location: HPO definition
+    note: 短暂痉挛不等于粥样硬化，可共存但不能从当前病名推定。
+scenarios:
+  - id: plaque_with_stenosis
+    hpo_ids: [HP:0001677, HP:0005145]
+    required_observation: 影像确认冠脉粥样硬化且伴狭窄；需确定两项是否构成冗余信息。
+  - id: calcified_coronary_plaque
+    hpo_ids: [HP:0001677, HP:0001717]
+    required_observation: 影像确认冠脉粥样硬化且斑块钙化，排除孤立中膜钙化解释。
+  - id: atherosclerosis_with_angina
+    hpo_ids: [HP:0001677, HP:0001681]
+    required_observation: 明确缺血性心绞痛，不能仅以普通胸痛替代；专家审定后才启用。
+unmapped_features:
+  - original_label: 低衰减非钙化冠脉斑块负荷
+    source_id: low_attenuation
+    location: Abstract, Methods, percent plaque to vessel volume
+    reason: 本次未建立可靠 HPO 等价映射；不能用钙化或一般狭窄代替精细影像测量。
+    used_in_models: false
+gwas_traits:
+  - trait: Coronary atherosclerosis (PheCode 411.4)
+    scope: exact_label_candidate_requires_phenotype_definition_review
+    source_id: mvp
+  - trait: Coronary artery disease
+    scope: broader_than_target_not_equivalent
+    source_id: aragam_cad
+review_questions:
+  - 先研究广义冠脉粥样硬化，还是预先限定稳定性、阻塞性或钙化斑块亚型？不能按结果好坏再挑。
+  - 是否有经确认的影像或临床观测？没有时仅保留疾病定义性查询，扩展场景只作研究假设。
+  - 影像狭窄、钙化、心绞痛哪些有直接证据？不把未观测当阴性，也不编造出现频率和权重。
+  - 精确 PheCode 的病例定义是否覆盖本 MONDO 病种？需查 GWAS 原文补充材料，不做字符串等同。
+  - 外部验证能否提供未进入图、HiPhive 知识库或调参的新证据，并完成版本、重复来源及样本重叠检查？
+  - 冻结病例范围、输入和参数后再看独立证据；当前已读文献不得伪装为盲态留出验证。

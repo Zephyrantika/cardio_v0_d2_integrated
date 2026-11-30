@@ -1,0 +1,11 @@
+{
+  "archive": "outputs/cardio_holdout_round2/holdout_round2_20261027_v1.zip",
+  "archive_sha256": "327b4136a4eefc90114656cdc58f17395567e83d6bb9f5d5540131e523c1a22b",
+  "entry": "CARDIO_ROUND2_ENTRY.md",
+  "full_tests": 1015,
+  "manifest_sha256": "9bd30867a1702035bdec011f3c712bd8d26acc2df88d67726ba08ff5441d4ca9",
+  "private_patient_data_included": false,
+  "report": "docs/cardio_holdout_round2_results.md",
+  "run_id": "holdout_round2_20261027_v1",
+  "status": "complete"
+}

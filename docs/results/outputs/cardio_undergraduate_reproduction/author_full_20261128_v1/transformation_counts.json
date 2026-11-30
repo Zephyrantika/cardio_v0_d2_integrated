@@ -1,0 +1,11 @@
+{
+  "input_label_rows": 688,
+  "module_output_rows": 1356,
+  "output_label_pairs": 556,
+  "ppi_input_rows": 232869,
+  "ppi_output_edges": 232869,
+  "ppi_removed_records": 0,
+  "removed_label_rows": 132,
+  "unresolved_label_rows": 12,
+  "unresolved_member_records": 0
+}

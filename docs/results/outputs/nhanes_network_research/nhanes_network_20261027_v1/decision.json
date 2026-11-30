@@ -1,0 +1,20 @@
+{
+  "algorithm_upgrade_proven": false,
+  "clinical_calibration_approved": false,
+  "continuous_vs_equal_top100_overlap": [
+    100,
+    98
+  ],
+  "functional_45_min_q": 0.4092771115974218,
+  "independent_CAD_truth": 0,
+  "input_encoding_executed": true,
+  "new_blind_validation": false,
+  "next_priority": "define_endpoint_specific_branches_and_source_lineage_before_single_module_algorithm_comparison",
+  "people_encoded": 4289,
+  "primary_accepted_modules": 0,
+  "primary_candidate_modules": 58,
+  "primary_group_people": 696,
+  "profiles_run": 31,
+  "report_sha256": "6ae1629d2c3adaccfc102526a2423ee40374fab4048e3ae975dc6fa4a498a783",
+  "status": "retain_existing_default"
+}

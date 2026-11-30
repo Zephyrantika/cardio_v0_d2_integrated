@@ -1,0 +1,15 @@
+includes:
+  - g2p_audit.yaml
+
+hiphive_knowledge_audit:
+  interim_dir: "${PHENOTYPE_NETWORK_INTERIM_DIR:-data/interim}/hiphive_knowledge"
+  processed_dir: "${PHENOTYPE_NETWORK_PROCESSED_DIR:-data/processed}/hiphive_knowledge"
+  outputs_dir: "${PHENOTYPE_NETWORK_OUTPUTS_DIR:-outputs}/hiphive_knowledge"
+  g2p_run_id: g2p_cardiac_20261020
+  phenotype_database: "2512"
+  software_version: "15.1.0"
+  source_ref: "15.1.0"
+  external_validation_policy: never_read
+  hierarchy_transfer: forbidden
+  novel_unverified_assertions: quarantine
+  redistribution: not_authorized_by_this_audit

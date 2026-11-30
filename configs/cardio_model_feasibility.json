@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "run_id": "model_feasibility_20261125_v1",
+  "seed": 20261125,
+  "plan": "docs/cardio_model_feasibility_plan_20261125.md",
+  "processed": "data/processed/cardio_model_feasibility/model_feasibility_20261125_v1",
+  "output": "outputs/cardio_model_feasibility/model_feasibility_20261125_v1",
+  "raw": "data/raw/cardio_model_feasibility/model_feasibility_20261125_v1",
+  "current_entry": "configs/cardio_primary_ranking.json",
+  "c0_config": "configs/cardio_next_inference.json",
+  "reference_acceptance": "outputs/cardio_primary/primary_20261125_v1/acceptance/completion_manifest.json",
+  "reference_metrics": "outputs/cardio_primary/primary_20261125_v1/acceptance/main_functional_comparison.csv",
+  "functional_facts": "data/processed/cardio_condition_recovery/condition_recovery_20261117_v2/repaired_facts.parquet",
+  "context_features": "data/processed/cardio_context_effect/context_effect_20261116_v1/context_features.parquet",
+  "candidate_catalog": "data/processed/candidate_scope/candidate_scope_20261023/candidates.parquet",
+  "anchor_background": "data/processed/evidence_channels/channels_20261023/fold_0/phenotype_gene_edges.parquet",
+  "profiles": ["lipid", "lipid_inflammation"],
+  "branches": {
+    "pinnacle": "scripts/probe_cardio_pinnacle_resources.py",
+    "carnival": "scripts/probe_cardio_carnival.py"
+  },
+  "limits": {
+    "attempts_per_url": 2,
+    "maximum_file_bytes": 524288000,
+    "maximum_new_bytes": 2147483648,
+    "network_timeout_seconds": 25
+  },
+  "policy": {
+    "train_new_model": false,
+    "automatic_default_promotion": false,
+    "new_blind_validation": false,
+    "missing_evidence_is_negative": false,
+    "raw_overwrite": false,
+    "no_synthetic_scores_when_resources_missing": true,
+    "functional_labels_choose_anchors_or_parameters": false,
+    "CARNIVAL_native_HPO_support": false
+  }
+}

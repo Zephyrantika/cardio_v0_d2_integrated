@@ -1,0 +1,28 @@
+schema_version: 1
+release_id: evidence_store_20261030_v1
+parent_processed: data/processed/cardio_data_line/data_line_20261030_v1
+parent_output: outputs/cardio_data_line/data_line_20261030_v1
+processed: data/processed/cardio_evidence_store/evidence_store_20261030_v1
+output: outputs/cardio_evidence_store/evidence_store_20261030_v1
+references: docs/platform_data_organization_20261030.md
+documentation: data/raw/platform_organization/platforms_20261030_v1/documentation_receipt.json
+node_map: data/graphs/evidence_channels/channels_20261023/fold_0/human_complete/node_map.parquet
+private_gateway: docs/cardio_cohort_gateway.md
+endpoint_mapping:
+  LDL_uptake: ENDPOINT:cellular_LDL_uptake
+  LDL_uptake_selected_library: ENDPOINT:cellular_LDL_uptake
+  neutral_lipid_storage: ENDPOINT:neutral_lipid_storage
+  Lpa_uptake: ENDPOINT:cellular_Lpa_uptake
+  cell_fitness: ENDPOINT:cell_fitness
+  endothelial_LDL_uptake_transport_context: ENDPOINT:endothelial_LDL_assay
+policy:
+  branches: [lipid, urate, inflammation]
+  initial_benchmark: hepatic_LDL_uptake
+  patient_gene_pairing_available: false
+  clinical_validation_available: false
+  untouched_holdout_studies: 0
+  graph_rebuilt: false
+  model_retrained: false
+  schema_inspired_by_platforms_not_claimed_schema_conformant: true
+  preserve_original_identifiers_and_outcomes: true
+  outcome_tables_are_not_predictor_features: true

@@ -1,0 +1,123 @@
+{
+  "annotated_missed500_direct_top20": 0,
+  "annotated_missed500_direct_top500_but_rwr_outside": 12,
+  "annotated_missed500_positive_signal_rwr_rank_better": 25,
+  "annotated_missed500_positive_signal_rwr_rank_worse": 40,
+  "annotated_missed500_with_exact_query_signal": 65,
+  "annotated_missed500_without_exact_query_signal": 19,
+  "annotated_relations_outside_top500": 84,
+  "annotation_strata": {
+    "absent": {
+      "in_top20": 2,
+      "in_top500": 76,
+      "median_rank": 1392.0,
+      "relations": 209
+    },
+    "present": {
+      "in_top20": 93,
+      "in_top500": 260,
+      "median_rank": 96.5,
+      "relations": 344
+    }
+  },
+  "candidate_external_relations": 16,
+  "candidate_relations": 553,
+  "candidate_relations_with_positive_rwr_score": 553,
+  "external_validation_used": false,
+  "fixed_candidate_genes": 16606,
+  "fold_checks": [
+    {
+      "allowed_diseases": 7390,
+      "annotation_contributors": 7177,
+      "annotation_edges": 261552,
+      "embargoed_diseases": 581,
+      "fold": 0,
+      "forbidden_contributors": 0,
+      "reference_relations": 113,
+      "zero_weight_edges": 99
+    },
+    {
+      "allowed_diseases": 7389,
+      "annotation_contributors": 7178,
+      "annotation_edges": 260735,
+      "embargoed_diseases": 676,
+      "fold": 1,
+      "forbidden_contributors": 0,
+      "reference_relations": 114,
+      "zero_weight_edges": 93
+    },
+    {
+      "allowed_diseases": 7402,
+      "annotation_contributors": 7195,
+      "annotation_edges": 263090,
+      "embargoed_diseases": 730,
+      "fold": 2,
+      "forbidden_contributors": 0,
+      "reference_relations": 128,
+      "zero_weight_edges": 153
+    },
+    {
+      "allowed_diseases": 7396,
+      "annotation_contributors": 7185,
+      "annotation_edges": 263615,
+      "embargoed_diseases": 843,
+      "fold": 3,
+      "forbidden_contributors": 0,
+      "reference_relations": 108,
+      "zero_weight_edges": 101
+    },
+    {
+      "allowed_diseases": 7307,
+      "annotation_contributors": 7094,
+      "annotation_edges": 261790,
+      "embargoed_diseases": 900,
+      "fold": 4,
+      "forbidden_contributors": 0,
+      "reference_relations": 106,
+      "zero_weight_edges": 34
+    }
+  ],
+  "independently_checked_direct_scores_and_ranks": 553,
+  "interpretation": "Retrospective provenance audit, not a causal intervention or new efficacy test.",
+  "missing_annotation_diseases": 187,
+  "missing_annotation_relations": 209,
+  "missing_annotation_unique_genes": 185,
+  "missing_primary_reasons": {
+    "also_family_or_ancestor_evidence_embargoed": 90,
+    "only_query_disease_evidence_embargoed": 104,
+    "query_and_other_heldout_evidence_embargoed": 15
+  },
+  "missing_relations_in_top500": 76,
+  "missing_relations_outside_top500": 133,
+  "missing_with_unresolved_alternative": 6,
+  "new_predictions_or_tuning": false,
+  "reference_diseases": 451,
+  "reference_relations": 569,
+  "source_partitions": {
+    "genes": {
+      "input_records": 15944,
+      "output_records": 15517,
+      "removed_records": 427,
+      "unaccounted_records": 0
+    },
+    "phenotypes": {
+      "input_records": 285598,
+      "output_records": 280138,
+      "removed_records": 5460,
+      "unaccounted_records": 0
+    }
+  },
+  "source_removed_by_reason": {
+    "('genes_to_disease.txt', 'unresolved_disease')": 427,
+    "('phenotype.hpoa', 'duplicate_phenotype')": 32,
+    "('phenotype.hpoa', 'negative_phenotype')": 724,
+    "('phenotype.hpoa', 'unresolved_disease')": 1715,
+    "('phenotype.hpoa', 'zero_frequency')": 2989
+  },
+  "training_data_modified": false,
+  "unexplained_selection_or_edge_gaps": 0,
+  "unresolved_alternative_source_ids": [
+    "ORPHA:75249"
+  ],
+  "unresolved_source_identifiers": 2142
+}

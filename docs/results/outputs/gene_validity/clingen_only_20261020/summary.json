@@ -1,0 +1,332 @@
+{
+  "assertions": {
+    "classification_counts": {
+      "Definitive": 2311,
+      "Disputed": 200,
+      "Limited": 555,
+      "Moderate": 460,
+      "No Known Disease Relationship": 48,
+      "Refuted": 49,
+      "Strong": 84
+    },
+    "conflict_policy": "any current Disputed/Refuted plus positive canonical pair quarantines all MOIs",
+    "conflicting_unique_pairs": 3,
+    "decision_counts": {
+      "classification_not_prespecified_positive": 818,
+      "conflicting_pair_quarantined": 6,
+      "eligible": 2847,
+      "unresolved_moi": 29,
+      "unresolved_or_conflicting_disease": 7
+    },
+    "input_records": 3707,
+    "no_known_policy": "not positive; NOT interpreted as a confirmed negative",
+    "original_classification_counts": {
+      "Definitive": 2311,
+      "Disputed": 200,
+      "Limited": 555,
+      "Moderate": 460,
+      "No Known Disease Relationship": 48,
+      "Refuted": 49,
+      "Strong": 84
+    },
+    "output_records": 2847,
+    "removed_records": 860,
+    "support_policy": "one vote per source family/canonical pair/MOI; ClinGen overlap never independent",
+    "unaccounted_records": 0,
+    "unique_eligible_pairs": 2813,
+    "unresolved_identifiers": 36
+  },
+  "benchmark_parent_gate": {
+    "decision_counts": {
+      "conflicting_parent_assertions": 28,
+      "eligible_positive_parent": 12078,
+      "negative_or_zero_parent_assertion": 204
+    },
+    "derived_input_records": 12310,
+    "derived_output_audited_records": 12310,
+    "eligible_records": 12078,
+    "parent_assertion_counts": {
+      "negative_phenotype": 727,
+      "positive_phenotype": 281837,
+      "zero_frequency": 3034
+    },
+    "parent_input_records": 285598,
+    "parent_malformed_records": 0,
+    "parent_output_records": 285598,
+    "policy": "positive original-disease parent required; negative/conflict/unknown veto",
+    "rejected_records": 232,
+    "unresolved_parent_records": 0
+  },
+  "clingen_source_comparison": {
+    "canonical_pair_moi_in_both": 0,
+    "clingen_only": 3699,
+    "different_classifications": 0,
+    "gencc_only": 0,
+    "policy": "shared provenance; not an independent validation set",
+    "same_classifications": 0
+  },
+  "combined_gencc_clingen_audit": false,
+  "conclusion_scope": "evidence increment only; no ranking improvement demonstrated",
+  "default_graph_modified": false,
+  "disease_mapping": {
+    "input_records": 2171,
+    "output_records": 2164,
+    "removed_records": 7,
+    "unresolved_identifiers": 7
+  },
+  "external_validation_read": false,
+  "folds": [
+    {
+      "candidates_with_any_new_hpo_pair": 200,
+      "decision_counts": {
+        "embargoed_disease": 361,
+        "no_qualified_positive_hpo": 760,
+        "outside_fixed_candidates": 39,
+        "permitted": 1653
+      },
+      "derived_not_direct_hpo_evidence": true,
+      "embargo_diseases": 581,
+      "existing_permitted_disease_gene_pairs": 1450,
+      "fixed_candidates": 16606,
+      "fold": 0,
+      "forbidden_permitted_pairs": 0,
+      "forbidden_permitted_triples": 0,
+      "hpo_projection": {
+        "decision_counts": {
+          "permitted": 64173
+        },
+        "input_records": 64173,
+        "output_records": 64173,
+        "removed_records": 0,
+        "unaccounted_records": 0,
+        "unresolved_identifiers": 0
+      },
+      "input_records": 2813,
+      "new_hpo_source_diseases_not_previously_allowed": 42,
+      "new_permitted_disease_gene_pairs": 203,
+      "new_positive_hpo_gene_pairs": 8249,
+      "new_source_disease_gene_hpo_triples": 10783,
+      "newly_annotated_candidates": 3,
+      "output_records": 1653,
+      "removed_records": 1160,
+      "strict_train_diseases": 246,
+      "unaccounted_records": 0,
+      "unresolved_identifiers": 0
+    },
+    {
+      "candidates_with_any_new_hpo_pair": 188,
+      "decision_counts": {
+        "embargoed_disease": 373,
+        "no_qualified_positive_hpo": 750,
+        "outside_fixed_candidates": 37,
+        "permitted": 1653
+      },
+      "derived_not_direct_hpo_evidence": true,
+      "embargo_diseases": 676,
+      "existing_permitted_disease_gene_pairs": 1462,
+      "fixed_candidates": 16606,
+      "fold": 1,
+      "forbidden_permitted_pairs": 0,
+      "forbidden_permitted_triples": 0,
+      "hpo_projection": {
+        "decision_counts": {
+          "permitted": 64104
+        },
+        "input_records": 64104,
+        "output_records": 64104,
+        "removed_records": 0,
+        "unaccounted_records": 0,
+        "unresolved_identifiers": 0
+      },
+      "input_records": 2813,
+      "new_hpo_source_diseases_not_previously_allowed": 41,
+      "new_permitted_disease_gene_pairs": 191,
+      "new_positive_hpo_gene_pairs": 8136,
+      "new_source_disease_gene_hpo_triples": 10696,
+      "newly_annotated_candidates": 2,
+      "output_records": 1653,
+      "removed_records": 1160,
+      "strict_train_diseases": 244,
+      "unaccounted_records": 0,
+      "unresolved_identifiers": 0
+    },
+    {
+      "candidates_with_any_new_hpo_pair": 186,
+      "decision_counts": {
+        "embargoed_disease": 504,
+        "no_qualified_positive_hpo": 600,
+        "outside_fixed_candidates": 37,
+        "permitted": 1672
+      },
+      "derived_not_direct_hpo_evidence": true,
+      "embargo_diseases": 730,
+      "existing_permitted_disease_gene_pairs": 1483,
+      "fixed_candidates": 16606,
+      "fold": 2,
+      "forbidden_permitted_pairs": 0,
+      "forbidden_permitted_triples": 0,
+      "hpo_projection": {
+        "decision_counts": {
+          "nonpositive_or_missing_training_ic": 3,
+          "permitted": 65368
+        },
+        "input_records": 65371,
+        "output_records": 65368,
+        "removed_records": 3,
+        "unaccounted_records": 0,
+        "unresolved_identifiers": 0
+      },
+      "input_records": 2813,
+      "new_hpo_source_diseases_not_previously_allowed": 39,
+      "new_permitted_disease_gene_pairs": 189,
+      "new_positive_hpo_gene_pairs": 8033,
+      "new_source_disease_gene_hpo_triples": 10540,
+      "newly_annotated_candidates": 2,
+      "output_records": 1672,
+      "removed_records": 1141,
+      "strict_train_diseases": 256,
+      "unaccounted_records": 0,
+      "unresolved_identifiers": 0
+    },
+    {
+      "candidates_with_any_new_hpo_pair": 196,
+      "decision_counts": {
+        "embargoed_disease": 513,
+        "no_qualified_positive_hpo": 594,
+        "outside_fixed_candidates": 38,
+        "permitted": 1668
+      },
+      "derived_not_direct_hpo_evidence": true,
+      "embargo_diseases": 843,
+      "existing_permitted_disease_gene_pairs": 1469,
+      "fixed_candidates": 16606,
+      "fold": 3,
+      "forbidden_permitted_pairs": 0,
+      "forbidden_permitted_triples": 0,
+      "hpo_projection": {
+        "decision_counts": {
+          "nonpositive_or_missing_training_ic": 3,
+          "permitted": 64853
+        },
+        "input_records": 64856,
+        "output_records": 64853,
+        "removed_records": 3,
+        "unaccounted_records": 0,
+        "unresolved_identifiers": 0
+      },
+      "input_records": 2813,
+      "new_hpo_source_diseases_not_previously_allowed": 38,
+      "new_permitted_disease_gene_pairs": 199,
+      "new_positive_hpo_gene_pairs": 8066,
+      "new_source_disease_gene_hpo_triples": 10498,
+      "newly_annotated_candidates": 4,
+      "output_records": 1668,
+      "removed_records": 1145,
+      "strict_train_diseases": 259,
+      "unaccounted_records": 0,
+      "unresolved_identifiers": 0
+    },
+    {
+      "candidates_with_any_new_hpo_pair": 197,
+      "decision_counts": {
+        "embargoed_disease": 437,
+        "no_qualified_positive_hpo": 713,
+        "outside_fixed_candidates": 38,
+        "permitted": 1625
+      },
+      "derived_not_direct_hpo_evidence": true,
+      "embargo_diseases": 900,
+      "existing_permitted_disease_gene_pairs": 1425,
+      "fixed_candidates": 16606,
+      "fold": 4,
+      "forbidden_permitted_pairs": 0,
+      "forbidden_permitted_triples": 0,
+      "hpo_projection": {
+        "decision_counts": {
+          "permitted": 63272
+        },
+        "input_records": 63272,
+        "output_records": 63272,
+        "removed_records": 0,
+        "unaccounted_records": 0,
+        "unresolved_identifiers": 0
+      },
+      "input_records": 2813,
+      "new_hpo_source_diseases_not_previously_allowed": 39,
+      "new_permitted_disease_gene_pairs": 200,
+      "new_positive_hpo_gene_pairs": 8152,
+      "new_source_disease_gene_hpo_triples": 10611,
+      "newly_annotated_candidates": 4,
+      "output_records": 1625,
+      "removed_records": 1188,
+      "strict_train_diseases": 171,
+      "unaccounted_records": 0,
+      "unresolved_identifiers": 0
+    }
+  ],
+  "global": {
+    "already_in_hpo_disease_gene_source": 1606,
+    "eligible_unique_disease_gene_pairs": 2813,
+    "new_disease_gene_pairs": 1207,
+    "new_pairs_with_qualified_positive_hpo": 209,
+    "new_pairs_without_qualified_positive_hpo": 998
+  },
+  "hgnc_mapping": {
+    "decision_counts": {
+      "ambiguous_gene_mapping": 4,
+      "mapped": 44493,
+      "unresolved_ncbi_gene": 780
+    },
+    "input_records": 45277,
+    "malformed_records": 0,
+    "output_records": 44493,
+    "removed_records": 784,
+    "unaccounted_records": 0,
+    "unresolved_identifiers": 784
+  },
+  "parser": {
+    "clingen_preamble_policy": "nonassertion metadata lines excluded from assertion input counts",
+    "input_records": 3707,
+    "output_records": 3707,
+    "removed_records": 0,
+    "source_counts": {
+      "clingen": 3707
+    },
+    "source_scope": [
+      "clingen"
+    ],
+    "unresolved_identifiers": 0,
+    "withdrawal_policy": "export has no withdrawal status column; no historical withdrawal reconstruction"
+  },
+  "phenotype_parent_gate": {
+    "decision_counts": {
+      "conflicting_parent_assertions": 62,
+      "eligible_positive_parent": 280076
+    },
+    "derived_input_records": 280138,
+    "derived_output_audited_records": 280138,
+    "eligible_records": 280076,
+    "parent_assertion_counts": {
+      "negative_phenotype": 727,
+      "positive_phenotype": 281837,
+      "zero_frequency": 3034
+    },
+    "parent_input_records": 285598,
+    "parent_malformed_records": 0,
+    "parent_output_records": 285598,
+    "policy": "positive original-disease parent required; negative/conflict/unknown veto",
+    "rejected_records": 62,
+    "unresolved_parent_records": 0
+  },
+  "post_parse_conservation": {
+    "eligible_source_assertions": 2847,
+    "input_source_assertions": 3707,
+    "removed_source_assertions": 860,
+    "unaccounted_records": 0,
+    "unresolved_identifiers": 36
+  },
+  "source_scope": [
+    "clingen"
+  ],
+  "temporal_holdout": "not claimed; source snapshots postdate original benchmark"
+}

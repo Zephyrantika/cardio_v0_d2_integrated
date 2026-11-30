@@ -1,0 +1,43 @@
+schema_version: 1
+run_id: functional_20261027_v1
+raw: data/raw/cardio_functional_validation/functional_20261027_v1
+processed: data/processed/cardio_functional_validation/functional_20261027_v1
+output: outputs/cardio_functional_validation/functional_20261027_v1
+candidates: data/processed/candidate_scope/candidate_scope_20261023/candidates.parquet
+review: data/processed/cardio_evidence_review/review_20261027_v1
+source_review: data/processed/cardio_source_compare/source_compare_20261027_v2
+rankings:
+  hiphive: outputs/cardio_fusion/fusion_20261027_v1/rankings/hiphive.parquet
+  pops_cad2022: outputs/cardio_fusion/fusion_20261027_v1/rankings/pops_cad2022.parquet
+  hiphive_pops: outputs/cardio_fusion/fusion_20261027_v1/primary_ranking.parquet
+  hiphive_pops_l2g: outputs/cardio_fusion/fusion_20261027_v1/rankings/rrf_hiphive_cad2022_l2g.parquet
+  l2g_only: outputs/cardio_fusion/fusion_20261027_v1/rankings/l2g_only.parquet
+  clamped_mechanism: outputs/cardio_simplified/simplified_compare_20261026_final/mechanism_support_ranking.parquet
+  rwr_mechanism: outputs/cardio_simplified/simplified_compare_20261026_final/optional_rwr_ranking.parquet
+evaluation:
+  global_top_k: [100]
+  assayed_top_k: [100, 500]
+  significance: 0.05
+  neutral_lipid_endpoint: genome_wide_primary_basal_screen_only
+  neutral_lipid_threshold: BH_adjust_raw_casTLE_p_over_all_valid_primary_genes_not_controls
+  ldl_endpoint: primary_S1_and_S2_conditions_separately
+  ldl_threshold: author_MAGeCK_negative_or_positive_FDR_below_0.05
+  retest_used_as_unbiased_background: false
+  unmeasured_is_negative: false
+  measured_nonsignificant_is_disease_negative: false
+  ranking_retuned: false
+  disease_validation_approved: false
+  boundary_ties: report_frozen_order_and_expected_hits_over_equal_score_ties
+  multiplicity: BH_over_all_reported_enrichment_tests
+sources:
+  - key: neutral_lipid
+    doi: 10.1038/s41586-025-10064-4
+    pmid: '41741636'
+    pmcid: PMC13061601
+    primary_attachment: 41586_2025_10064_MOESM3_ESM.xlsx
+    role: Huh7_neutral_lipid_storage_functional_endpoint_not_CAD_gene_truth
+  - key: ldl
+    doi: 10.1371/journal.pgen.1009285
+    pmid: '33513160'
+    pmcid: PMC7875399
+    role: Huh7_LDL_uptake_functional_endpoint_not_CAD_gene_truth

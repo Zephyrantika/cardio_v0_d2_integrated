@@ -1,0 +1,43 @@
+{
+  "status": "input_prepared_official_execution_stopped",
+  "stop_reasons": [
+    "official_CARNIVAL_R_package_not_installed_in_existing_isolated_runtime",
+    "no_official_supported_CPLEX_CBC_or_Gurobi_executable_available",
+    "qualified_directed_signed_PKN_not_acquired"
+  ],
+  "trained": false,
+  "rankings_generated": false,
+  "calibration_executed": false,
+  "activity_input_preparation_executed": true,
+  "mechanism_independently_validated": false,
+  "target": "DHCR24",
+  "gene_id": "1718",
+  "source": "GSE221582",
+  "cell": "HepG2",
+  "qualification_path": "data/processed/cardio_model_feasibility/model_feasibility_20261125_v1/carnival/qualification.parquet",
+  "input_counts": {
+    "expression_genes": 18288,
+    "expression_samples": 15,
+    "contrast_samples": 6,
+    "collectri_edges": 42973
+  },
+  "output_counts": {
+    "response_roles": {
+      "activity_input": 14638,
+      "heldout_response_not_used_for_activity": 3649,
+      "target_self_QC_excluded": 1
+    },
+    "TF_activity_contrasts": 694,
+    "TF_activity_network_edges": 32195,
+    "PKN": {
+      "input_rows": 0,
+      "qualified_rows_before_dedup": 0,
+      "output_edges": 0,
+      "removed_rows": 0,
+      "unresolved_identifier_rows": 0
+    },
+    "official_mechanism_networks": 0,
+    "validated_mechanisms": 0
+  },
+  "scope": "real_input_readiness_not_CARNIVAL_execution_or_new_functional_discovery"
+}

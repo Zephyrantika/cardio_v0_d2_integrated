@@ -1,0 +1,199 @@
+{
+  "default_changed": false,
+  "diagnostic_not_production": true,
+  "independent_validation": false,
+  "masks": [
+    {
+      "boundary": "B",
+      "diagnostic_both_endpoints_positive": false,
+      "endpoints": [
+        {
+          "AP_above_original": false,
+          "AP_difference_lower_positive": false,
+          "Top500_not_lower": false,
+          "assay": "LDL_rich"
+        },
+        {
+          "AP_above_original": false,
+          "AP_difference_lower_positive": false,
+          "Top500_not_lower": false,
+          "assay": "goedeke2021"
+        }
+      ],
+      "mask": "mask_PPI"
+    },
+    {
+      "boundary": "B",
+      "diagnostic_both_endpoints_positive": false,
+      "endpoints": [
+        {
+          "AP_above_original": true,
+          "AP_difference_lower_positive": true,
+          "Top500_not_lower": true,
+          "assay": "LDL_rich"
+        },
+        {
+          "AP_above_original": true,
+          "AP_difference_lower_positive": false,
+          "Top500_not_lower": true,
+          "assay": "goedeke2021"
+        }
+      ],
+      "mask": "mask_gene_pathway"
+    },
+    {
+      "boundary": "B",
+      "diagnostic_both_endpoints_positive": false,
+      "endpoints": [
+        {
+          "AP_above_original": true,
+          "AP_difference_lower_positive": false,
+          "Top500_not_lower": false,
+          "assay": "LDL_rich"
+        },
+        {
+          "AP_above_original": true,
+          "AP_difference_lower_positive": false,
+          "Top500_not_lower": true,
+          "assay": "goedeke2021"
+        }
+      ],
+      "mask": "mask_HPO_hierarchy"
+    },
+    {
+      "boundary": "B",
+      "diagnostic_both_endpoints_positive": false,
+      "endpoints": [
+        {
+          "AP_above_original": true,
+          "AP_difference_lower_positive": false,
+          "Top500_not_lower": true,
+          "assay": "LDL_rich"
+        },
+        {
+          "AP_above_original": true,
+          "AP_difference_lower_positive": false,
+          "Top500_not_lower": true,
+          "assay": "goedeke2021"
+        }
+      ],
+      "mask": "mask_pathway_hierarchy"
+    },
+    {
+      "boundary": "B",
+      "diagnostic_both_endpoints_positive": false,
+      "endpoints": [
+        {
+          "AP_above_original": true,
+          "AP_difference_lower_positive": false,
+          "Top500_not_lower": false,
+          "assay": "LDL_rich"
+        },
+        {
+          "AP_above_original": false,
+          "AP_difference_lower_positive": false,
+          "Top500_not_lower": false,
+          "assay": "goedeke2021"
+        }
+      ],
+      "mask": "mask_PPI_without_experiments"
+    },
+    {
+      "boundary": "D",
+      "diagnostic_both_endpoints_positive": false,
+      "endpoints": [
+        {
+          "AP_above_original": true,
+          "AP_difference_lower_positive": false,
+          "Top500_not_lower": true,
+          "assay": "LDL_rich"
+        },
+        {
+          "AP_above_original": false,
+          "AP_difference_lower_positive": false,
+          "Top500_not_lower": true,
+          "assay": "goedeke2021"
+        }
+      ],
+      "mask": "mask_PPI"
+    },
+    {
+      "boundary": "D",
+      "diagnostic_both_endpoints_positive": false,
+      "endpoints": [
+        {
+          "AP_above_original": true,
+          "AP_difference_lower_positive": false,
+          "Top500_not_lower": true,
+          "assay": "LDL_rich"
+        },
+        {
+          "AP_above_original": true,
+          "AP_difference_lower_positive": false,
+          "Top500_not_lower": true,
+          "assay": "goedeke2021"
+        }
+      ],
+      "mask": "mask_gene_pathway"
+    },
+    {
+      "boundary": "D",
+      "diagnostic_both_endpoints_positive": false,
+      "endpoints": [
+        {
+          "AP_above_original": true,
+          "AP_difference_lower_positive": true,
+          "Top500_not_lower": true,
+          "assay": "LDL_rich"
+        },
+        {
+          "AP_above_original": true,
+          "AP_difference_lower_positive": false,
+          "Top500_not_lower": true,
+          "assay": "goedeke2021"
+        }
+      ],
+      "mask": "mask_HPO_hierarchy"
+    },
+    {
+      "boundary": "D",
+      "diagnostic_both_endpoints_positive": false,
+      "endpoints": [
+        {
+          "AP_above_original": true,
+          "AP_difference_lower_positive": false,
+          "Top500_not_lower": true,
+          "assay": "LDL_rich"
+        },
+        {
+          "AP_above_original": false,
+          "AP_difference_lower_positive": false,
+          "Top500_not_lower": true,
+          "assay": "goedeke2021"
+        }
+      ],
+      "mask": "mask_pathway_hierarchy"
+    },
+    {
+      "boundary": "D",
+      "diagnostic_both_endpoints_positive": false,
+      "endpoints": [
+        {
+          "AP_above_original": true,
+          "AP_difference_lower_positive": false,
+          "Top500_not_lower": true,
+          "assay": "LDL_rich"
+        },
+        {
+          "AP_above_original": false,
+          "AP_difference_lower_positive": false,
+          "Top500_not_lower": true,
+          "assay": "goedeke2021"
+        }
+      ],
+      "mask": "mask_PPI_without_experiments"
+    }
+  ],
+  "no_false_edge_fraction_claim": true,
+  "source_independence_established": false
+}

@@ -1,0 +1,25 @@
+{
+  "release_id": "trait_cells_20261102_v1",
+  "seed": 20261102,
+  "raw": "data/raw/cardio_trait_cells/trait_cells_20261102_v1",
+  "processed": "data/processed/cardio_trait_cells/trait_cells_20261102_v1",
+  "output": "outputs/cardio_trait_cells/trait_cells_20261102_v1",
+  "baseline_config": "configs/cardio_simplified.yaml",
+  "parent_seal": "outputs/cardio_public_background/public_background_20261101_v1/completion_manifest.json",
+  "parent_processed": "data/processed/cardio_public_background/public_background_20261101_v1",
+  "candidate_catalog": "data/processed/cardio_data_line/data_line_20261030_v1/candidate_dimension.parquet",
+  "draft": "C:/Users/ChenMingJun/Desktop/心血管项目万全/心血管横向draft.docx",
+  "private_gateway": "docs/cardio_cohort_gateway.md",
+  "queries": [
+    {"name": "lipid", "hpo_ids": ["HP:0003141"], "weights": [1.0], "traits": ["UKB_460K.biochemistry_LDLdirect"]},
+    {"name": "urate", "hpo_ids": ["HP:0002149"], "weights": [1.0], "traits": ["UKB_460K.biochemistry_Urate"]},
+    {"name": "inflammation", "hpo_ids": ["HP:0011227"], "weights": [1.0], "traits": ["UKB_460K.biochemistry_CreactiveProtein"]},
+    {"name": "lipid_inflammation", "hpo_ids": ["HP:0003141", "HP:0011227"], "weights": [0.5, 0.5], "traits": ["UKB_460K.biochemistry_LDLdirect", "UKB_460K.biochemistry_CreactiveProtein"]}
+  ],
+  "gwas": {"top_genes": 1000, "existing_edge_mix": 0.5, "weight_semantics": "MAGMA_association_z_not_signed_effect", "archive_year": 2022, "latest_GWAS_claim": false},
+  "atlas": {"dataset_version_id": "ad9f52c0-054b-4dc5-944c-46c376a544cf", "expected_cells": 259116, "maximum_cells_per_donor_celltype": 40, "minimum_cells_per_group": 10, "heldout_study_count": 3, "study_split": "first_three_sorted_by_sha256_of_seed_colon_study", "reference_compartments": ["macrophage", "endothelial cell", "smooth muscle cell"], "celltype_selection_from_trait_scores": false, "context_floor": 0.2, "unmeasured_genes": "neutral_factor_one_with_missingness_audit"},
+  "scdrs": {"version": "1.0.2", "n_ctrl": 1000, "weight_opt": "vs", "normalization": "raw_counts_library_10000_then_log1p", "separate_reference_roles": true, "covariates": "donor_dummies_plus_log_library_size", "minimum_trait_genes": 50},
+  "mechanism": {"arms": ["A_original", "B_trait", "C_trait_cell"], "cell_context": "equal_average_of_donor_mean_detection_in_three_prespecified_compartments_development_studies_only", "context_edges": "gene_gene_sqrt_activity_product_and_gene_pathway_activity_no_new_PPI_edges", "null_draws": 99, "null_bins": "gene_degree_5_by_reference_mean_5_bins", "null": "permute_MAGMA_Z_among_available_genes_within_fixed_bins_then_repeat_top1000_and_full_selection", "null_statistic": "maximum_module_sum_of_gene_potentials_div_sqrt_gene_count_after_total_gene_signal_normalization", "null_scope": "gene_assignment_specificity_not_original_matched_HPO_test", "edge_noise_runs": 20, "network_subsample_runs": 20, "algorithm_seed_runs": 10, "minimum_mean_jaccard": 0.6, "core_frequency": 0.8},
+  "evaluation": {"functional_endpoints": ["neutral_lipid_basal", "LDL_rich", "LDL_depleted"], "functional_queries": ["lipid", "lipid_inflammation"], "primary_metric": "AP_with_same_measured_gene_universe_all_arms", "top_k": [100, 500], "bootstrap_draws": 500, "known_assays_are_exposed": true, "promotion": "none_automatic", "clinical_accuracy_claim": false, "IVUS_validation": "not_evaluable"},
+  "policy": {"private_data_used": false, "historical_seals_read_only": true, "unlabelled_genes_are_confirmed_negative": false, "atlas_reference_holdout_is_independent_patient_validation": false, "causal_claim": false}
+}

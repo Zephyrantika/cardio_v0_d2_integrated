@@ -1,0 +1,10 @@
+includes:
+  - background_expansion.yaml
+
+ranking_diagnostics:
+  outputs_dir: "${PHENOTYPE_NETWORK_OUTPUTS_DIR:-outputs}/ranking_diagnostics"
+  bootstrap_iterations: 2000
+  alpha_policy: fixed_expansion_alpha
+  # Run all predeclared variants. Never choose a winner using outer-test labels.
+  semantic_methods: [semantic_bma, semantic_query_weighted]
+  ablation_methods: [rwr_hpo_gene, rwr_hpo_gene_ontology, rwr_no_pathways, rwr_no_ppi]

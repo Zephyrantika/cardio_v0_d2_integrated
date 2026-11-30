@@ -1,0 +1,2 @@
+# Optional reader for the official HDF5 file; not needed for core unit tests.
+h5py==3.16.0

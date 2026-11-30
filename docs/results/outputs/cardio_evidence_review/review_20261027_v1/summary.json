@@ -1,0 +1,77 @@
+{
+  "approved_independent_validation_records": 0,
+  "assay_qc": {
+    "endothelial": {
+      "input_rows": 2285,
+      "multi_target_or_unannotated_program_rows": 18,
+      "output_rows": 2285,
+      "program_rows": 302,
+      "program_unresolved_rows": 17,
+      "published_NA_error_cells_preserved_in_source_columns": 70,
+      "removed_rows": 0,
+      "unique_resolved_genes": 2162,
+      "unresolved_rows": 123
+    },
+    "smc2026": {
+      "independent_validation_records": 0,
+      "input_rows": 265,
+      "output_rows": 265,
+      "removed_rows": 0,
+      "unresolved_rows": 9
+    },
+    "vascular_ppi": {
+      "input_rows": 67107,
+      "output_rows": 67107,
+      "pair_overlap_checked": 3138,
+      "pair_overlap_unknown": 39,
+      "pair_rows": 3177,
+      "pairs_already_in_prediction_graph": 36,
+      "removed_rows": 0,
+      "unresolved_rows": 780
+    }
+  },
+  "by_method": {
+    "rrf_hiphive_cad2022": {
+      "candidates": 100,
+      "endothelial_assayed": 50,
+      "endothelial_significant_single_target_program_readout": 5,
+      "existing_human_exact_matches": 23,
+      "groups": {
+        "A_stable_core_path_positive_excess": 8,
+        "B_stable_module_path_positive_excess": 1,
+        "C_path_and_positive_excess": 42,
+        "evidence_gap": 49
+      },
+      "paths": 100,
+      "ppi_EC_interactors": 9,
+      "ppi_SMC_interactors": 14
+    },
+    "rrf_hiphive_cad2022_l2g": {
+      "candidates": 100,
+      "endothelial_assayed": 54,
+      "endothelial_significant_single_target_program_readout": 4,
+      "existing_human_exact_matches": 14,
+      "groups": {
+        "A_stable_core_path_positive_excess": 8,
+        "B_stable_module_path_positive_excess": 1,
+        "C_path_and_positive_excess": 33,
+        "evidence_gap": 58
+      },
+      "paths": 97,
+      "ppi_EC_interactors": 6,
+      "ppi_SMC_interactors": 11
+    }
+  },
+  "candidate_rows": 200,
+  "candidate_union": 134,
+  "candidate_union_existing_human_exact_matches": 23,
+  "candidate_union_node_sensitivity_measured": 4,
+  "candidate_union_path_coverage": 131,
+  "new_recall_or_accuracy_claim": false,
+  "rankings_modified": false,
+  "removed_candidate_rows": 0,
+  "same_publication_validation_papers_blocked": 15,
+  "unresolved_candidate_ids": 0,
+  "validation_papers_pending": 4,
+  "validation_papers_total": 19
+}

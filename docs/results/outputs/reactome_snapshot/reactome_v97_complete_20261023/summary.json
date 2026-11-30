@@ -1,0 +1,236 @@
+{
+  "additional_source_bytes": 31419165,
+  "comparison": {
+    "historical_to_legacy_recleaned": {
+      "added": 472,
+      "after_edges": 52894,
+      "before_edges": 53328,
+      "removed": 906,
+      "retained": 52422
+    },
+    "legacy_recleaned_to_complete": {
+      "added": 56849,
+      "after_edges": 102202,
+      "before_edges": 52894,
+      "removed": 7541,
+      "retained": 45353
+    },
+    "main_scope": {
+      "candidates": 65692,
+      "complete_with_pathways": 11060,
+      "complete_without_pathways": 54632,
+      "legacy_recleaned_with_pathways": 5995,
+      "lost_support": 3,
+      "newly_supported": 5068
+    },
+    "matched_legacy_scope": {
+      "candidates": 16403,
+      "complete_with_pathways": 10875,
+      "complete_without_pathways": 5528,
+      "legacy_recleaned_with_pathways": 5995,
+      "lost_support": 3,
+      "newly_supported": 4883
+    }
+  },
+  "complete": {
+    "all_retained_genes_in_candidate_scope": true,
+    "canonical_edges_unique": true,
+    "gene_pathway": {
+      "decision_counts": {
+        "confirmed_nonhuman_entity": 1599,
+        "duplicate_canonical_edge": 11374,
+        "excluded_pathway_size": 42734,
+        "included": 102202,
+        "invalid_gene_identifier": 232,
+        "not_human_pathway": 628623,
+        "unresolved_gene_identity": 1430
+      },
+      "ends_with_newline": true,
+      "input_records": 788194,
+      "malformed_records": 0,
+      "output_records": 102202,
+      "removed_records": 685992,
+      "unresolved_identifiers": 1662
+    },
+    "genes_with_edges": 11060,
+    "hierarchy": {
+      "decision_counts": {
+        "excluded_pathway_size": 987,
+        "included": 1912,
+        "not_human_pathway": 20818
+      },
+      "ends_with_newline": true,
+      "input_records": 23717,
+      "malformed_records": 0,
+      "output_records": 1912,
+      "removed_records": 21805,
+      "unresolved_identifiers": 0
+    },
+    "identity_resolution": {
+      "candidate_definition": "all valid human gene_info IDs",
+      "canonical_legacy_candidates": 11363,
+      "evaluation_labels_used": false,
+      "expanded_candidates": 193953,
+      "gene_history": {
+        "input_records": 166633,
+        "output_records": 166633,
+        "removed_records": 0,
+        "unresolved_identifiers": 0
+      },
+      "gene_info": {
+        "input_records": 193953,
+        "output_records": 193953,
+        "removed_records": 0,
+        "unresolved_identifiers": 0
+      },
+      "gene_type_counts": {
+        "biological-region": 128261,
+        "ncRNA": 22747,
+        "other": 846,
+        "protein-coding": 20575,
+        "pseudo": 17512,
+        "rRNA": 781,
+        "scRNA": 4,
+        "snRNA": 175,
+        "snoRNA": 1200,
+        "tRNA": 655,
+        "unknown": 1197
+      },
+      "legacy_candidates": 11766,
+      "new_candidates": 182590,
+      "no_evidence_policy": "retain candidate; report no evidence, never invent a score",
+      "unresolved_legacy_candidates": 403
+    },
+    "metadata": {
+      "decision_counts": {
+        "included": 2883,
+        "not_human_pathway": 20720
+      },
+      "ends_with_newline": true,
+      "input_records": 23603,
+      "malformed_records": 0,
+      "output_records": 2883,
+      "removed_records": 20720,
+      "unresolved_identifiers": 0
+    },
+    "participant_identity": {
+      "catalogue_resolution_note": "identity_resolution reports catalogue/history lookup only; lookup failures include independently confirmed nonhuman entities",
+      "confirmed_human_original_ids": 11363,
+      "confirmed_human_outside_candidate_scope": 0,
+      "confirmed_nonhuman_original_ids": 202,
+      "input_unique_original_ids": 11766,
+      "unresolved_original_ids": 201
+    },
+    "pathways_included": 2136,
+    "schema_gate_passed": true
+  },
+  "default_modified": false,
+  "evaluation_labels_read": false,
+  "external_validation_read": false,
+  "gate_passed": true,
+  "gene_history_source": {
+    "input_records": 27536895,
+    "malformed_records": 0,
+    "other_species_audit": "taxon counts plus first/last physical source rows; raw is retained",
+    "other_species_records": 27370262,
+    "output_records": 166633,
+    "removed_records": 27370262,
+    "unresolved_identifiers": 0
+  },
+  "legacy_is_exact_prefix": true,
+  "legacy_recleaned": {
+    "all_retained_genes_in_candidate_scope": true,
+    "canonical_edges_unique": true,
+    "gene_pathway": {
+      "decision_counts": {
+        "confirmed_nonhuman_entity": 1599,
+        "duplicate_canonical_edge": 5843,
+        "excluded_pathway_size": 13731,
+        "included": 52894,
+        "not_human_pathway": 460415
+      },
+      "ends_with_newline": false,
+      "input_records": 534483,
+      "malformed_records": 1,
+      "output_records": 52894,
+      "removed_records": 481589,
+      "unresolved_identifiers": 1
+    },
+    "genes_with_edges": 5995,
+    "hierarchy": {
+      "decision_counts": {
+        "excluded_pathway_size": 1221,
+        "included": 1678,
+        "not_human_pathway": 20818
+      },
+      "ends_with_newline": true,
+      "input_records": 23717,
+      "malformed_records": 0,
+      "output_records": 1678,
+      "removed_records": 22039,
+      "unresolved_identifiers": 0
+    },
+    "identity_resolution": {
+      "candidate_definition": "all valid human gene_info IDs",
+      "canonical_legacy_candidates": 6147,
+      "evaluation_labels_used": false,
+      "expanded_candidates": 193953,
+      "gene_history": {
+        "input_records": 166633,
+        "output_records": 166633,
+        "removed_records": 0,
+        "unresolved_identifiers": 0
+      },
+      "gene_info": {
+        "input_records": 193953,
+        "output_records": 193953,
+        "removed_records": 0,
+        "unresolved_identifiers": 0
+      },
+      "gene_type_counts": {
+        "biological-region": 128261,
+        "ncRNA": 22747,
+        "other": 846,
+        "protein-coding": 20575,
+        "pseudo": 17512,
+        "rRNA": 781,
+        "scRNA": 4,
+        "snRNA": 175,
+        "snoRNA": 1200,
+        "tRNA": 655,
+        "unknown": 1197
+      },
+      "legacy_candidates": 6349,
+      "new_candidates": 187806,
+      "no_evidence_policy": "retain candidate; report no evidence, never invent a score",
+      "unresolved_legacy_candidates": 202
+    },
+    "metadata": {
+      "decision_counts": {
+        "included": 2883,
+        "not_human_pathway": 20720
+      },
+      "ends_with_newline": true,
+      "input_records": 23603,
+      "malformed_records": 0,
+      "output_records": 2883,
+      "removed_records": 20720,
+      "unresolved_identifiers": 0
+    },
+    "participant_identity": {
+      "catalogue_resolution_note": "identity_resolution reports catalogue/history lookup only; lookup failures include independently confirmed nonhuman entities",
+      "confirmed_human_original_ids": 6147,
+      "confirmed_human_outside_candidate_scope": 0,
+      "confirmed_nonhuman_original_ids": 202,
+      "input_unique_original_ids": 6349,
+      "unresolved_original_ids": 0
+    },
+    "pathways_included": 1791,
+    "schema_gate_passed": false
+  },
+  "ranking_computed": false,
+  "same_release_auxiliary_files_identical": true,
+  "source_completeness_basis": "pinned_HTTP_byte_count_and_full_TSV_schema; no_publisher_SHA_for_mapping",
+  "status": "snapshot_ready_not_ranked",
+  "version": "97"
+}

@@ -1,0 +1,19 @@
+{
+  "run_id": "seed_recovery_20261121_v1",
+  "seed": 20261121,
+  "plan": "docs/cardio_seed_recovery_protocol_20261121.md",
+  "processed": "data/processed/cardio_seed_recovery/seed_recovery_20261121_v1",
+  "output": "outputs/cardio_seed_recovery/seed_recovery_20261121_v1",
+  "parent": "outputs/cardio_typed_graph/typed_graph_20261119_v1/completion_manifest.json",
+  "task_config": "configs/cardio_task_evidence.json",
+  "typed_processed": "data/processed/cardio_typed_graph/typed_graph_20261119_v1",
+  "lineage": "data/processed/evidence_channels/channels_20261023/fold_0/phenotype_gene_edges.parquet",
+  "programs": "data/processed/cardio_data_completion/data_completion_20261118_v1/all_batch_program_responses.parquet",
+  "historical_ledger": "data/processed/cardio_data_chain/data_chain_20261114_v2/gene_evidence.parquet",
+  "endpoints": [{"assay":"LDL_rich","direction":"any"}, {"assay":"goedeke2021","direction":"decrease"}],
+  "split": {"fractions":[0.2,0.5],"repeats":5},
+  "matching": {"draws":99,"pool_size":20,"batch_size":8},
+  "solver": {"continuation":0.7,"tolerance":1e-10,"max_iterations":500,"trajectory_steps":20},
+  "evaluation": {"top_k":[10,20,100,500]},
+  "policy": {"diagnostic_label_assistance":true,"default_changed":false,"new_downloads":false,"new_independent_validation":false,"train_graph_modified":false}
+}

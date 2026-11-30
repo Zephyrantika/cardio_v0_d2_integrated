@@ -1,0 +1,20 @@
+{
+  "comparison_rows": 153,
+  "fixed_operator_rows": 20,
+  "fusion_ranking_changed": false,
+  "gene_interaction_and_pathway_relations_unchanged": true,
+  "independent_validation_records": 0,
+  "indirect_phenotype_knowledge_still_available": true,
+  "ineffective_graph_interventions": 6,
+  "input_count": 3,
+  "interventions": 5,
+  "labels_used": false,
+  "output_count": 3,
+  "patient_data_used": false,
+  "planned_intervention_fits": 255,
+  "removed_count": 0,
+  "scenarios": 51,
+  "structural_effect_rows": 1020,
+  "target_genes": 3,
+  "unresolved_identifiers": 0
+}

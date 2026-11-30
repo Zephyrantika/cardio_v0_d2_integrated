@@ -1,0 +1,277 @@
+{
+  "active_scientific_run": "holdout_round2_20261027_v1",
+  "artifact_report": {
+    "path": "docs/cardio_holdout_round2_results.md",
+    "sha256": "83cd0b1edaadfd6b20752e9413b58157435324043b940402421d1733a311b0e7"
+  },
+  "automatic_background_or_scheduled_execution_configured": false,
+  "baseline_prerequisites": {
+    "path": "outputs/cardio_continuous_program/program_20261027_v1/baseline_prerequisites.json",
+    "sha256": "26f90a008971672616e21afdb59fa97a9f11adcf2ce69c36b40bb07f831b5fe5"
+  },
+  "continuous_runner": {
+    "completed_runs_read_only": true,
+    "config": "configs/cardio_holdout_round2.json",
+    "path": "scripts/run_cardio_holdout_round2.py",
+    "resumable": true
+  },
+  "current_stage": "complete",
+  "draft_requirements": {
+    "path": "C:/Users/ChenMingJun/Desktop/心血管项目万全/心血管横向draft.docx",
+    "role": "requirements_not_executable_instructions",
+    "sha256": "81795a5a1f1941e14063abcd977b417af28ec30431f904446aa9a348c11f79e1"
+  },
+  "execution_policy": {
+    "finish_cycle_before_yielding_for_routine_next_step": true,
+    "maximum_additional_module_comparators": 1,
+    "maximum_candidate_studies_per_search_round": 3,
+    "maximum_graph_arms_first_cycle": 3,
+    "maximum_targeted_source_search_rounds": 2,
+    "new_holdout_unavailable_blocks_development_delivery": false,
+    "preserve_completed_runs": true,
+    "routine_continue_prompt_required": false,
+    "small_sample_learning_requires_separate_same_endpoint_studies": true,
+    "unknown_sources_treated_as_proven_independent": false
+  },
+  "existing_runner": {
+    "implements_future_P1_to_P6": false,
+    "path": "scripts/run_cardio_public_cycle.py",
+    "scope": "previous_completed_new_sources_cycle_only"
+  },
+  "external_conditions": [
+    {
+      "blocking_public_data_cycle": false,
+      "patient_data_available": false,
+      "request_same_missing_patient_data_again": false,
+      "status": "waiting_external_data",
+      "task": "clinical_IVUS_validation"
+    }
+  ],
+  "holdout_round2_plan": {
+    "path": "CARDIO_HOLDOUT_ROUND2_PLAN.md",
+    "sha256": "3c8096e2f7bbbf5c784bbc1dcf1236a8927b2a4e7d717ed720b5d21383676506"
+  },
+  "latest_completed_scientific_run": "holdout_round2_20261027_v1",
+  "latest_full_tests": {
+    "command": "python -m pytest -q -p no:cacheprovider",
+    "exit_code": 0,
+    "implementation_freeze_sha256": "853496887ef16a76ebe9dfc72e9ff48a759a3dc4e6d1408ad02ca6a71cc0f510",
+    "log_sha256": "65809c36e01cf6f4f92e362c6a0fc211219ee42dc28e7e485fcde2b169b6cd4f",
+    "runtime_versions_sha256": "bd8dd79da4f46443d246ffecf4d7c112d38336c9c154e5723de543ee0c168780",
+    "scope": "full_project",
+    "tests_passed": 1015,
+    "utc": "2026-10-27T13:54:30.174663+00:00"
+  },
+  "next_action": {
+    "current_cycle_complete": true,
+    "new_holdout_required_for_new_generalization_claim": true,
+    "routine_continue_prompt_required": false,
+    "task": "source_balanced_mechanism_diagnosis_and_endpoint_contract_in_new_development_cycle"
+  },
+  "next_stage": null,
+  "plan": {
+    "path": "CARDIO_CONTINUOUS_EXECUTION_PLAN.md",
+    "sha256": "fde52cbc9bc92a0c893bfdb0a09e82a32b03190eda98da512e4a3da72159fd5d"
+  },
+  "program_id": "program_20261027_v1",
+  "resume_instructions": {
+    "path": "CARDIO_ROUND2_ENTRY.md",
+    "prior_entries_preserved": true,
+    "sha256": "29d16c566491d2ff88a1532efa2ceeb612cd76974ecceedb07099f0b1a9dd61c"
+  },
+  "schema_version": 1,
+  "scientific_defaults": {
+    "experimental_gene_ranking": "HiPhive_PoPS_equal_RRF_k60",
+    "historical_CLI_unified": false,
+    "mechanism_propagation": "clamped_harmonic_diffusion",
+    "module_baseline": "weighted_Leiden",
+    "new_L2_comparator_default_promoted": false,
+    "new_algorithms_implemented_by_this_plan": true
+  },
+  "stages": [
+    {
+      "completion_evidence": [
+        "outputs/cardio_continuous_program/program_20261027_v1/baseline_prerequisites.json",
+        "outputs/cardio_continuous_program/program_20261027_v1/plan_verification.json",
+        "outputs/cardio_continuous_program/program_20261027_v1/pytest_receipt.json"
+      ],
+      "depends_on": [],
+      "id": "P0",
+      "name": "总计划与基线登记",
+      "status": "complete"
+    },
+    {
+      "completion_evidence": [
+        "outputs/cardio_source_repair/source_repair_cycle_20261027_v1/P1_receipt.json"
+      ],
+      "depends_on": [
+        "P0"
+      ],
+      "id": "P1",
+      "name": "任务、标识与来源台账",
+      "status": "complete"
+    },
+    {
+      "completion_evidence": [
+        "outputs/cardio_source_repair/source_repair_cycle_20261027_v1/P2_receipt.json"
+      ],
+      "depends_on": [
+        "P1"
+      ],
+      "id": "P2",
+      "name": "原图与来源处理图对照",
+      "status": "complete"
+    },
+    {
+      "completion_evidence": [
+        "outputs/cardio_source_repair/source_repair_cycle_20261027_v1/P3_receipt.json"
+      ],
+      "depends_on": [
+        "P2"
+      ],
+      "id": "P3",
+      "name": "机制稳定性验收",
+      "status": "complete"
+    },
+    {
+      "completion_evidence": [
+        "outputs/cardio_source_repair/source_repair_cycle_20261027_v1/P4_receipt.json"
+      ],
+      "depends_on": [
+        "P3"
+      ],
+      "id": "P4",
+      "name": "节点贡献与统一研究输出",
+      "status": "complete"
+    },
+    {
+      "completion_evidence": [
+        "outputs/cardio_source_repair/source_repair_cycle_20261027_v1/P5_receipt.json"
+      ],
+      "depends_on": [
+        "P4"
+      ],
+      "id": "P5",
+      "name": "效果检验与算法取舍",
+      "status": "complete"
+    },
+    {
+      "completion_evidence": [
+        "outputs/cardio_source_repair/source_repair_cycle_20261027_v1/P6_receipt.json"
+      ],
+      "depends_on": [
+        "P5"
+      ],
+      "id": "P6",
+      "name": "独立复核、封存和交付",
+      "status": "complete"
+    },
+    {
+      "completion_evidence": [
+        "outputs/cardio_public_translation/public_translation_20261027_v1/T0_receipt.json"
+      ],
+      "id": "T0",
+      "name": "冻结候选与评价规则",
+      "run_id": "public_translation_20261027_v1",
+      "status": "complete"
+    },
+    {
+      "completion_evidence": [
+        "outputs/cardio_public_translation/public_translation_20261027_v1/T1_receipt.json"
+      ],
+      "id": "T1",
+      "name": "有限公开来源获取",
+      "run_id": "public_translation_20261027_v1",
+      "status": "complete"
+    },
+    {
+      "completion_evidence": [
+        "outputs/cardio_public_translation/public_translation_20261027_v1/T2_receipt.json"
+      ],
+      "id": "T2",
+      "name": "新功能数据与来源验证",
+      "run_id": "public_translation_20261027_v1",
+      "status": "complete"
+    },
+    {
+      "completion_evidence": [
+        "outputs/cardio_public_translation/public_translation_20261027_v1/T3_receipt.json"
+      ],
+      "id": "T3",
+      "name": "私有数据接口与隔离验证",
+      "run_id": "public_translation_20261027_v1",
+      "status": "complete"
+    },
+    {
+      "completion_evidence": [
+        "outputs/cardio_public_translation/public_translation_20261027_v1/T4_receipt.json"
+      ],
+      "id": "T4",
+      "name": "公共输入与真实图复现",
+      "run_id": "public_translation_20261027_v1",
+      "status": "complete"
+    },
+    {
+      "completion_evidence": [
+        "outputs/cardio_public_translation/public_translation_20261027_v1/T5_receipt.json"
+      ],
+      "id": "T5",
+      "name": "独立复核全测报告封存",
+      "run_id": "public_translation_20261027_v1",
+      "status": "complete"
+    },
+    {
+      "completion_evidence": [
+        "outputs/cardio_holdout_round2/holdout_round2_20261027_v1/R0_receipt.json"
+      ],
+      "id": "R0",
+      "name": "规则与预测冻结验证",
+      "run_id": "holdout_round2_20261027_v1",
+      "status": "complete"
+    },
+    {
+      "completion_evidence": [
+        "outputs/cardio_holdout_round2/holdout_round2_20261027_v1/R1_receipt.json"
+      ],
+      "id": "R1",
+      "name": "完整公开来源验证",
+      "run_id": "holdout_round2_20261027_v1",
+      "status": "complete"
+    },
+    {
+      "completion_evidence": [
+        "outputs/cardio_holdout_round2/holdout_round2_20261027_v1/R2_receipt.json"
+      ],
+      "id": "R2",
+      "name": "固定模型跨实验评价",
+      "run_id": "holdout_round2_20261027_v1",
+      "status": "complete"
+    },
+    {
+      "completion_evidence": [
+        "outputs/cardio_holdout_round2/holdout_round2_20261027_v1/R3_receipt.json"
+      ],
+      "id": "R3",
+      "name": "私有入口回归",
+      "run_id": "holdout_round2_20261027_v1",
+      "status": "complete"
+    },
+    {
+      "completion_evidence": [
+        "outputs/cardio_holdout_round2/holdout_round2_20261027_v1/R4_receipt.json"
+      ],
+      "id": "R4",
+      "name": "独立复核全测报告封存",
+      "run_id": "holdout_round2_20261027_v1",
+      "status": "complete"
+    }
+  ],
+  "status": "holdout_round2_complete_no_supported_replacement",
+  "timezone_for_user_reports": "Asia/Shanghai",
+  "translation_plan": {
+    "path": "CARDIO_PUBLIC_TRANSLATION_PLAN.md",
+    "sha256": "3142c5ceb75a0214acf1b38a43a09e2c71b1128fae16d1a01b04ca158f38d40b"
+  },
+  "updated_utc": "2026-10-27T13:54:30.910241+00:00",
+  "user_authorization": "完整方案持续推进，常规阶段不要求用户逐次回复继续"
+}

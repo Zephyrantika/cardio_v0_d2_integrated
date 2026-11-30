@@ -1,0 +1,56 @@
+schema_version: 1
+run_id: new_sources_20261027_v1
+raw: data/raw/cardio_new_sources/new_sources_20261027_v1
+processed: data/processed/cardio_new_sources/new_sources_20261027_v1
+output: outputs/cardio_new_sources/new_sources_20261027_v1
+candidates: data/processed/candidate_scope/candidate_scope_20261023/candidates.parquet
+review: data/processed/cardio_evidence_review/review_20261027_v1
+rankings:
+  hiphive: outputs/cardio_fusion/fusion_20261027_v1/rankings/hiphive.parquet
+  pops_cad2022: outputs/cardio_fusion/fusion_20261027_v1/rankings/pops_cad2022.parquet
+  hiphive_pops: outputs/cardio_fusion/fusion_20261027_v1/primary_ranking.parquet
+  lipid_mechanism: outputs/cardio_branch_modules/branch_modules_20261027_v1/branches/lipid/mechanism_support_ranking.parquet
+  mixed_mechanism: outputs/nhanes_network_research/nhanes_network_20261027_v1/profiles/I_111_continuous/mechanism_support_ranking.parquet
+evaluation:
+  primary_endpoint: HepG2_lovastatin_GI
+  secondary_endpoints: [HeLa_lovastatin_GI, Huh7_Lpa_uptake]
+  global_top_k: [100]
+  assayed_top_k: [100, 500]
+  multiplicity: BH_over_all_reported_ranking_endpoint_scope_tests
+  significance: 0.05
+  boundary_ties: report_frozen_order_and_exact_score_tie_expected_hits
+  unmeasured_as_negative: false
+  disease_validation_approved: false
+  ranking_retuned: false
+  alternative_threshold_search: false
+  missing_complete_outcomes: exclude_endpoint_record_access_failure
+  model_promotion: requires_separate_same_endpoint_study_support_not_met_by_different_endpoints
+sources:
+  - key: cholesterol
+    doi: 10.1186/s13059-025-03531-8
+    pmid: '40098013'
+    pmcid: PMC11912599
+    attachment: 13059_2025_3531_MOESM2_ESM.xlsx
+    endpoints: [HepG2_lovastatin_GI, HeLa_lovastatin_GI]
+    hit_rule: author_beta_lovastatin_minus_vehicle_le_minus0.2_and_lovastatin_le_minus0.3
+    hit_rule_is_fdr: false
+    screen3: excluded_different_LDLR_KO_clonal_HeLa_context
+    independent_research_units: 1
+    cell_fitness_not_direct_LDL_uptake: true
+  - key: lpa
+    doi: 10.1016/j.atherosclerosis.2025.119174
+    pmid: '40174266'
+    pmcid: PMC12011201
+    preprint_pmcid: PMC11100788
+    endpoints: [Huh7_Lpa_uptake]
+    hit_rule: author_MAGeCK_negative_or_positive_FDR_lt_0.05
+    independent_research_units: 1
+    same_team_library_cell_line_as_prior_LDL: true
+    preprint_and_final_count_as_one_study: true
+    new_experiment_does_not_establish_pretrained_source_disjointness: true
+algorithm_comparison:
+  new_supervised_model_enabled: false
+  reason: no_separate_same_endpoint_study_with_compatible_outcome_definition_for_training_and_holdout
+  repeated_conditions_as_independent_studies: false
+  small_sample_learner_fitted_to_current_test_outcomes: false
+  baseline_default_replacement: false

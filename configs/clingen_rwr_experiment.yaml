@@ -1,0 +1,12 @@
+includes:
+  - clingen_validity_audit.yaml
+
+clingen_rwr_experiment:
+  source_run_id: clingen_only_20261020_final
+  data_dir: "${PHENOTYPE_NETWORK_PROCESSED_DIR:-data/processed}/clingen_rwr"
+  graphs_dir: "${PHENOTYPE_NETWORK_GRAPHS_DIR:-data/graphs}/clingen_rwr"
+  outputs_dir: "${PHENOTYPE_NETWORK_OUTPUTS_DIR:-outputs}/clingen_rwr"
+  bootstrap_iterations: 2000
+  external_validation_policy: never_read
+  alpha_policy: fixed_historical_validation
+  control_policy: matched_positive_parent_gate

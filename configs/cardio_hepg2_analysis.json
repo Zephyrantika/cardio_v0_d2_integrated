@@ -1,0 +1,21 @@
+{
+  "retrospective": true,
+  "source_schema_seen_before_freeze": true,
+  "source_expression_outcomes_seen_before_freeze": false,
+  "source_axis": "145473_cells_by_9624_author_retained_genes_not_all_human_transcripts",
+  "source_X": "contiguous_float32_offset2048_candidate_counts_validate_integer_nonnegative_and_library_mass",
+  "programs": ["R-HSA-191273", "R-HSA-1655829", "R-HSA-8964038", "R-HSA-8856828", "R-HSA-5368287", "R-HSA-1640170", "R-HSA-109581", "R-HSA-611105"],
+  "additional_signature": "top50_positive_author_K60_43_gene_loadings_by_weight_then_identifier; fixed_signature_proxy_not_original_program_projection",
+  "original_spectrum": "data/raw/cardio_author_reproduction/author_reproduction_20261103_v1/GSE210681_2kG.library.spectra.k_60.dt_0_2.consensus.txt.gz",
+  "old_TARS2_result": "outputs/cardio_author_delivery/author_delivery_20261104_v1/two_candidate_comparison.csv",
+  "strict_batch_gate": "retain_original_minimum20_target_and20_control_cells; metadata_shows_no_qualified_batches_do_not_relax_to_claim_validation",
+  "exploratory_batch_gate": "at_least1_target_cell_and20_same_gemgroup_control_cells; explicitly_sparse_exploration_only",
+  "exploratory_aggregation": "sum_counts_by_target_gemgroup; per_batch_log2_CPMplus1_delta; equal_batch_mean; separately_report_target_cell_weighted_mean_and_singletons_excluded",
+  "normalization": "CPM_denominator_sum_over_all_9624_source_features_before_gene_mapping_and_target_exclusion",
+  "self_exclusion": "remove_perturbed_gene_from_every_program_and_signature",
+  "program_minimum_genes": 5,
+  "program_minimum_coverage": 0.5,
+  "no_p_values_or_biological_replicate_claim": true,
+  "no_selection_or_rank_gate_changes": true,
+  "no_urate_or_LDL_functional_validation_claim": true
+}

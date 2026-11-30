@@ -1,0 +1,24 @@
+{
+  "run_id": "typed_graph_20261119_v1",
+  "manifest": "outputs/cardio_typed_graph/typed_graph_20261119_v1/completion_manifest.json",
+  "manifest_sha256": "4900d6081f25408eff20c614f9603a29b9ea05beb7a8b4f8739bf5e02fb7fdb8",
+  "findings": "docs/cardio_typed_graph_findings_20261119.md",
+  "findings_sha256": "c94e67126b2b81242cc745ce2ecb68d75323ef345d07930942ea8806e5bb9a58",
+  "sealed_input_count": 991,
+  "sealed_output_count": 195,
+  "outside_repository_verification": {
+    "command": "python scripts/run_cardio_typed_graph.py --stage verify",
+    "working_directory_was_outside_repository": true,
+    "exit_code": 0
+  },
+  "tests": {
+    "command": "python -m pytest -q",
+    "passed": 1467,
+    "warnings": 1,
+    "warning_scope": "existing pytest cache directory permission"
+  },
+  "default_changed": false,
+  "draft_complete": false,
+  "independent_studies_added": 0,
+  "scope": "post-seal interpretation binding; sealed files unchanged"
+}

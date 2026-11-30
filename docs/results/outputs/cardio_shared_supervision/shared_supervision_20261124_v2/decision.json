@@ -1,0 +1,37 @@
+{
+  "default_changed": false,
+  "model_trained": false,
+  "preparation": {
+    "anchor_depth": 4,
+    "anchor_method": "topmost_ancestor_with_shared_descendant_count_limit",
+    "anchor_scope_diseases": 7119,
+    "checks": {
+      "no_giant_family": false,
+      "no_unknown_main_labels": true,
+      "sufficient_families": true,
+      "sufficient_fold_queries": true
+    },
+    "eligible_for_training": false,
+    "families": 1917,
+    "fold_diseases": {
+      "0": 3676,
+      "1": 1167,
+      "2": 1166
+    },
+    "input_diseases": 6035,
+    "largest_family": 3676,
+    "largest_family_fraction": 0.6117490431020136,
+    "maximum_anchor_diseases": 50,
+    "ontology_edge_scope": "explicit_is_a_no_name_or_xref_merging",
+    "output_diseases": 6009,
+    "qualified_source_assertions": 6457,
+    "qualified_unique_pairs": 6456,
+    "removed_diseases": 26,
+    "shared_diseases": 7119,
+    "source_PMid_temporal_independence": "not_established_DG_records_lack_PMID_and_dates",
+    "source_assertions": 12630,
+    "unqualified_source_assertions": 6173,
+    "unresolved_identifiers": 0
+  },
+  "status": "stopped_no_safe_family_development_split"
+}

@@ -1,0 +1,206 @@
+schema_version: 1
+run_id: data_line_20261030_v1
+processed: data/processed/cardio_data_line/data_line_20261030_v1
+output: outputs/cardio_data_line/data_line_20261030_v1
+draft: C:/Users/ChenMingJun/Desktop/心血管项目万全/心血管横向draft.docx
+policy:
+  scope: organize_existing_data_before_targeted_gap_filling
+  branches: [lipid, urate, inflammation]
+  first_functional_subtask: hepatic_LDL_uptake
+  new_algorithms: false
+  source_roles_are_per_analysis_not_permanent: true
+  published_outcomes_already_exposed: true
+  untouched_holdout_studies: 0
+  clinical_validation_available: false
+  merge_persons_and_genes_as_training_samples: false
+  pool_different_readout_scales: false
+  impute_unmeasured_gene_labels: false
+  serum_LDL_direction_equals_cell_uptake_direction: false
+  overlap_diagnosis_is_descriptive_not_model_accuracy: true
+paths:
+  candidates: data/processed/candidate_scope/candidate_scope_20261023/candidates.parquet
+  hpo_nodes: data/processed/hpo_nodes.parquet
+  node_map: data/graphs/evidence_channels/channels_20261023/fold_0/human_complete/node_map.parquet
+  graph_dir: data/graphs/evidence_channels/channels_20261023/fold_0/human_complete
+  graph_manifest: outputs/evidence_channels/channels_20261023/manifest.json
+  hpo_gene_edges: data/processed/evidence_channels/channels_20261023/fold_0/phenotype_gene_edges.parquet
+  source_ledger: data/processed/cardio_source_repair/source_repair_cycle_20261027_v1/source_ledger.parquet
+  disease_contributions: data/processed/cardio_source_repair/source_repair_cycle_20261027_v1/disease_edge_contributions.parquet
+  module_table: data/processed/cardio_source_repair/source_repair_cycle_20261027_v1/module_stability.parquet
+  module_sources: data/processed/cardio_source_repair/source_repair_cycle_20261027_v1/disease_removal_sensitivity.parquet
+  participant_audit: data/processed/nhanes_feasibility/nhanes_2015_2018_20261027_v1/participants_audit.parquet
+  measurements: data/processed/nhanes_feasibility/nhanes_2015_2018_20261027_v1/common_support_measurements.parquet
+  encoded_measurements: data/processed/nhanes_network_research/nhanes_network_20261027_v1/encoded_measurements.parquet
+  participant_signals: data/processed/nhanes_network_research/nhanes_network_20261027_v1/participant_research_signals.parquet
+  reference_knots: data/processed/nhanes_network_research/nhanes_network_20261027_v1/reference_knots.parquet
+  nhanes_sources: data/processed/nhanes_feasibility/nhanes_2015_2018_20261027_v1/source_registry.parquet
+  pops: data/processed/cardio_fusion/fusion_20261027_v1/pops_evidence.parquet
+  l2g: data/processed/cardio_fusion/fusion_20261027_v1/l2g_gene_evidence.parquet
+  l2g_lineage: data/processed/cardio_fusion/fusion_20261027_v1/l2g_record_lineage.parquet
+  st29: data/processed/cardio_optimization/optimization_20261027_v1/ST29_positive_control_lineage.parquet
+  hiphive: outputs/cardio_fusion/fusion_20261027_v1/rankings/hiphive.parquet
+  hiphive_manifest: data/processed/cardio_simplified/hiphive_human_20261026/manifest.json
+  hiphive_query: outputs/cases/coronary_case_packets/coronary_case_20261022_final/minimal_query.yaml
+  genept_mapping: data/processed/cardio_genept/genept_pilot_20261027_v2/mapping_audit.parquet
+  genept_manifest: outputs/cardio_genept/genept_pilot_20261027_v2/completion_manifest.json
+  private_gateway: docs/cardio_cohort_gateway.md
+  branch_parent: outputs/cardio_branch_modules/branch_modules_20261027_v1
+  profiles: data/processed/nhanes_network_research/nhanes_network_20261027_v1/research_profiles.parquet
+  proxy_nodes: data/processed/nhanes_network_research/nhanes_network_20261027_v1/proxy_node_map.parquet
+  input_exclusions: data/processed/nhanes_network_research/nhanes_network_20261027_v1/input_exclusion_audit.parquet
+assay_roots:
+  repaired: data/processed/cardio_source_repair/source_repair_cycle_20261027_v1/assays
+  round2: data/processed/cardio_holdout_round2/holdout_round2_20261027_v1/assays
+  translation: data/processed/cardio_public_translation/public_translation_20261027_v1/assays
+features:
+  - {feature: ldl_c, branch: lipid, hpo_id: 'HP:0003141', label: LDL-C, unit: mg/dL}
+  - {feature: uric_acid, branch: urate, hpo_id: 'HP:0002149', label: 尿酸, unit: mg/dL}
+  - {feature: hs_crp, branch: inflammation, hpo_id: 'HP:0011227', label: hs-CRP, unit: mg/L}
+raw_assets:
+  Emmer2021:
+    - data/raw/cardio_functional_validation/functional_20261027_v1/ldl_primary_table_S1.xlsx
+    - data/raw/cardio_functional_validation/functional_20261027_v1/ldl_primary_table_S2.xlsx
+  Goedeke2021:
+    - data/raw/cardio_holdout_round2/holdout_round2_20261027_v1/pubchem_1671195_page_*.csv
+  Lucero2022:
+    - data/raw/cardio_holdout_round2/holdout_round2_20261027_v1/lucero_tables.pdf
+  NeutralLipid2026:
+    - data/raw/cardio_functional_validation/functional_20261027_v1/neutral_lipid_primary.xlsx
+  Lpa2024preprint_2025final:
+    - data/raw/cardio_new_sources/new_sources_20261027_v1/lpa_preprint_supplements.zip
+  Cholesterol2025:
+    - data/raw/cardio_new_sources/new_sources_20261027_v1/cholesterol_screen.xlsx
+  Hamilton2023:
+    - data/raw/cardio_public_translation/public_translation_20261027_v1/hamilton_table_S2.xlsx
+  Kraehling2016:
+    - data/raw/cardio_public_translation/public_translation_20261027_v1/kraehling_primary.xlsx
+assays:
+  - id: LDL_rich
+    root: repaired
+    study_id: Emmer2021
+    doi: 10.1371/journal.pgen.1009285
+    cell_context: Huh7
+    perturbation: CRISPR_KO
+    condition: lipoprotein_rich
+    target: LDL_uptake
+    role: core_development
+    rule: directional_fdr
+    rule_text: author_MAGeCK_directional_FDR_lt_0.05
+    effect_scale: unavailable_single_signed_effect_directional_FDR_retained
+  - id: LDL_depleted
+    root: repaired
+    study_id: Emmer2021
+    doi: 10.1371/journal.pgen.1009285
+    cell_context: Huh7
+    perturbation: CRISPR_KO
+    condition: lipoprotein_depleted
+    target: LDL_uptake
+    role: core_development
+    rule: directional_fdr
+    rule_text: author_MAGeCK_directional_FDR_lt_0.05
+    effect_scale: unavailable_single_signed_effect_directional_FDR_retained
+  - id: goedeke2021
+    root: round2
+    study_id: Goedeke2021
+    doi: 10.1038/s41467-021-26787-7
+    cell_context: Huh7
+    perturbation: RNAi
+    condition: published_primary_assay_AID1671195
+    target: LDL_uptake
+    role: core_retrospective_transfer
+    rule: author_hit_signed
+    rule_text: depositor_Active_plus_mean_effect_sign_not_recomputed_threshold
+    effect_scale: mean_robust_z
+  - id: lucero2022
+    root: round2
+    study_id: Lucero2022
+    doi: 10.1016/j.jlr.2021.100160
+    cell_context: HepG2
+    perturbation: CRISPR_KO
+    condition: published_primary_screen
+    target: LDL_uptake
+    role: core_retrospective_transfer
+    rule: continuous_only
+    rule_text: no_author_binary_threshold_adopted
+    effect_scale: negative_author_top3_average_LFC
+  - id: neutral_lipid_basal
+    root: repaired
+    study_id: NeutralLipid2026
+    doi: 10.1038/s41586-025-10064-4
+    cell_context: Huh7
+    perturbation: CRISPR_screen
+    condition: basal
+    target: neutral_lipid_storage
+    role: auxiliary_distinct_endpoint
+    rule: unsigned_hit
+    rule_text: frozen_BH_q_lt_0.05_from_complete_primary_screen
+    effect_scale: author_casTLE_effect_not_harmonized_to_LDL
+  - id: Huh7_Lpa_uptake
+    root: repaired
+    study_id: Lpa2024preprint_2025final
+    doi: 10.1016/j.atherosclerosis.2025.119174
+    cell_context: Huh7
+    perturbation: CRISPR_KO
+    condition: preprint_primary_table_not_verified_identical_to_final
+    target: Lpa_uptake
+    role: auxiliary_distinct_endpoint
+    rule: unsigned_hit
+    rule_text: author_directional_FDR_lt_0.05_either_direction_source_version_preserved
+    effect_scale: unavailable_single_signed_effect
+  - id: HepG2_lovastatin_GI
+    root: repaired
+    study_id: Cholesterol2025
+    doi: 10.1186/s13059-025-03531-8
+    cell_context: HepG2
+    perturbation: CRISPR_screen
+    condition: lovastatin_vs_vehicle
+    target: cell_fitness
+    role: auxiliary_distinct_endpoint
+    rule: unsigned_hit
+    rule_text: author_delta_beta_le_minus0.2_and_lovastatin_beta_le_minus0.3_not_FDR
+    effect_scale: unavailable_single_signed_effect
+  - id: HeLa_lovastatin_GI
+    root: repaired
+    study_id: Cholesterol2025
+    doi: 10.1186/s13059-025-03531-8
+    cell_context: HeLa
+    perturbation: CRISPR_screen
+    condition: lovastatin_vs_vehicle
+    target: cell_fitness
+    role: auxiliary_distinct_endpoint
+    rule: unsigned_hit
+    rule_text: author_delta_beta_le_minus0.2_and_lovastatin_beta_le_minus0.3_not_FDR
+    effect_scale: unavailable_single_signed_effect
+  - id: kraehling_endothelial_primary
+    root: translation
+    study_id: Kraehling2016
+    doi: 10.1038/ncomms13516
+    cell_context: endothelial_not_hepatic
+    perturbation: RNAi
+    condition: published_primary_screen
+    target: endothelial_LDL_uptake_transport_context
+    role: auxiliary_cell_context
+    rule: continuous_only
+    rule_text: no_binary_threshold_due_to_publication_direction_disagreement
+    effect_scale: mean_robust_z
+auxiliary_series:
+  root: translation
+  pattern: hamilton_*_measured.parquet
+  study_id: Hamilton2023
+  doi: 10.1016/j.xgen.2023.100304
+  cell_context: hepatic_selected_library
+  perturbation: CRISPR_screen
+  target: LDL_uptake_selected_library
+  role: auxiliary_selected_universe
+  rule: author_hit_signed
+  rule_text: author_min_FDR_lt_0.1_with_LFC_sign_all_eight_conditions_separate
+  effect_scale: author_LFC_signed_as_in_inherited_protocol
+evidence_documents:
+  - docs/项目数据连贯性审计_20261028.md
+  - docs/cardio_source_repair_cycle_results.md
+  - docs/cardio_holdout_round2_results.md
+  - docs/cardio_public_translation_results.md
+  - docs/cardio_fusion_results.md
+  - docs/cardio_diagnostics_results.md
+  - outputs/cardio_holdout_round2/holdout_round2_20261027_v1/endpoint_protocol.json
+  - outputs/cardio_public_translation/public_translation_20261027_v1/endpoint_protocol.json

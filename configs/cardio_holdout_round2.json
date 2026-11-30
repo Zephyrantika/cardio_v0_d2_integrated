@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "run_id": "holdout_round2_20261027_v1",
+  "seed": 42,
+  "raw": "data/raw/cardio_holdout_round2/holdout_round2_20261027_v1",
+  "processed": "data/processed/cardio_holdout_round2/holdout_round2_20261027_v1",
+  "output": "outputs/cardio_holdout_round2/holdout_round2_20261027_v1",
+  "parent_protocol": "outputs/cardio_public_translation/public_translation_20261027_v1/protocol.json",
+  "parent_completion_manifest": "outputs/cardio_public_translation/public_translation_20261027_v1/completion_manifest.json",
+  "candidate_studies": [
+    {"key": "goedeke2021", "doi": "10.1038/s41467-021-26787-7", "pmid": "34750386", "primary_data": "PubChem_AID_1671195", "endpoint": "Huh7_DiI_LDL_uptake_RNAi"},
+    {"key": "smith2022", "doi": "10.1126/scitranslmed.abj8670", "pmcid": "PMC10174261", "endpoint": "hepatic_LDLR_abundance_CRISPRi_not_automatically_LDL_uptake"},
+    {"key": "lucero2022", "doi": "10.1016/j.jlr.2021.100160", "pmcid": "PMC8953622", "endpoint": "HepG2_LDL_uptake", "prior_failure": "publisher_403_and_supplement_zip_timeout_only_new_directly_resolved_OA_attachment_allowed"}
+  ],
+  "search_budget": {"round_number": 2, "maximum_rounds": 2, "candidate_studies_this_round": 3, "no_third_round_without_new_diagnosis": true},
+  "freeze": {"rankings": "inherit_five_parent_rankings_no_retuning", "module": "all_parent_33_lipid_M006_members", "new_raw_outcomes_added_to_graph": false},
+  "evaluation": {
+    "ranking_k": [100, 500],
+    "directions": ["knockdown_decreases_readout", "knockdown_increases_readout"],
+    "module_binary_test": "hypergeometric_over_unique_valid_measured_genes",
+    "module_continuous_test": "two_one_sided_Mann_Whitney_asymptotic",
+    "ranking_test": "frozen_measured_top100_top500_hypergeometric_with_boundary_tie_audit",
+    "hit_rule": "published_primary_assay_definition_frozen_from_description_before_data",
+    "outcome_retuning": false,
+    "multiplicity": "BH_joint_all_performed_new_tests_this_round_and_cumulative_context_across_two_rounds",
+    "minimum_measured_module_genes_continuous": 2,
+    "ambiguous_ids_duplicates_controls_nonfinite_excluded_with_full_audit": true,
+    "different_readouts_not_pooled": true,
+    "same_lab_different_experiment_not_proven_training_independence": true,
+    "model_promotion": false,
+    "clinical_validation": false
+  }
+}

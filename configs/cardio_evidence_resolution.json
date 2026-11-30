@@ -1,0 +1,25 @@
+{
+  "run_id": "evidence_resolution_20261124_v1",
+  "output": "outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1",
+  "plan": "docs/cardio_evidence_resolution_plan_20261124.md",
+  "protocol": "docs/cardio_evidence_resolution_protocol_20261124.md",
+  "max_workers": 2,
+  "report": "docs/cardio_evidence_resolution_results_20261124.md",
+  "source_metrics": "data/processed/cardio_evidence_resolution/evidence_resolution_20261124_v1/qualification/source_evaluation/per_disease_metrics.parquet",
+  "source_summary": "data/processed/cardio_evidence_resolution/evidence_resolution_20261124_v1/qualification/source_evaluation/absolute_summary.parquet",
+  "baseline_coverage": "data/processed/cardio_expanded_donors/expanded_donor_supervision_20261124_v1/coverage_before_after.parquet",
+  "ranking_summary": "data/processed/cardio_evidence_resolution/evidence_resolution_20261124_v1/ranking/ranking_summary.parquet",
+  "source_review": "outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/review_source_qualification.md",
+  "aggregation_review": "outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/review_feature_aggregation.md",
+  "additional_manifests": ["data/processed/cardio_evidence_resolution/evidence_resolution_20261124_v1/diagnostics/source_requalification/completion_manifest.json"],
+  "controls": {"name":"controls","script":"scripts/run_cardio_evidence_resolution_controls.py","config":"configs/cardio_evidence_resolution_controls.json","manifest":"outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/controls/completion_manifest.json"},
+  "children": [
+    {"name":"audit","script":"scripts/run_cardio_evidence_resolution_audit.py","config":"configs/cardio_evidence_resolution_audit.json","manifest":"outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/audit/completion_manifest.json"},
+    {"name":"ranking","script":"scripts/run_cardio_evidence_resolution_compatible_v2.py","config":"configs/cardio_evidence_resolution_ranking.json","manifest":"outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/ranking/completion_manifest.json","preparation":{"script":"scripts/run_cardio_evidence_resolution_ranking.py","stage":"ranking"},"legacy_compatibility_bootstrap":true},
+    {"name":"qualification","script":"scripts/run_cardio_evidence_resolution_qualification.py","config":"configs/cardio_evidence_resolution_qualification.json","manifest":"outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/qualification/completion_manifest.json"}
+  ],
+  "supplements": [
+    {"name":"source_requalification","script":"scripts/run_cardio_evidence_source_requalification.py","config":"configs/cardio_evidence_source_requalification.json","manifest":"outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/source_requalification/completion_manifest.json"}
+  ],
+  "required_reports": ["CARDIO_EVIDENCE_RESOLUTION_ENTRY.md","docs/cardio_evidence_resolution_results_20261124.md"]
+}

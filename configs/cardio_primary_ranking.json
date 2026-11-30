@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "default_method": "official_HiPhive_all_with_independent_C0",
+  "c0_config": "configs/cardio_next_inference.json",
+  "ranking": {
+    "engine": "official_hiphive",
+    "protocol": "knowledge_assisted",
+    "prioritiser_params": "",
+    "timeout": 600,
+    "resource_versions": {"exomiser": "15.1.0", "phenotype_database": "2512"}
+  },
+  "service": {
+    "host": "127.0.0.1",
+    "port": 18085,
+    "startup_timeout": 120,
+    "heap": "2g",
+    "jar": "exomiser-rest-prioritiser-15.1.0.jar",
+    "database_directory": "exomiser-data",
+    "resource_hashes": {
+      "exomiser-rest-prioritiser-15.1.0.jar": "ed3b6621d86aff83c79e0f251ea99cde99cf85e4461ad11f9fd0e3af52d329ea",
+      "exomiser-data/2512_phenotype/2512_phenotype.mv.db": "ac2565cfd2d40985ce0411499645a0949951f30c5eeb92ebd07598f5a223b51a",
+      "exomiser-data/2512_phenotype/hp.obo": "ba2c34c78978a4df2d0d4e7af9ec28eade3c8f38a7c1f4d75d90d6ae87964d84"
+    }
+  },
+  "policy": {
+    "primary_scores_blended": false,
+    "query_weights_used_by_HiPhive": false,
+    "no_silent_C0_fallback": true,
+    "strict_discovery_allowed": false,
+    "network_paths_explain_HiPhive": false,
+    "new_query_module_significance_inherited": false
+  }
+}

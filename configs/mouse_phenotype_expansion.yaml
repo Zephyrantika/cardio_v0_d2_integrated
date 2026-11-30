@@ -1,0 +1,33 @@
+includes:
+  - background_expansion.yaml
+
+# One exploratory arm. Freeze these choices before reading test outcomes.
+mouse_phenotype_expansion:
+  raw_dir: "${PHENOTYPE_NETWORK_RAW_DIR:-data/raw}/mouse_phenotype_expansion/2026-10-19"
+  data_dir: "${PHENOTYPE_NETWORK_PROCESSED_DIR:-data/processed}/mouse_phenotype_expansion"
+  graphs_dir: "${PHENOTYPE_NETWORK_GRAPHS_DIR:-data/graphs}/mouse_phenotype_expansion"
+  outputs_dir: "${PHENOTYPE_NETWORK_OUTPUTS_DIR:-outputs}/mouse_phenotype_expansion"
+  maximum_p_value: 0.0001
+  minimum_mapping_confidence: 0.9
+  mouse_fraction: 0.2
+  bootstrap_iterations: 2000
+  sources:
+    assertions:
+      filename: genotype-phenotype-assertions-IMPC.release-24.0.csv.gz
+      sha256: c2deebc2eb56afee09f0801ce384c5375ed77728472224f5cb372dcf2742134c
+      url: https://ftp.ebi.ac.uk/pub/databases/impc/all-data-releases/release-24.0/results/genotype-phenotype-assertions-IMPC.csv.gz
+      version: IMPC release-24.0
+      documentation: https://ftp.ebi.ac.uk/pub/databases/impc/all-data-releases/release-24.0/results/README.md
+    orthologs:
+      filename: HOM_ProteinCoding.2026-10-19.rpt
+      sha256: aa35c53c03d4944980d434083d47320669e90207be65698225c3b6aebf1890a0
+      url: https://www.informatics.jax.org/downloads/reports/HOM_ProteinCoding.rpt
+      version: local byte-frozen snapshot; upstream is rolling
+      documentation: https://www.informatics.jax.org/downloads/reports/index.html
+    alignments:
+      filename: mp_hp_mgi_all.2026-10-19.sssom.tsv
+      sha256: 6b23131d80d596a8a5d5a5e6c3a3e94a63c83229059bc6b346888d6b9fd7a5de
+      url: https://cdn.jsdelivr.net/gh/mapping-commons/mh_mapping_initiative@master/mappings/mp_hp_mgi_all.sssom.tsv
+      version: local byte-frozen snapshot; upstream master, not a pinned commit
+      documentation: https://github.com/mapping-commons/mh_mapping_initiative
+      license: CC-BY-4.0 (mapping file metadata)

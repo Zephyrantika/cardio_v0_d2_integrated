@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "run_id": "genept_pilot_20261027_v1",
+  "seed": 42,
+  "raw": "data/raw/cardio_genept/genept_pilot_20261027_v1",
+  "processed": "data/processed/cardio_genept/genept_pilot_20261027_v1",
+  "output": "outputs/cardio_genept/genept_pilot_20261027_v1",
+  "embedding_source": {
+    "record_api": "https://zenodo.org/api/records/10833191",
+    "filename": "GenePT_emebdding_v2.zip",
+    "bytes": 574395233,
+    "md5": "3f6ce4317e3a0091978ae5cb8fbf05a3",
+    "chosen_model": "text-embedding-ada-002",
+    "chosen_member_basename": "GenePT_gene_embedding_ada_text.pickle",
+    "alternative_embedding_models_searched": false
+  },
+  "candidates": "data/processed/candidate_scope/candidate_scope_20261023/candidates.parquet",
+  "baseline_features": "data/processed/cardio_holdout_round2/holdout_round2_20261027_v1/legacy_linear_fusion_features.parquet",
+  "training_assay": "data/processed/cardio_source_repair/source_repair_cycle_20261027_v1/assays/LDL_rich_measured.parquet",
+  "legacy_protocol": "outputs/cardio_public_translation/public_translation_20261027_v1/protocol.json",
+  "legacy_linear_ranking": "data/processed/cardio_holdout_round2/holdout_round2_20261027_v1/legacy_linear_fusion_ranking.parquet",
+  "evaluation_assays": {
+    "goedeke2021": "data/processed/cardio_holdout_round2/holdout_round2_20261027_v1/assays/goedeke2021_measured.parquet",
+    "lucero2022": "data/processed/cardio_holdout_round2/holdout_round2_20261027_v1/assays/lucero2022_measured.parquet"
+  },
+  "mapping": "unique_current_official_symbol_then_unique_alias;ambiguous_and_duplicate_canonical_all_excluded",
+  "training_label": "Emmer_author_negative_FDR_lt_0.05",
+  "assay_nondetected_is_disease_negative": false,
+  "pca_components": 32,
+  "pca_fit_scope": "Emmer_training_genes_with_embeddings_only",
+  "classifier": {"C": 1.0, "class_weight": "balanced", "solver": "lbfgs", "max_iter": 3000, "random_state": 42},
+  "comparators": ["three_ranks_same_covered_training", "genept_pca32", "three_ranks_plus_genept_pca32"],
+  "evaluation": {
+    "primary": "Goedeke_decreased_uptake_hits_in_measured_top100_on_common_embedding_coverage",
+    "secondary": "Goedeke_top500_and_Lucero_signed_effect_top100_top500",
+    "both_effect_directions_reported": true,
+    "previously_analyzed_studies_are_new_holdout": false,
+    "endpoint_outcomes_used_for_fitting_or_hyperparameter_selection": false,
+    "embedding_text_can_contain_previously_published_assay_and_CAD_knowledge": true,
+    "independent_validation_claim": false,
+    "automatic_promotion": false,
+    "clinical_validation": false,
+    "full_candidate_ranking_for_uncovered_genes": "not_emitted;report_coverage_no_imputation"
+  },
+  "api_smoke": {"model": "text-embedding-3-large", "maximum_public_gene_texts": 3, "maximum_total_input_characters": 12000, "private_data_allowed": false}
+}

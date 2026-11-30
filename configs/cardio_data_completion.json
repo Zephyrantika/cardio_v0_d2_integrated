@@ -1,0 +1,32 @@
+{
+  "run_id": "data_completion_20261118_v1",
+  "seed": 20261118,
+  "plan": "docs/cardio_data_completion_plan_20261118.md",
+  "raw": "data/raw/cardio_data_completion/data_completion_20261118_v1",
+  "interim": "data/interim/cardio_data_completion/data_completion_20261118_v1",
+  "processed": "data/processed/cardio_data_completion/data_completion_20261118_v1",
+  "output": "outputs/cardio_data_completion/data_completion_20261118_v1",
+  "parents": [
+    "outputs/cardio_network_evidence/network_evidence_20261117_v1/completion_manifest.json",
+    "outputs/cardio_condition_recovery/condition_recovery_20261117_v2/completion_manifest.json",
+    "outputs/cardio_data_optimization/data_opt_20261116_v1/completion_manifest.json"
+  ],
+  "catalog": "data/processed/candidate_scope/candidate_scope_20261023/candidates.parquet",
+  "previous": "data/processed/cardio_data_optimization/data_opt_20261116_v1",
+  "recovery": "data/processed/cardio_condition_recovery/condition_recovery_20261117_v2",
+  "bridge": "data/processed/cardio_bridge_cycle/bridge_cycle_20261106_v1",
+  "label_audit": "data/processed/cardio_label_resolution/label_resolution_20261117_v1",
+  "acquisition": {"timeout_seconds": 25, "attempts": 1, "maximum_metadata_bytes": 20000000, "maximum_file_bytes": 104857600, "maximum_total_bytes": 629145600, "maximum_dynamic_files": 40},
+  "sources": [
+    {"id":"U2_EPMC", "url":"https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A34809444%20AND%20SRC%3AMED&format=json&resultType=core&pageSize=1", "filename":"U2_EPMC.json"},
+    {"id":"U2_crossref", "url":"https://api.crossref.org/works/10.1161/CIRCRESAHA.120.318141", "filename":"U2_crossref.json"},
+    {"id":"U2_openalex", "url":"https://api.openalex.org/works/https://doi.org/10.1161/CIRCRESAHA.120.318141", "filename":"U2_openalex.json"},
+    {"id":"Smith_EPMC", "url":"https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1126%2Fscitranslmed.abj8670&format=json&resultType=core&pageSize=1", "filename":"Smith_EPMC.json"},
+    {"id":"Smith_crossref", "url":"https://api.crossref.org/works/10.1126/scitranslmed.abj8670", "filename":"Smith_crossref.json"},
+    {"id":"Smith_openalex", "url":"https://api.openalex.org/works/https://doi.org/10.1126/scitranslmed.abj8670", "filename":"Smith_openalex.json"},
+    {"id":"Goedeke_fullJSON", "url":"https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/1671195/JSON", "filename":"Goedeke_fullJSON.json"},
+    {"id":"Hamilton_EPMC", "url":"https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.xgen.2023.100304&format=json&resultType=core&pageSize=1", "filename":"Hamilton_EPMC.json"},
+    {"id":"GSE229650_family", "url":"https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE229650&targ=all&view=full&form=text", "filename":"GSE229650_family.soft"}
+  ],
+  "policy": {"default_changed":false, "rewrite_author_labels":false, "unknown_is_negative":false, "new_predictions":false, "functional_outcomes_in_graph":false}
+}

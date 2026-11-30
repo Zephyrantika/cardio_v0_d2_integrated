@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "methods_only_decisions": true,
+  "hamilton2023": {
+    "include": ["KO_Library_1_SER", "KO_Library_1_SS", "KO_Library_3_SER", "KO_Library_3_SS"],
+    "exclude": {"KO_Library_2": "selected_by_Library1_screen_outcomes", "KO_Library_4": "selected_by_same_study_and_previously_exposed_Huh7_screen_outcomes", "CRISPRa": "different_perturbation_not_primary_KO_comparator"},
+    "universe": "all_measured_genes_per_included_library_condition_not_genomewide",
+    "binary_hits": "author_MAGeCK_direction_specific_FDR_lt_0.1",
+    "directions": "negative_LFC_decreases_LDL_uptake_positive_LFC_increases",
+    "gene_level_score": "author_direction_specific_MAGeCK_LFC",
+    "known_design_bias": "Library1_LDL_GWAS_proximity_selection_Library3_transcription_factors_only"
+  },
+  "kraehling2016": {
+    "include": ["primary_endothelial_screen_mean_of_three_robust_z_scores"],
+    "universe": "all_valid_primary_gene_rows_with_three_finite_replicates",
+    "duplicate_gene_rule": "audit_and_exclude_all_duplicates_not_select_best",
+    "binary_hits": null,
+    "reason": "maintext_and_methods_disagree_on_threshold_sign_and_replicate_aggregation_unspecified_no_invented_hit_threshold",
+    "continuous_test": "module_vs_other_measured_genes_two_one_sided_Mann_Whitney_tests",
+    "directions": "negative_robust_z_decreases_uptake_positive_increases",
+    "scope": "endothelial_context_generalization_not_hepatic_replication",
+    "secondary_selected_retest": "excluded_from_primary_universe"
+  },
+  "lucero2022": {
+    "universe_required": "complete_Brunello_primary_gene_level_screen_scores",
+    "selected_top_gene_tables": "exclude_as_incomplete_universe",
+    "binary_hits": null,
+    "continuous_test_if_complete": "module_vs_other_measured_genes_two_one_sided_Mann_Whitney_tests"
+  },
+  "all": {
+    "multiplicity": "joint_BH_all_performed_enrichment_and_continuous_module_tests",
+    "rankings": "five_frozen_methods_top_measured_100_and_500_where_binary_author_hits_exist",
+    "module_members": "all_33_frozen_members_not_only_three_development_hits",
+    "module_minimum_measured": 2,
+    "alias_mapping": "official_symbol_first_unique_NCBI_alias_second_exclude_ambiguity_and_duplicates",
+    "retuning": false,
+    "promotion": false,
+    "pretrained_source_disjointness": "unknown_not_inferred_from_PubMed_overlap_absence"
+  }
+}

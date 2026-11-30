@@ -1,0 +1,40 @@
+{
+  "all_members_identical": true,
+  "folds": [
+    {
+      "fold": 0,
+      "members_identical": true,
+      "original_rows": 13320,
+      "recomputed_rows": 13320,
+      "symmetric_difference": 0
+    },
+    {
+      "fold": 1,
+      "members_identical": true,
+      "original_rows": 11581,
+      "recomputed_rows": 11581,
+      "symmetric_difference": 0
+    },
+    {
+      "fold": 2,
+      "members_identical": true,
+      "original_rows": 13576,
+      "recomputed_rows": 13576,
+      "symmetric_difference": 0
+    },
+    {
+      "fold": 3,
+      "members_identical": true,
+      "original_rows": 12408,
+      "recomputed_rows": 12408,
+      "symmetric_difference": 0
+    },
+    {
+      "fold": 4,
+      "members_identical": true,
+      "original_rows": 13645,
+      "recomputed_rows": 13645,
+      "symmetric_difference": 0
+    }
+  ]
+}

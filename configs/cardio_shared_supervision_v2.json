@@ -1,0 +1,18 @@
+{
+  "run_id": "shared_supervision_20261124_v2",
+  "seed": 20261124,
+  "processed": "data/processed/cardio_shared_supervision/shared_supervision_20261124_v2",
+  "output": "outputs/cardio_shared_supervision/shared_supervision_20261124_v2",
+  "plan": "docs/cardio_next_cycle_plan_20261124.md",
+  "shared_input": "data/processed/cardio_broad_evidence/broad_evidence_20261124_v1/pretraining",
+  "baseline_config": "configs/cardio_simplified.yaml",
+  "hpo_edges": "data/processed/hpo_edges.parquet",
+  "mondo": "data/raw/mondo/mondo-2026-07-06.obo",
+  "families": {"root": "MONDO:0000001", "anchor_depth": 4, "maximum_anchor_diseases": 50, "folds": 3, "maximum_group_fraction": 0.35, "minimum_queries_per_fold": 50},
+  "model": {"l2": 0.01, "unlabelled_per_positive": 20, "features": ["semantic_max", "semantic_top5_mean", "semantic_weighted_sum", "ancestor_profile_cosine", "direct_query_fraction", "direct_ic_fraction", "degree_corrected_support", "C0_normalized"]},
+  "crossfit_folds": 3,
+  "batch_size": 8,
+  "solver": {"continuation": 0.7, "tolerance": 1e-10, "max_iterations": 500, "trajectory_steps": 20},
+  "benchmark": {"assignments": "data/folds/disease_fold_assignments.parquet", "candidates": "data/folds/candidate_gene_universe.parquet", "phenotypes": "data/processed/background_expansion/source_phenotypes.parquet", "genes": "data/processed/background_expansion/source_genes.parquet"},
+  "policy": {"unknown_not_main_supervision": true, "unlabelled_not_confirmed_negative": true, "functional_labels_used": false, "default_changed": false, "independent_validation": false, "temporal_or_PMID_split_established": false, "structural_definition_changed_before_any_model_fitting": true}
+}

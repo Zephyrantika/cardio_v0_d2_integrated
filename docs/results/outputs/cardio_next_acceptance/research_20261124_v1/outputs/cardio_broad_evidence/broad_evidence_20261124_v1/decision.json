@@ -1,0 +1,13 @@
+{
+  "channels_available": {
+    "C0_complex_all": true,
+    "C0_complex_task": true
+  },
+  "default_changed": false,
+  "eligible_for_future_module_retest": [],
+  "functional_validation_studies_added": 0,
+  "mechanism_validated": false,
+  "parameter_search": false,
+  "previous_endpoints_exposed": true,
+  "source_layer_only": true
+}

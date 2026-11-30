@@ -1,0 +1,3624 @@
+{
+  "diseases": 452,
+  "disease_gene_labels_opened": false,
+  "v0_identical": 452,
+  "modules_doc_identical": 452,
+  "rows": [
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0007269",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0007781",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0007918",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0008409",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0008436",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0008922",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0009677",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0010400",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0010401",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0010542",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0010543",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0010771",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0010787",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0010788",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0011003",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0011028",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0011076",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0011094",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0011095",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0011400",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0011423",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0011482",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0011541",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0011702",
+      "recomputed_modules": 4,
+      "v0_modules": 4,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0011840",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0011843",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0011968",
+      "recomputed_modules": 9,
+      "v0_modules": 9,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0012062",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0012362",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0012556",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0012654",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0012667",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0012699",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0012704",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0012714",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0012744",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0012745",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0012746",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0012808",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0013030",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0013071",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0013072",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0013123",
+      "recomputed_modules": 4,
+      "v0_modules": 4,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0013147",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0013168",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0013198",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0013211",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0013261",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0013262",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0013324",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0013339",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0013371",
+      "recomputed_modules": 4,
+      "v0_modules": 4,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0013373",
+      "recomputed_modules": 4,
+      "v0_modules": 4,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0013403",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0013479",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0013640",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0013677",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0013770",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0013848",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0013968",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0014073",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0014095",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0014100",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0014152",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0014163",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0014396",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0014676",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0014788",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0015196",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0016097",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0016862",
+      "recomputed_modules": 9,
+      "v0_modules": 9,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0017991",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0020713",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0021569",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0030300",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0030366",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0030680",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0030887",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0032592",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0032852",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0100531",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0859358",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0859381",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0957545",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0957984",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0971175",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0976134",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0979236",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0979239",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0979243",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 0,
+      "disease_id": "MONDO:0981022",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0007265",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0007266",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0007267",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0007268",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0007534",
+      "recomputed_modules": 9,
+      "v0_modules": 9,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0007919",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0008104",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0008644",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0008647",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0008723",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0009026",
+      "recomputed_modules": 10,
+      "v0_modules": 10,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0009159",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0009282",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0009301",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0009329",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0009837",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0010829",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0010880",
+      "recomputed_modules": 9,
+      "v0_modules": 9,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0010946",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0011531",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0011766",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0012105",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0012111",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0012112",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0012173",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0012371",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0012439",
+      "recomputed_modules": 9,
+      "v0_modules": 9,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0012547",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0012557",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0012669",
+      "recomputed_modules": 9,
+      "v0_modules": 9,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0012690",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0012691",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0012726",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0012740",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0012799",
+      "recomputed_modules": 9,
+      "v0_modules": 9,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0012804",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0013066",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0013120",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0013146",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0013186",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0013195",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0013197",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0013200",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0013369",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0013379",
+      "recomputed_modules": 10,
+      "v0_modules": 10,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0013380",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0013410",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0013412",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0013455",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0013474",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0013475",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0013477",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0013540",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0013664",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0013768",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0013806",
+      "recomputed_modules": 9,
+      "v0_modules": 9,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0014112",
+      "recomputed_modules": 9,
+      "v0_modules": 9,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0014113",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0014114",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0014143",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0014480",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0014634",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0014691",
+      "recomputed_modules": 9,
+      "v0_modules": 9,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0014693",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0014768",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0014797",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0014883",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0020712",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0023662",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0030317",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0030474",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0030475",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0030679",
+      "recomputed_modules": 9,
+      "v0_modules": 9,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0030731",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0032564",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0032786",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0032839",
+      "recomputed_modules": 10,
+      "v0_modules": 10,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0033669",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0035646",
+      "recomputed_modules": 9,
+      "v0_modules": 9,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0054588",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0054637",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0054838",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0060554",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0100082",
+      "recomputed_modules": 9,
+      "v0_modules": 9,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0859368",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0859372",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0958229",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0958241",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0979573",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:0979867",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 1,
+      "disease_id": "MONDO:8000015",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0007173",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0007203",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0007568",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0007571",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0008209",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0008373",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0008535",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0008542",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0008564",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0008832",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0008908",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0009144",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0009796",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0010269",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0010557",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0010607",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0010753",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0011017",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0011376",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0011451",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0011479",
+      "recomputed_modules": 4,
+      "v0_modules": 4,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0011546",
+      "recomputed_modules": 4,
+      "v0_modules": 4,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0011857",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0012212",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0012427",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0012526",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0012677",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0012728",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0012816",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0012828",
+      "recomputed_modules": 4,
+      "v0_modules": 4,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0013015",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0013063",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0013100",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0013145",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0013148",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0013278",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0013418",
+      "recomputed_modules": 4,
+      "v0_modules": 4,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0013458",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0013513",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0013530",
+      "recomputed_modules": 4,
+      "v0_modules": 4,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0013544",
+      "recomputed_modules": 4,
+      "v0_modules": 4,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0013545",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0013749",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0013887",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0013897",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0013902",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0013960",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0014000",
+      "recomputed_modules": 4,
+      "v0_modules": 4,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0014051",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0014134",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0014135",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0014136",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0014155",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0014156",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0014187",
+      "recomputed_modules": 4,
+      "v0_modules": 4,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0014262",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0014340",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0014454",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0014558",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0014667",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0014668",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0014773",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0014784",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0015001",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0015053",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0018072",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0018203",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0020437",
+      "recomputed_modules": 4,
+      "v0_modules": 4,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0020745",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0023660",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0024523",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0024533",
+      "recomputed_modules": 4,
+      "v0_modules": 4,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0024559",
+      "recomputed_modules": 4,
+      "v0_modules": 4,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0025712",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0025713",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0030077",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0030270",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0030293",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0030298",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0030316",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0030500",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0032783",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0032853",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0060663",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0700389",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0859213",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0859222",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0859532",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0958334",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 2,
+      "disease_id": "MONDO:0979237",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0000908",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0000914",
+      "recomputed_modules": 9,
+      "v0_modules": 9,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0006952",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0007152",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0007154",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0007191",
+      "recomputed_modules": 9,
+      "v0_modules": 9,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0007240",
+      "recomputed_modules": 4,
+      "v0_modules": 4,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0007472",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0007589",
+      "recomputed_modules": 4,
+      "v0_modules": 4,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0007672",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0007732",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0007864",
+      "recomputed_modules": 9,
+      "v0_modules": 9,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0007922",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0008094",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0008585",
+      "recomputed_modules": 9,
+      "v0_modules": 9,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0008734",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0008817",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0008895",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0008915",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0009055",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0009820",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0009856",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0010221",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0010448",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0010588",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0010711",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0010947",
+      "recomputed_modules": 9,
+      "v0_modules": 9,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0011151",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0011191",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0011232",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0011257",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0011459",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0011474",
+      "recomputed_modules": 4,
+      "v0_modules": 4,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0011744",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0011784",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0011831",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0011914",
+      "recomputed_modules": 9,
+      "v0_modules": 9,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0011915",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0011927",
+      "recomputed_modules": 10,
+      "v0_modules": 10,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0011938",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0012180",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0012266",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0012312",
+      "recomputed_modules": 4,
+      "v0_modules": 4,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0012320",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0012434",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0012506",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0012569",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0012684",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0012742",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0012743",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0013218",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0013463",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0013542",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0013644",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0013739",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0013746",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0013747",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0013748",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0013769",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0013805",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0013817",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0014217",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0014331",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0014405",
+      "recomputed_modules": 9,
+      "v0_modules": 9,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0014514",
+      "recomputed_modules": 4,
+      "v0_modules": 4,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0014652",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0014878",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0014881",
+      "recomputed_modules": 9,
+      "v0_modules": 9,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0014950",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0014976",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0015009",
+      "recomputed_modules": 9,
+      "v0_modules": 9,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0016236",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0017309",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0018227",
+      "recomputed_modules": 9,
+      "v0_modules": 9,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0020434",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0020436",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0020681",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0020756",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0030062",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0032891",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0032907",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0033123",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0060555",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0700112",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0700388",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0859151",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0859379",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0958202",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0979571",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 3,
+      "disease_id": "MONDO:0980949",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0007088",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0007098",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0007171",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0007270",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0007297",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0007524",
+      "recomputed_modules": 4,
+      "v0_modules": 4,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0007920",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0007921",
+      "recomputed_modules": 4,
+      "v0_modules": 4,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0007924",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0008102",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0008289",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0008306",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0008504",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0008538",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0008641",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0008685",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0008818",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0009162",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0009265",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0009337",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0009338",
+      "recomputed_modules": 9,
+      "v0_modules": 9,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0009511",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0009719",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0009760",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0009867",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0009934",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0010842",
+      "recomputed_modules": 4,
+      "v0_modules": 4,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0011001",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0011377",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0011403",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0011484",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0011895",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0012011",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0012313",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0012314",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0012500",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0012586",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0012637",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0012730",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0012762",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0012900",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0013137",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0013426",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0013529",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0013750",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0013752",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0013773",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0013808",
+      "recomputed_modules": 4,
+      "v0_modules": 4,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0013966",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0014042",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0014191",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0014236",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0014263",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0014306",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0014329",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0014344",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0014393",
+      "recomputed_modules": 3,
+      "v0_modules": 3,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0014459",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0014621",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0014762",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0014967",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0015033",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0015057",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0017694",
+      "recomputed_modules": 8,
+      "v0_modules": 8,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0017945",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0017946",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0017947",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0018485",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0019073",
+      "recomputed_modules": 4,
+      "v0_modules": 4,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0019439",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0019441",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0020783",
+      "recomputed_modules": 2,
+      "v0_modules": 2,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0020785",
+      "recomputed_modules": 4,
+      "v0_modules": 4,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0024539",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0024562",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0030070",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0030330",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0031043",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0032814",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0032915",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0100105",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0700325",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0859173",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0971179",
+      "recomputed_modules": 5,
+      "v0_modules": 5,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0976135",
+      "recomputed_modules": 4,
+      "v0_modules": 4,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0979873",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0979880",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0980711",
+      "recomputed_modules": 7,
+      "v0_modules": 7,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:0980747",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    },
+    {
+      "fold": 4,
+      "disease_id": "MONDO:1010178",
+      "recomputed_modules": 6,
+      "v0_modules": 6,
+      "v0_members_identical": true,
+      "modules_doc_members_identical": true
+    }
+  ]
+}

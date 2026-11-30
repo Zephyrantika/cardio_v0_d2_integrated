@@ -1,0 +1,9 @@
+{
+  "reference": "v2.11 outputs_summary/input_manifest.json",
+  "reference_entries": 59,
+  "recovered_matching_paths": 44,
+  "matching_sha256": 44,
+  "sha256_mismatches": [],
+  "remaining_entries": "Unused ancillary processed tables and redundant full ranking/calibration outputs; the author's five score_matrix.npz files supply the score inputs for the module mainline.",
+  "whole_v1_archive_digest_verified": false
+}

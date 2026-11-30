@@ -1,0 +1,32 @@
+{
+  "release_id": "candidate_specificity_20261105_v1",
+  "seed": 20261105,
+  "plan": "docs/cardio_candidate_specificity_plan_20261105.md",
+  "baseline_config": "configs/cardio_simplified.yaml",
+  "query_config": "configs/cardio_public_background.json",
+  "processed": "data/processed/cardio_candidate_specificity/candidate_specificity_20261105_v1",
+  "output": "outputs/cardio_candidate_specificity/candidate_specificity_20261105_v1",
+  "parent_output": "outputs/cardio_author_delivery/author_delivery_20261104_v1",
+  "functional_processed": "data/processed/cardio_author_reproduction/author_reproduction_20261103_v1",
+  "baseline_processed": "data/processed/cardio_full_program/full_program_20261102_v1",
+  "null_pool": "data/processed/cardio_public_background/public_background_20261101_v1/pools",
+  "source_contributions": "data/processed/cardio_source_repair/source_repair_cycle_20261027_v1/disease_edge_contributions.parquet",
+  "null_draws": 199,
+  "batch_size": 16,
+  "per_stage_timeout_seconds": 1800,
+  "statistic": "gene_potential_divided_by_all_candidate_gene_potential_sum",
+  "tail": "upper_with_ties_plus_one",
+  "absolute_tie_tolerance": 1e-15,
+  "relative_tie_tolerance": 1e-10,
+  "fdr": 0.05,
+  "BH_family": "all_unique_query_gene_pairs_measured_in_frozen_99_modules",
+  "focus": [
+    {"query": "lipid", "gene_id": "3156", "symbol": "HMGCR", "program_id": "K60_48"},
+    {"query": "urate", "gene_id": "80222", "symbol": "TARS2", "program_id": "K60_43"}
+  ],
+  "existing_global_phenotype_gate_can_be_overridden": false,
+  "independent_validation": false,
+  "automatic_default_replacement": false,
+  "private_gateway": "docs/cardio_cohort_gateway.md",
+  "draft": "C:/Users/ChenMingJun/Desktop/心血管项目万全/心血管横向draft.docx"
+}

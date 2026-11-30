@@ -1,0 +1,16 @@
+# Reuse frozen, already qualified evidence. No download, label read, or ranker tuning.
+schema_version: 1
+project_root: ..
+system_config: configs/cardio_system_v0_2.yaml
+scope_run: scope_20261022_final
+channels_run: channels_20261023
+catalogue_run: cross_species_20261023
+reactome_run: reactome_v97_complete_20261023_final
+mgi_run: mgi_evidence_20261023
+case_run: coronary_case_20261022_final
+hiphive_store: outputs/cases/coronary_comparisons/coronary_20261022_minimal/hiphive_store
+reference_report: outputs/cases/coronary_comparisons/coronary_20261022_final/coronary_ontology_defining_only
+mondo: data/raw/mondo/mondo-2026-07-06.obo
+fold: 0
+seed: 42
+clip_quantile: 0.99

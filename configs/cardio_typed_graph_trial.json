@@ -1,0 +1,32 @@
+{
+  "run_id": "typed_graph_trial_20261125_v1",
+  "processed": "data/processed/cardio_typed_graph_trial/typed_graph_trial_20261125_v1",
+  "output": "outputs/cardio_typed_graph_trial/typed_graph_trial_20261125_v1",
+  "graph_output": "data/graphs/cardio_typed_graph_trial/typed_graph_trial_20261125_v1",
+  "protocol": "docs/cardio_typed_graph_trial_protocol_20261125.md",
+  "seed": 20261125,
+  "batch_size": 8,
+  "bootstrap_replicates": 2000,
+  "solver": {"continuation": 0.7, "tolerance": 1e-10, "max_iterations": 500, "trajectory_steps": 20},
+  "graph_config": "configs/cardio_next_inference.json",
+  "d0_root": "data/processed/cardio_expanded_donors/expanded_donor_supervision_20261124_v1",
+  "d1_root": "data/processed/cardio_evidence_resolution/evidence_resolution_20261124_v1/source_requalification",
+  "score_reference_root": "data/processed/cardio_evidence_resolution/evidence_resolution_20261124_v1/ranking/score_batches",
+  "d0_manifest": "outputs/cardio_expanded_donors/expanded_donor_supervision_20261124_v1/completion_manifest.json",
+  "d1_manifest": "outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/source_requalification/completion_manifest.json",
+  "score_manifest": "outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/ranking/completion_manifest.json",
+  "shared_phenotypes": "data/processed/cardio_broad_evidence/broad_evidence_20261124_v1/pretraining/shared_phenotypes.parquet",
+  "benchmark_assignments": "data/folds/disease_fold_assignments.parquet",
+  "benchmark_candidates": "data/folds/candidate_gene_universe.parquet",
+  "benchmark_phenotypes": "data/processed/cardiovascular_disease_phenotypes.parquet",
+  "benchmark_genes": "data/processed/cardiovascular_disease_genes.parquet",
+  "hpo_edges": "data/processed/hpo_edges.parquet",
+  "original_embargo_paths": [
+    "data/processed/background_expansion/fold_0/embargo.parquet",
+    "data/processed/background_expansion/fold_1/embargo.parquet",
+    "data/processed/background_expansion/fold_2/embargo.parquet",
+    "data/processed/background_expansion/fold_3/embargo.parquet",
+    "data/processed/background_expansion/fold_4/embargo.parquet"
+  ],
+  "policy": {"default_changed": false, "independent_validation": false, "fitted_parameters": 0, "official_multixrank_reproduction": false, "new_module_validity_claimed": false}
+}

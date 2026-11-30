@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-28",
+  "command": ".venv/python.exe -m pytest -q",
+  "exit_code": 0,
+  "passed": 1716,
+  "failed": 0,
+  "warnings": 1,
+  "seconds": 102.22,
+  "warning": "Pre-existing .pytest_cache directory permissions prevent writing pytest cache; tests pass.",
+  "python": "3.11",
+  "scientific_folds_acceptance": "Separate from unit-test outcome; see run stage receipts and completion manifest."
+}

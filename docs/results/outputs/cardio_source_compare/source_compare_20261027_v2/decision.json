@@ -1,0 +1,15 @@
+{
+  "aggregation": "451_disease_macro_average_per_method",
+  "candidate_sensitivity_rows": 135,
+  "case_reference_rows": 30,
+  "clinical_performance_claim": false,
+  "decision": "本轮不支持把热核作为可靠升级；固定边界扩散的候选检索明显较弱，不适合代替主排序。保留原 HiPhive+PoPS 主排序，固定边界方法仅保留机制探索用途；原 M008 标记为强来源依赖，M005 保留待验证状态。",
+  "default_changed": false,
+  "exploratory_candidate_methods": [],
+  "extended_and_union_predictions_identical": true,
+  "independent_validation_records": 0,
+  "input_count": 1353,
+  "output_count": 3,
+  "removed_count": 0,
+  "unresolved_identifiers": 0
+}

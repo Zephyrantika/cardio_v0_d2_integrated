@@ -1,0 +1,33 @@
+{
+  "run_id": "next_cycle_20261124_v1",
+  "output": "outputs/cardio_next/next_cycle_20261124_v1",
+  "inference_config": "configs/cardio_next_inference.json",
+  "reference_processed": "data/processed/cardio_integrated/integrated_20261114_v1",
+  "queries": [
+    {"name": "lipid", "hpo_ids": ["HP:0003141"], "weights": [1.0]},
+    {"name": "urate", "hpo_ids": ["HP:0002149"], "weights": [1.0]},
+    {"name": "inflammation", "hpo_ids": ["HP:0011227"], "weights": [1.0]},
+    {"name": "lipid_inflammation", "hpo_ids": ["HP:0003141", "HP:0011227"], "weights": [0.5, 0.5]}
+  ],
+  "children": [
+    {
+      "name": "shared_supervision",
+      "script": "scripts/run_cardio_shared_supervision_transfer.py",
+      "config": "configs/cardio_shared_supervision_v4.json",
+      "manifest": "outputs/cardio_shared_supervision/shared_supervision_20261124_v4/completion_manifest.json"
+    },
+    {
+      "name": "node_calibrated_modules",
+      "script": "scripts/run_cardio_node_calibrated_modules.py",
+      "config": "configs/cardio_node_calibrated_modules.json",
+      "manifest": "outputs/cardio_node_calibrated_modules/node_calibrated_20261124_v1/completion_manifest.json"
+    },
+    {
+      "name": "next_evidence",
+      "script": "scripts/run_cardio_next_evidence.py",
+      "config": "configs/cardio_next_evidence_contract.json",
+      "manifest": "outputs/cardio_next_evidence/next_evidence_20261124_v1/completion_manifest.json"
+    }
+  ],
+  "required_reports": ["CARDIO_NEXT_ENTRY.md", "docs/cardio_next_results_20261124.md", "docs/cardio_next_server_20261124.md"]
+}

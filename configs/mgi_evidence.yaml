@@ -1,0 +1,17 @@
+# Coverage-only: freeze before inspecting any disease-gene answers.
+catalogue_run: cross_species_20261023
+candidate_run: candidate_scope_20261023
+raw_dir: data/raw/mgi_evidence/2026-10-23
+sources:
+  annotations:
+    filename: MGI_GenePheno.rpt
+    url: https://www.informatics.jax.org/downloads/reports/MGI_GenePheno.rpt
+    version: rolling MGI report; byte-frozen at acquisition, not a historical release
+    maximum_bytes: 60000000
+    transport: mgi_etag_ranges
+  documentation:
+    filename: reports_index.html
+    url: https://www.informatics.jax.org/downloads/reports/index.html
+    version: contemporaneous official schema documentation
+    maximum_bytes: 1000000
+    transport: curl_ipv4

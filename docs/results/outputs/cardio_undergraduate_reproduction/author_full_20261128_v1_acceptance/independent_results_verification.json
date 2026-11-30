@@ -1,0 +1,28 @@
+{
+  "independent_rows_verified": 1356,
+  "independent_method": "SciPy CSR density, connected components, weighted degrees and fresh unique label lookup",
+  "untruncated_largest_baseline": {
+    "diseases": 452,
+    "mean_size": 50.03761061946903,
+    "known_pairs": 556,
+    "hit_pairs": 52,
+    "macro_recall": 0.10150339197424399,
+    "connected": 452
+  },
+  "family_cluster_bootstrap": {
+    "seed": 42,
+    "draws": 2000,
+    "families": 213,
+    "diseases": 446,
+    "macro_recall_difference": 0.03822869955156951,
+    "ci95": [
+      0.011891069788797058,
+      0.06571820005970827
+    ]
+  },
+  "author_A_paired": {
+    "gains": 140,
+    "losses": 3,
+    "exact_mcnemar_p": 8.743887177942738e-38
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "accuracy_improvement_established": false,
+  "active_hpo_count": 1,
+  "approved_independent_validation_records": 0,
+  "clinical_draft_acceptance_complete": false,
+  "clinical_measurements_used_by_model": false,
+  "mechanism_status": "not_run",
+  "mode": "rank",
+  "patient_data_used": false,
+  "primary_candidates": 65692,
+  "primary_engine": "official_hiphive",
+  "primary_ranking_changed_by_mechanism": false,
+  "primary_scored_candidates": 19813,
+  "protocol": "knowledge_assisted",
+  "run_id": "hiphive_only_20261026_final",
+  "rwr_called_by_default": false,
+  "rwr_enabled": false,
+  "stability_gate": {
+    "core_frequency": 0.8,
+    "minimum_core_genes": 5,
+    "minimum_mode_jaccard": 0.6
+  },
+  "strict_novel_gene_discovery_claim_allowed": false,
+  "timings": {
+    "ranking_from_verified_frozen_store_seconds": 0.34451269999772194,
+    "total_seconds": 0.34580410000125994
+  }
+}

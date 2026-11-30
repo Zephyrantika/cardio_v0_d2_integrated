@@ -1,0 +1,46 @@
+{
+  "run_id": "broad_evidence_20261124_v1",
+  "manifest": "outputs/cardio_broad_evidence/broad_evidence_20261124_v1/completion_manifest.json",
+  "manifest_sha256": "bce4f13e0f46b25380841467cc4f27a8c9eede3f04d08a40b9e175c2ede33c67",
+  "findings": "docs/cardio_broad_evidence_findings_20261124.md",
+  "findings_sha256": "d9258410ddd484c9a3dc8b02c1a2e195b5ce9e28195125c9f57924e61569fa1b",
+  "sealed_inputs": 1259,
+  "sealed_outputs": 72,
+  "outside_repository_verification": {
+    "command": "python scripts/run_cardio_broad_evidence.py --stage verify",
+    "working_directory_was_outside_repository": true,
+    "exit_code": 0
+  },
+  "tests": {
+    "command": "python -m pytest -q",
+    "passed": 1528,
+    "warnings": 1,
+    "warning_scope": "existing pytest cache directory permission"
+  },
+  "new_complex_source": {
+    "raw_records": 2533,
+    "qualified_complexes": 816,
+    "memberships": 2261,
+    "genes": 1487,
+    "task_complexes": 39,
+    "task_memberships": 143,
+    "task_genes": 102,
+    "source_sha256": "f9e977e0cce4f518de066eb267c70cabc2f8c1e659cfc1c164fbee41d4380d53"
+  },
+  "shared_pretraining": {
+    "diseases": 7119,
+    "phenotype_source_records": 210891,
+    "unique_disease_phenotype_pairs": 194788,
+    "gene_source_records": 12630,
+    "unique_disease_gene_pairs": 10217,
+    "genes": 5037,
+    "HPO_terms": 10175,
+    "model_trained": false,
+    "isolation": "intersection_of_five_allowed_sets_minus_union_of_five_embargo_sets"
+  },
+  "default_changed": false,
+  "new_independent_validation": false,
+  "modules_retested": false,
+  "eligible_complex_upgrades": [],
+  "scope": "post-seal findings binding; original sealed assets preserved"
+}

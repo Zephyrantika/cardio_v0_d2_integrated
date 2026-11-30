@@ -1,0 +1,10 @@
+includes:
+  - mouse_data_repair_format.yaml
+
+# Prespecified ablation 2: binary upstream experimental assertions, not measured
+# significance for zero/empty p. Explicit nonzero p still meets the fixed cutoff.
+mouse_phenotype_expansion:
+  data_dir: "${PHENOTYPE_NETWORK_PROCESSED_DIR:-data/processed}/mouse_data_repair/supplied_v1"
+  graphs_dir: "${PHENOTYPE_NETWORK_GRAPHS_DIR:-data/graphs}/mouse_data_repair/supplied_v1"
+  outputs_dir: "${PHENOTYPE_NETWORK_OUTPUTS_DIR:-outputs}/mouse_data_repair/supplied_v1"
+  supplied_policy: upstream_assertion_binary

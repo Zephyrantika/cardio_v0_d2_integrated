@@ -1,0 +1,42 @@
+{
+  "background_donors": 6011,
+  "comparison_gene_ids_reused": true,
+  "coverage_gate": {
+    "after_covered_positive_pairs": 703,
+    "after_supported_diseases": 684,
+    "before_covered_positive_pairs": 295,
+    "before_supported_diseases": 288,
+    "candidate_count": 65692,
+    "coverage_increased": true,
+    "default_changed": false,
+    "development_diseases": 2333,
+    "fitted_model": false,
+    "input_records": 2379,
+    "lost_supported_diseases": 0,
+    "newly_supported_diseases": 396,
+    "output_records": 703,
+    "removed_records": 1676,
+    "unresolved_identifiers": 0
+  },
+  "default_changed": false,
+  "development_label_diseases": 2333,
+  "feature_batch_seconds": 1454.1430000006221,
+  "features": 8,
+  "final_nonzero_semantic_weights": 6,
+  "final_training_diseases": 2333,
+  "functional_improvement_established": false,
+  "improved_mrr_folds": 0,
+  "independent_validation": false,
+  "input_factor_changed": "qualified_background_donor_universe_only",
+  "max_observed_rss_bytes": 909942784,
+  "model_candidate_only": false,
+  "model_trained": true,
+  "nonzero_semantic_weights_by_fold": {
+    "0": 6,
+    "1": 6,
+    "2": 6
+  },
+  "retrospective_diseases": 451,
+  "shared_source_diseases": 7119,
+  "status": "no_supported_learning_upgrade"
+}

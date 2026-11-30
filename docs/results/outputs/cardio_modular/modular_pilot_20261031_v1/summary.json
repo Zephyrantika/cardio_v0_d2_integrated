@@ -1,0 +1,148 @@
+{
+  "baseline_balanced_accuracy": 0.329195205479452,
+  "best_development_arm": {
+    "balanced_accuracy": 0.356826600503215,
+    "features": "expression_pca32",
+    "head": "L2_logistic_C1"
+  },
+  "classes": {
+    "0": 136,
+    "1": 49,
+    "2": 60,
+    "3": 146
+  },
+  "evaluated_arms": 14,
+  "full_tests": "1068 passed, 1 warning in 141.66s (0:02:21)",
+  "private_gateway_unchanged": true,
+  "release_id": "modular_pilot_20261031_v1",
+  "resources": {
+    "TabPFN": {
+      "checkpoint_sha256": "f65a35685aeef42e31b796d9bfa34e68d6fc780bc98e7bff7763802964cf435f",
+      "fold_arms": 20,
+      "heads": "TabPFN_v2_official",
+      "latest_3_5_used": false,
+      "predictions_computed": true,
+      "status": "evaluated_official_v2",
+      "unsupported_arms": [
+        {
+          "features": "regulatory_activities",
+          "fold": 0,
+          "n_features": 786,
+          "predictions_computed": false,
+          "status": "outside_official_v2_feature_limit_500"
+        },
+        {
+          "features": "regulatory_activities",
+          "fold": 1,
+          "n_features": 786,
+          "predictions_computed": false,
+          "status": "outside_official_v2_feature_limit_500"
+        },
+        {
+          "features": "regulatory_activities",
+          "fold": 2,
+          "n_features": 786,
+          "predictions_computed": false,
+          "status": "outside_official_v2_feature_limit_500"
+        },
+        {
+          "features": "regulatory_activities",
+          "fold": 3,
+          "n_features": 786,
+          "predictions_computed": false,
+          "status": "outside_official_v2_feature_limit_500"
+        },
+        {
+          "features": "regulatory_activities",
+          "fold": 4,
+          "n_features": 786,
+          "predictions_computed": false,
+          "status": "outside_official_v2_feature_limit_500"
+        }
+      ],
+      "unsupported_feature_handling": "no_override_no_posthoc_label_selection;other_heads_keep_full_activity_features",
+      "uploaded_samples": 0
+    },
+    "ULM_adapter_check": {
+      "maximum_absolute_error": 2.6645352591003757e-15,
+      "official_package": "2.2.0",
+      "status": "passed"
+    },
+    "bulkformer": {
+      "author_cardiovascular_data": "Zenodo_download_failed_no_label_or_pretraining_overlap_audit_possible",
+      "checkpoint_id": "v1plus-stage1-epoch17-update126055",
+      "features_computed": false,
+      "missing_files": [
+        "model.pt",
+        "model_config.json",
+        "gene_vocab.csv",
+        "edge_index.pt",
+        "edge_weight.pt",
+        "manifest.json"
+      ],
+      "reason": "Google_Drive_config_connection_timed_out;no_random_weights_substituted",
+      "status": "blocked_official_bundle_unavailable"
+    },
+    "collectri": {
+      "conflicting_weight_rows": 0,
+      "mapped_edges": 42973,
+      "resource_rows": 43175,
+      "scoring": "ULM_tvalue_signed_targets_exact_symbol_to_NCBI",
+      "status": "ready",
+      "unresolved_or_ambiguous_rows": 202
+    },
+    "cross_cohort_activity_analysis": {
+      "MESA_age": "Exam1_proxy_for_Exam5_expression;time_alignment_unresolved",
+      "counts": [
+        {
+          "FDR_pass": 504,
+          "cohort_id": "GSE43292",
+          "tests": 762
+        },
+        {
+          "FDR_pass": 4,
+          "cohort_id": "MESA",
+          "tests": 1524
+        },
+        {
+          "FDR_pass": 2,
+          "cohort_id": "PESA",
+          "tests": 762
+        }
+      ],
+      "graph_changed_using_endpoints": false,
+      "same_direction_and_both_FDR_features": 0,
+      "scope": "different_cohorts_endpoints_and_tissues_not_paired_clinical_multiomics",
+      "shared_measured_genes": 17272,
+      "status": "completed_exploratory_analysis"
+    },
+    "environment": {
+      "decoupler": "2.2.0",
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.9.1",
+      "tabpfn": "9.2.0",
+      "torch": "2.15.0"
+    },
+    "official_stimulus_example": {
+      "TGFb_effect_expected_positive": true,
+      "TGFb_stimulus_minus_control_ULM": 6.020599318751303,
+      "cardiovascular_validation": false,
+      "pathways": 14,
+      "preprocessing": "per_sample_logCPM_no_differential_fit;not_exact_DESeq2_tutorial_reproduction",
+      "samples": 6,
+      "status": "executed_official_decoupler"
+    },
+    "progeny": {
+      "conflicting_weight_rows": 0,
+      "mapped_edges": 1313,
+      "resource_rows": 1400,
+      "scoring": "ULM_tvalue_signed_targets_exact_symbol_to_NCBI",
+      "status": "ready",
+      "unresolved_or_ambiguous_rows": 87
+    }
+  },
+  "samples": 391,
+  "scientific_default_replaced": false,
+  "status": "complete"
+}

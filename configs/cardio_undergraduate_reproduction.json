@@ -1,0 +1,22 @@
+{
+  "run_id": "author_full_20261128_v1",
+  "seed": 42,
+  "hash_seed": 0,
+  "workers": 2,
+  "source_root": ".external_sources/cvd_v1_d2_09af266",
+  "raw": "data/raw/cardio_undergraduate_reproduction/author_full_20261128_v1",
+  "workspace": ".external_sources/cvd_d2_reproduction_20261128_v1",
+  "output": "outputs/cardio_undergraduate_reproduction/author_full_20261128_v1",
+  "processed": "data/processed/cardio_undergraduate_reproduction/author_full_20261128_v1",
+  "plan": "docs/cardio_undergraduate_reproduction_protocol_20261128.md",
+  "release_v2": "data/raw/cardio_undergraduate_integration/undergraduate_20261128_v1/direction2_v2_full_2026-11-25d.zip",
+  "folds": [0, 1, 2, 3, 4],
+  "grid": {"lambdas": [0.2, 0.3, 0.5, 0.7, 1.0, 2.0], "mus": [0.0, 0.5, 1.0], "sizes": [15, 20, 25, 30, 40]},
+  "draws": 100,
+  "selection_runs": 20,
+  "evaluation_runs": 20,
+  "evaluation_seed": 999,
+  "stages": ["consensus", "candidates", "select", "grading", "reseed", "crossfit", "core_jaccard", "fair_baseline"],
+  "protected_defaults": ["configs/cardio_primary_ranking.json", "configs/cardio_next_inference.json"],
+  "policy": {"author_disease_split_only": true, "local_default_changed": false, "original_source_in_raw_immutable": true, "author_grades_not_promoted_to_local_significance": true}
+}

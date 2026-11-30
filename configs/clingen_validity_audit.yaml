@@ -1,0 +1,25 @@
+includes:
+  - background_expansion.yaml
+
+# Separate, explicitly single-source audit while the GenCC service is unavailable.
+gene_validity_audit:
+  snapshot: "2026-10-20"
+  raw_dir: "${PHENOTYPE_NETWORK_RAW_DIR:-data/raw}/gene_validity/clingen-2026-10-20"
+  interim_dir: "${PHENOTYPE_NETWORK_INTERIM_DIR:-data/interim}/gene_validity"
+  processed_dir: "${PHENOTYPE_NETWORK_PROCESSED_DIR:-data/processed}/gene_validity"
+  outputs_dir: "${PHENOTYPE_NETWORK_OUTPUTS_DIR:-outputs}/gene_validity"
+  accepted_classifications: [Definitive, Strong, Moderate]
+  external_validation_policy: never_read
+  sources:
+    clingen:
+      url: "https://search.clinicalgenome.org/kb/gene-validity/download"
+      filename: clingen-gene-validity.csv
+      max_bytes: 15000000
+      terms_url: "https://clinicalgenome.org/docs/terms-of-use/"
+      license: "CC0 1.0 curated content; attribution and access date requested"
+    hgnc:
+      url: "https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt"
+      filename: hgnc_complete_set.txt
+      max_bytes: 40000000
+      terms_url: "https://www.genenames.org/about/license/"
+      license: "CC0; approved HGNC-to-NCBI mapping only"

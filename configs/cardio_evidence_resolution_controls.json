@@ -1,0 +1,8 @@
+{
+  "run_id": "evidence_resolution_controls_20261124_v1",
+  "seed": 20261124,
+  "null_draws": 199,
+  "processed": "data/processed/cardio_evidence_resolution/evidence_resolution_20261124_v1/controls",
+  "output": "outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/controls",
+  "protocol": "docs/cardio_evidence_resolution_protocol_20261124.md"
+}

@@ -1,0 +1,246 @@
+{
+  "default_graph_modified": false,
+  "folds": [
+    {
+      "decisions": {
+        "eligible": 220450,
+        "embargoed_or_not_training": 9293,
+        "outside_fixed_candidates": 6360,
+        "unqualified_source_assertion": 50806
+      },
+      "fold": 0,
+      "forbidden_eligible_projection_rows": 0,
+      "gap_pairs_recovered_and_scope_permitted": 0,
+      "gap_pairs_with_effective_support": 0,
+      "input_records": 286909,
+      "new_annotated_candidates_vs_all_prior": 0,
+      "new_annotated_candidates_vs_clingen": 0,
+      "new_annotated_candidates_vs_control": 2,
+      "new_support_vs_all_prior": 0,
+      "new_support_vs_clingen": 34,
+      "new_support_vs_control": 112,
+      "output_records": 220450,
+      "removed_records": 66459,
+      "scope_decisions": {
+        "embargoed_disease_or_family": 12080,
+        "permitted": 274829
+      },
+      "unaccounted_records": 0,
+      "unique_eligible_canonical_triples": 207417,
+      "unique_eligible_hpo_gene_support": 182691,
+      "unresolved_identifiers": 3170
+    },
+    {
+      "decisions": {
+        "eligible": 220583,
+        "embargoed_or_not_training": 9297,
+        "outside_fixed_candidates": 6223,
+        "unqualified_source_assertion": 50806
+      },
+      "fold": 1,
+      "forbidden_eligible_projection_rows": 0,
+      "gap_pairs_recovered_and_scope_permitted": 0,
+      "gap_pairs_with_effective_support": 0,
+      "input_records": 286909,
+      "new_annotated_candidates_vs_all_prior": 0,
+      "new_annotated_candidates_vs_clingen": 0,
+      "new_annotated_candidates_vs_control": 2,
+      "new_support_vs_all_prior": 0,
+      "new_support_vs_clingen": 34,
+      "new_support_vs_control": 108,
+      "output_records": 220583,
+      "removed_records": 66326,
+      "scope_decisions": {
+        "embargoed_disease_or_family": 13170,
+        "permitted": 273739
+      },
+      "unaccounted_records": 0,
+      "unique_eligible_canonical_triples": 207602,
+      "unique_eligible_hpo_gene_support": 182658,
+      "unresolved_identifiers": 3170
+    },
+    {
+      "decisions": {
+        "eligible": 222913,
+        "embargoed_or_not_training": 7028,
+        "outside_fixed_candidates": 6162,
+        "unqualified_source_assertion": 50806
+      },
+      "fold": 2,
+      "forbidden_eligible_projection_rows": 0,
+      "gap_pairs_recovered_and_scope_permitted": 0,
+      "gap_pairs_with_effective_support": 0,
+      "input_records": 286909,
+      "new_annotated_candidates_vs_all_prior": 0,
+      "new_annotated_candidates_vs_clingen": 0,
+      "new_annotated_candidates_vs_control": 2,
+      "new_support_vs_all_prior": 0,
+      "new_support_vs_clingen": 34,
+      "new_support_vs_control": 108,
+      "output_records": 222913,
+      "removed_records": 63996,
+      "scope_decisions": {
+        "embargoed_disease_or_family": 10714,
+        "permitted": 276195
+      },
+      "unaccounted_records": 0,
+      "unique_eligible_canonical_triples": 209970,
+      "unique_eligible_hpo_gene_support": 184421,
+      "unresolved_identifiers": 3170
+    },
+    {
+      "decisions": {
+        "eligible": 222673,
+        "embargoed_or_not_training": 7140,
+        "outside_fixed_candidates": 6290,
+        "unqualified_source_assertion": 50806
+      },
+      "fold": 3,
+      "forbidden_eligible_projection_rows": 0,
+      "gap_pairs_recovered_and_scope_permitted": 0,
+      "gap_pairs_with_effective_support": 0,
+      "input_records": 286909,
+      "new_annotated_candidates_vs_all_prior": 0,
+      "new_annotated_candidates_vs_clingen": 0,
+      "new_annotated_candidates_vs_control": 2,
+      "new_support_vs_all_prior": 0,
+      "new_support_vs_clingen": 34,
+      "new_support_vs_control": 108,
+      "output_records": 222673,
+      "removed_records": 64236,
+      "scope_decisions": {
+        "embargoed_disease_or_family": 10018,
+        "permitted": 276891
+      },
+      "unaccounted_records": 0,
+      "unique_eligible_canonical_triples": 209749,
+      "unique_eligible_hpo_gene_support": 184357,
+      "unresolved_identifiers": 3170
+    },
+    {
+      "decisions": {
+        "eligible": 219870,
+        "embargoed_or_not_training": 9882,
+        "outside_fixed_candidates": 6351,
+        "unqualified_source_assertion": 50806
+      },
+      "fold": 4,
+      "forbidden_eligible_projection_rows": 0,
+      "gap_pairs_recovered_and_scope_permitted": 0,
+      "gap_pairs_with_effective_support": 0,
+      "input_records": 286909,
+      "new_annotated_candidates_vs_all_prior": 0,
+      "new_annotated_candidates_vs_clingen": 0,
+      "new_annotated_candidates_vs_control": 2,
+      "new_support_vs_all_prior": 0,
+      "new_support_vs_clingen": 34,
+      "new_support_vs_control": 112,
+      "output_records": 219870,
+      "removed_records": 67039,
+      "scope_decisions": {
+        "embargoed_disease_or_family": 11613,
+        "permitted": 275296
+      },
+      "unaccounted_records": 0,
+      "unique_eligible_canonical_triples": 206958,
+      "unique_eligible_hpo_gene_support": 182217,
+      "unresolved_identifiers": 3170
+    }
+  ],
+  "genes": {
+    "decisions": {
+      "conflicting_adverse_pair": 47,
+      "duplicate_original_dg": 91,
+      "eligible": 11734,
+      "malformed_gene": 1,
+      "missing_verifiable_positive_dg": 57,
+      "nonprespecified_disease_type": 1759,
+      "unresolved_approved_ncbi_gene": 30,
+      "unresolved_disease": 328
+    },
+    "input_records": 14047,
+    "output_records": 11734,
+    "removed_records": 2313,
+    "unaccounted_records": 0,
+    "unresolved_identifiers": 358
+  },
+  "global": {
+    "corroborated_abnormality_pairs": 230125,
+    "corroborated_dg_pairs": 9524,
+    "corroborated_new_abnormality_pairs_vs_all_prior": 0,
+    "corroborated_new_dg_pairs_vs_all_prior": 0,
+    "database_dg_rows": 14047,
+    "database_phenotype_profiles": 12690,
+    "disease_type_counts": {
+      "?": 796,
+      "C": 133,
+      "D": 12136,
+      "N": 129,
+      "S": 853
+    },
+    "eligible_exact_original_triples": 236103,
+    "gap_diseases_input": 398,
+    "gap_diseases_recovered_verified": 0,
+    "gap_pairs_input": 998,
+    "gap_pairs_recovered_verified": 0,
+    "gap_pairs_with_any_database_hpo_listing": 1,
+    "gap_pairs_with_database_abnormality_listing": 1,
+    "gap_pairs_with_exact_database_dg_model": 0,
+    "gap_pairs_with_exact_model_and_raw_hpo": 0,
+    "gene_models_without_any_original_profile": 2634,
+    "mapped_raw_dg_pairs": 11137,
+    "mapped_raw_disease_abnormality_pairs": 232711,
+    "phenotype_rows_without_any_original_gene_model": 70681,
+    "raw_abnormality_pairs_not_in_all_prior": 2346,
+    "raw_dg_pairs_not_in_all_prior": 105
+  },
+  "hgnc": {
+    "decision_counts": {
+      "ambiguous_gene_mapping": 4,
+      "mapped": 44493,
+      "unresolved_ncbi_gene": 780
+    },
+    "input_records": 45277,
+    "malformed_records": 0,
+    "output_records": 44493,
+    "removed_records": 784,
+    "unaccounted_records": 0,
+    "unresolved_identifiers": 784
+  },
+  "independent_validation": false,
+  "interpretation": "Raw differences are retrieval leads, not verified new positive evidence",
+  "phenotypes": {
+    "decisions": {
+      "conflicting_canonical_parent": 7,
+      "conflicting_original_parent": 99,
+      "duplicate_original_phenotype": 18,
+      "eligible": 248361,
+      "malformed_original_disease": 296,
+      "missing_verifiable_positive_parent": 1914,
+      "negative_or_zero_original_parent": 704,
+      "not_phenotypic_abnormality": 17032,
+      "unresolved_disease": 1018,
+      "unresolved_hpo": 3,
+      "unresolved_original_parent": 38
+    },
+    "input_records": 269490,
+    "output_records": 248361,
+    "removed_records": 21129,
+    "unaccounted_records": 0,
+    "unresolved_identifiers": 1059
+  },
+  "ranking_evaluated": false,
+  "redistribution": "not authorized by this audit",
+  "triples": {
+    "decisions": {
+      "eligible": 236103,
+      "ineligible_gene_parent": 35868,
+      "ineligible_phenotype_parent": 14938
+    },
+    "input_records": 286909,
+    "output_records": 236103,
+    "removed_records": 50806,
+    "unaccounted_records": 0,
+    "unresolved_identifiers": 0
+  }
+}

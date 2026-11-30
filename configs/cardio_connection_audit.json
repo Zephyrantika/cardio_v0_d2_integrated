@@ -1,0 +1,20 @@
+{
+  "release_id": "connection_audit_20261105_v1",
+  "plan": "docs/cardio_connection_audit_plan_20261105.md",
+  "processed": "data/processed/cardio_connection_audit/connection_audit_20261105_v1",
+  "output": "outputs/cardio_connection_audit/connection_audit_20261105_v1",
+  "baseline": "configs/cardio_simplified.yaml",
+  "queries": "configs/cardio_public_background.json",
+  "parent": "outputs/cardio_candidate_specificity/candidate_specificity_review_20261105_v1",
+  "contributions": "data/processed/cardio_source_repair/source_repair_cycle_20261027_v1/disease_edge_contributions.parquet",
+  "source_ledger": "data/processed/cardio_source_repair/source_repair_cycle_20261027_v1/source_ledger.parquet",
+  "source_graph_decision": "outputs/cardio_source_repair/source_repair_cycle_20261027_v1/graph_decision.json",
+  "genetic": "data/processed/cardio_repair_program/repair_program_20261102_v1/genetic",
+  "genetic_output": "outputs/cardio_repair_program/repair_program_20261102_v1",
+  "review_priority_l2g": 0.5,
+  "source_sensitivity_fraction": 0.5,
+  "focus": [
+    {"query": "lipid", "gene_id": "3156", "symbol": "HMGCR", "hpo_id": "HP:0031886", "path_gene_id": "255738", "disease_id": "MONDO:0011369"},
+    {"query": "urate", "gene_id": "80222", "symbol": "TARS2", "hpo_id": "HP:0002149", "path_gene_id": "54938", "disease_id": "MONDO:0013458"}
+  ]
+}

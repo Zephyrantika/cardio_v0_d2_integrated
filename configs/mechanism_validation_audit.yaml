@@ -1,0 +1,12 @@
+# Post-freeze diagnostics only: no new ranking, disease equivalence or approval.
+schema_version: 1
+project_root: ..
+mechanism_run: mechanism_case_20261024
+case_run: coronary_case_20261022_final
+candidate_run: candidate_scope_20261023
+arm: expanded_complete
+query_id: coronary_ontology_defining_only
+raw_gwas: data/raw/gwas_catalog/gwas-catalog-associations-full-2026-08-03.zip
+p_threshold: 5.0e-8
+# Descriptive reporting threshold, not a selected model parameter or probability.
+core_frequency: 0.8

@@ -1,0 +1,51 @@
+schema_version: 1
+project_root: ..
+seed: 42
+baseline_run: outputs/cardio_simplified/simplified_compare_20261026_final
+baseline_config: configs/cardio_simplified.yaml
+raw_root: data/raw/cardio_optimization
+processed_root: data/processed/cardio_optimization
+output_root: outputs/cardio_optimization
+source:
+  doi: 10.1038/s41588-022-01233-6
+  pmid: '36474045'
+  pmcid: PMC9729111
+  article_xml_url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9729111/fullTextXML
+  supplement_url: https://static-content.springer-cdn.com/esm/art%3A10.1038%2Fs41588-022-01233-6/MediaObjects/41588_2022_1233_MOESM4_ESM.xlsx
+  license: CC-BY-4.0
+  auxiliary_table: 24
+  evaluation_table: 29
+  auxiliary_role: published_CAD_PoPS_gene_evidence_not_local_training
+  evaluation_role: same_publication_positive_controls_exploratory_only
+ranking:
+  method: exact_score_ties_only_published_PoPS_descending_available_first_numeric_gene_id_last
+  change_non_tied_score_order: false
+  promote_to_default: false
+  primary_metric: recall_at_20
+  secondary_metrics: [mrr, average_precision, known_positive_auprc, recall_at_50, recall_at_100]
+  unlabelled_genes_are_confirmed_negatives: false
+  comparison_scope: fixed_65692_human_candidates_same_single_HPO
+specificity:
+  requested_controls: 100
+  minimum_controls: 50
+  maximum_ic_difference: 0.5
+  maximum_degree_ratio: 2.0
+  minimum_ic_distance_fallback_allowed: false
+  exclude_target_hpo_ancestors_descendants: true
+  exclude_cardiovascular_hpo_branch: true
+  cardiac_branch_root: HP:0001626
+  statistic: mean_l1_normalized_gene_signal_in_fixed_target_module
+  null_workflow: recompute_propagation_and_leiden_for_every_control
+clinical:
+  measurements: [ldl_c, uric_acid, hs_crp]
+  mapping_policy: externally_calibrated_monotone_weights_only_no_default_medical_thresholds
+  approved_mapping_available: false
+  observed_patient_data_available: false
+  enable_pending_hpos: false
+policy:
+  phenotype_and_candidate_scope_fixed_before_auxiliary_scores_read: true
+  freeze_auxiliary_predictions_before_evaluation_controls_read: true
+  no_local_answer_label_tuning: true
+  approved_independent_validation_records: 0
+  independent_validation_claim_allowed: false
+  patient_or_ivus_performance_claim_allowed: false

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "run_id": "hepatic_gapfill_20261106_v1",
+  "seed": 20261106,
+  "parent": "outputs/cardio_bridge_cycle/bridge_cycle_20261106_v1",
+  "candidate_cards": "outputs/cardio_bridge_cycle/bridge_cycle_20261106_v1/candidate_coverage.csv",
+  "catalog": "data/processed/candidate_scope/candidate_scope_20261023/candidates.parquet",
+  "genetics": "data/processed/cardio_connection_audit/connection_audit_20261105_v2/curated_genetic_facts.parquet",
+  "sources": [
+    {"pmcid": "PMC5114417", "name": "PLTP2016", "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5114417/fullTextXML"},
+    {"pmcid": "PMC12154949", "name": "LIPG2025", "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12154949/fullTextXML"},
+    {"pmcid": "PMC5746470", "name": "SORT12017", "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5746470/fullTextXML"}
+  ],
+  "rules": {
+    "retrospective_targeted_literature_supplement": true,
+    "discovery_outcomes_already_seen": true,
+    "new_blind_validation": false,
+    "candidate_scope": "all_141_query_gene_cards_and_104_unique_genes_preserved",
+    "biological_context": "hepatic_cells_primary_hepatocytes_or_documented_hepatoma_models",
+    "primary_gap": "candidate_perturbation_expression_or_intermediate_functional_measurement",
+    "source_values": "explicit_author_reported_values_only_no_digitisation_or_invented_replicates",
+    "retain_controls_nulls_and_contexts": true,
+    "single_gene_qPCR_is_program": false,
+    "OE_is_inverse_KO": false,
+    "VLDL_secretion_is_LDL_uptake": false,
+    "perturbation_target_is_expression_feature": false,
+    "study_deduplication": "PMCID_and_DOI_not_figure_or_condition",
+    "new_inputs_role": "external_support_only_no_graph_training_or_rank_tuning",
+    "old_phenotype_gate": "preserved_no_automatic_complete_mechanism",
+    "genetic_direction": "L2G_unsigned_no_direction_or_colocalisation_claim",
+    "private_gateway": "docs/cardio_cohort_gateway.md"
+  }
+}

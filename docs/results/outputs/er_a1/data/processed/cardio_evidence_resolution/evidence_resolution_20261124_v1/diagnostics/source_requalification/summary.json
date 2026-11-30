@@ -1,0 +1,21 @@
+{
+  "default_changed": false,
+  "feasible_diseases": 124,
+  "feasible_diseases_already_supported_by_raw_increment": 1,
+  "feasible_diseases_still_unsupported_after_raw_increment": 123,
+  "fixed_reference_ic": true,
+  "formal_ranking_run": false,
+  "ic_recomputation_performed": false,
+  "labels_used_for_diagnostic": true,
+  "labels_used_for_model_selection": false,
+  "legal_donor_diseases": 91,
+  "original_focus_diseases": 393,
+  "original_focus_positive_pairs": 393,
+  "source_contributions_overlap": true,
+  "source_reclassification_performed": false,
+  "source_unique_requalification_pairs": 2646,
+  "status": "complete_read_only_posthoc_feasibility_diagnostic",
+  "with_fold_legal_positive_projection": 124,
+  "with_fold_legal_positive_semantic": 124,
+  "with_reliable_source_pair_candidates": 320
+}

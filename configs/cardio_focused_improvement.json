@@ -1,0 +1,44 @@
+{
+  "release_id": "focused_improvement_20261031_v1",
+  "seed": 20261031,
+  "processed": "data/processed/cardio_focused/focused_improvement_20261031_v1",
+  "raw": "data/raw/cardio_focused/focused_improvement_20261031_v1",
+  "output": "outputs/cardio_focused/focused_improvement_20261031_v1",
+  "parent_seal": "outputs/cardio_targeted/targeted_optimization_20261031_v1/completion_manifest.json",
+  "parent_processed": "data/processed/cardio_targeted/targeted_optimization_20261031_v1",
+  "pilot": "data/processed/cardio_modular/modular_pilot_20261031_v1",
+  "cohorts": "data/processed/cardio_mechanism_cohorts/mechanism_cohorts_20261031_v1",
+  "candidate_catalog": "data/processed/cardio_data_line/data_line_20261030_v1/candidate_dimension.parquet",
+  "baseline_config": "configs/cardio_simplified.yaml",
+  "branches": "configs/cardio_branch_modules.yaml",
+  "private_gateway": "docs/cardio_cohort_gateway.md",
+  "draft": "C:/Users/ChenMingJun/Desktop/心血管项目万全/心血管横向draft.docx",
+  "prediction": {
+    "C": [0.01, 0.1, 1.0], "inner_folds": 3, "pca_components": 32,
+    "variance_gene_count": 500, "elastic_net_l1_ratio": 0.5,
+    "elastic_net_max_iter": 10000, "elastic_net_tol": 0.0001,
+    "new_arms": ["age_sex_balanced", "pca32_balanced", "genes500_elasticnet", "genes500_elasticnet_balanced"],
+    "frozen_references": ["age_sex_L2", "expression32_L2"],
+    "selection": "inner_OOF_balanced_accuracy_tie_strongest_regularization",
+    "scope": "reused_exposed_patient_folds_development_only"
+  },
+  "context": {
+    "training_people": "PESA_outer_fold0_training_only_no_labels",
+    "formula": "existing_PPI_weight_times_1_plus_abs_training_age_sex_residual_Pearson_r;unmeasurable_edges_factor1",
+    "new_edges": false, "correlation_sign_is_causal": false,
+    "edge_noise_runs": 20, "network_subsample_runs": 20, "algorithm_seed_runs": 10,
+    "expression_bootstrap_runs": 10, "matched_HPO_null_draws": 99,
+    "minimum_mean_jaccard": 0.6, "core_frequency": 0.8, "minimum_core_genes": 5,
+    "reference": "parent_original_heterogeneous_Leiden_same_seed_and_rules"
+  },
+  "external": {
+    "new_accession": "GSE202625", "minimum_module_genes": 5, "minimum_fraction": 0.5,
+    "new_primary_fixed_module": "parent_original_lipid_M006_33genes_selected_from_previous_exposed_functional_support",
+    "test": "two_sided_rank_association_adjust_age_sex_if_publicly_available;otherwise_unadjusted_with_explicit_limit",
+    "outcomes_are_not_PESA_four_class": true,
+    "existing_review": ["PESA_fold0_heldout_exposed", "MESA_exposed", "GSE43292_exposed"],
+    "thresholds_tuned_on_new_outcomes": false,
+    "minimum_people": 20
+  },
+  "policy": {"automatic_default_replacement": false, "private_upload": false, "overwrite_history": false}
+}

@@ -1,0 +1,15 @@
+{
+  "default_changed": false,
+  "features": 8,
+  "final_training_diseases": 2333,
+  "functional_improvement_established": false,
+  "historical_candidates_preserved": true,
+  "improved_mrr_folds": 0,
+  "independent_validation": false,
+  "model_candidate_only": false,
+  "model_trained": true,
+  "retrospective_diseases": 451,
+  "shared_source_diseases": 7119,
+  "status": "no_supported_learning_upgrade",
+  "transfer_compatibility_layer": true
+}

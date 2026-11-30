@@ -1,0 +1,241 @@
+{
+  "catalogue": {
+    "candidate_definition": "all valid human gene_info IDs",
+    "canonical_legacy_candidates": 16403,
+    "evaluation_labels_used": false,
+    "expanded_candidates": 193953,
+    "gene_history": {
+      "input_records": 166633,
+      "output_records": 166633,
+      "removed_records": 0,
+      "unresolved_identifiers": 0
+    },
+    "gene_info": {
+      "input_records": 193953,
+      "output_records": 193953,
+      "removed_records": 0,
+      "unresolved_identifiers": 0
+    },
+    "gene_type_counts": {
+      "biological-region": 128261,
+      "ncRNA": 22747,
+      "other": 846,
+      "protein-coding": 20575,
+      "pseudo": 17512,
+      "rRNA": 781,
+      "scRNA": 4,
+      "snRNA": 175,
+      "snoRNA": 1200,
+      "tRNA": 655,
+      "unknown": 1197
+    },
+    "legacy_candidates": 16606,
+    "new_candidates": 177550,
+    "no_evidence_policy": "retain candidate; report no evidence, never invent a score",
+    "unresolved_legacy_candidates": 202
+  },
+  "decision": "Inspect nontrivial coverage; no claim of ranking gain or independent validation",
+  "default_modified": false,
+  "external_validation_read": false,
+  "folds": [
+    {
+      "fold": 0,
+      "held_out_diseases_in_human_edge_provenance": 0,
+      "held_out_diseases_in_ic": 0,
+      "ic_input_records": 218253,
+      "ic_output_unique_pairs": 201647,
+      "ic_removed_duplicates": 16606,
+      "ic_unresolved_input_pairs": 13797,
+      "matched_query_hpo": 2678,
+      "semantic_connected_genes": 6790,
+      "semantic_genes_without_human_annotation": 4671,
+      "semantic_hpo_mp_pairs": 223794,
+      "test_diseases": 91,
+      "test_diseases_with_manual_exact_support": 37,
+      "test_diseases_with_new_gene_support": 91,
+      "test_diseases_with_semantic_support": 91,
+      "training_diseases": 7390
+    },
+    {
+      "fold": 1,
+      "held_out_diseases_in_human_edge_provenance": 0,
+      "held_out_diseases_in_ic": 0,
+      "ic_input_records": 217864,
+      "ic_output_unique_pairs": 201310,
+      "ic_removed_duplicates": 16554,
+      "ic_unresolved_input_pairs": 13817,
+      "matched_query_hpo": 2678,
+      "semantic_connected_genes": 6790,
+      "semantic_genes_without_human_annotation": 4677,
+      "semantic_hpo_mp_pairs": 217445,
+      "test_diseases": 90,
+      "test_diseases_with_manual_exact_support": 47,
+      "test_diseases_with_new_gene_support": 90,
+      "test_diseases_with_semantic_support": 90,
+      "training_diseases": 7389
+    },
+    {
+      "fold": 2,
+      "held_out_diseases_in_human_edge_provenance": 0,
+      "held_out_diseases_in_ic": 0,
+      "ic_input_records": 219101,
+      "ic_output_unique_pairs": 202528,
+      "ic_removed_duplicates": 16573,
+      "ic_unresolved_input_pairs": 13839,
+      "matched_query_hpo": 2678,
+      "semantic_connected_genes": 6790,
+      "semantic_genes_without_human_annotation": 4662,
+      "semantic_hpo_mp_pairs": 217445,
+      "test_diseases": 90,
+      "test_diseases_with_manual_exact_support": 39,
+      "test_diseases_with_new_gene_support": 90,
+      "test_diseases_with_semantic_support": 90,
+      "training_diseases": 7402
+    },
+    {
+      "fold": 3,
+      "held_out_diseases_in_human_edge_provenance": 0,
+      "held_out_diseases_in_ic": 0,
+      "ic_input_records": 218859,
+      "ic_output_unique_pairs": 202302,
+      "ic_removed_duplicates": 16557,
+      "ic_unresolved_input_pairs": 13888,
+      "matched_query_hpo": 2678,
+      "semantic_connected_genes": 6790,
+      "semantic_genes_without_human_annotation": 4662,
+      "semantic_hpo_mp_pairs": 217445,
+      "test_diseases": 90,
+      "test_diseases_with_manual_exact_support": 37,
+      "test_diseases_with_new_gene_support": 88,
+      "test_diseases_with_semantic_support": 88,
+      "training_diseases": 7396
+    },
+    {
+      "fold": 4,
+      "held_out_diseases_in_human_edge_provenance": 0,
+      "held_out_diseases_in_ic": 0,
+      "ic_input_records": 216459,
+      "ic_output_unique_pairs": 200012,
+      "ic_removed_duplicates": 16447,
+      "ic_unresolved_input_pairs": 13630,
+      "matched_query_hpo": 2678,
+      "semantic_connected_genes": 6790,
+      "semantic_genes_without_human_annotation": 4681,
+      "semantic_hpo_mp_pairs": 222456,
+      "test_diseases": 90,
+      "test_diseases_with_manual_exact_support": 35,
+      "test_diseases_with_new_gene_support": 90,
+      "test_diseases_with_semantic_support": 90,
+      "training_diseases": 7307
+    }
+  ],
+  "gene_history_stream": {
+    "input_records": 27536895,
+    "malformed_records": 0,
+    "other_species_audit": "taxon counts plus first/last physical source rows; raw is retained",
+    "other_species_records": 27370262,
+    "output_records": 166633,
+    "removed_records": 27370262,
+    "unresolved_identifiers": 0
+  },
+  "gene_info_stream": {
+    "input_records": 194026,
+    "malformed_records": 0,
+    "other_species_audit": "taxon counts plus first/last physical source rows; raw is retained",
+    "other_species_records": 73,
+    "output_records": 193953,
+    "removed_records": 73,
+    "unresolved_identifiers": 0
+  },
+  "manual_alignment_input": 1564,
+  "manual_alignment_output": 576,
+  "manual_alignment_removed": 988,
+  "mp": {
+    "duplicate_edges": 0,
+    "input_named_edges": 21369,
+    "input_records": 15357,
+    "metadata": {
+      "data-version": "mp/releases/2026-09-23/mp-base.owl",
+      "ontology": "mp/mp-base"
+    },
+    "output_named_edges": 21364,
+    "output_records": 14900,
+    "reasoning": "preclassified named-class axioms plus justified crossSpeciesExactMatch projection to UPHENO; projections are directed semantic links, not biological equivalence",
+    "removed_named_edges": 5,
+    "removed_records": 457,
+    "replaced_records": 49,
+    "unresolved_identifiers": 408
+  },
+  "native_mouse": {
+    "assertions": {
+      "input_records": 62463,
+      "output_records": 53639,
+      "removed_records": 8824,
+      "unresolved_identifiers": 4354
+    },
+    "connected_genes": 7113,
+    "duplicate_audit": "evidence.parquet retains each contributing source row",
+    "duplicate_edge_records": 16384,
+    "exact_mapping_required": false,
+    "human_disease_labels_used": false,
+    "maximum_p_value": 0.0001,
+    "mp_terms": 598,
+    "orthologs": {
+      "input_records": 16537,
+      "output_records": 16535,
+      "removed_records": 2,
+      "unresolved_identifiers": 2
+    },
+    "output_unique_edges": 37255,
+    "removal_reasons": {
+      "assertions": {
+        "incomplete_supplied_experimental_provenance": 4337,
+        "invalid_assertion_identifier": 1569,
+        "no_unique_one_to_one_ortholog": 2785,
+        "unverified_zero_statistical_p_value": 133
+      },
+      "orthologs": {
+        "not_unique_one_to_one_ortholog": 2
+      }
+    },
+    "replaced_mp_records": 0,
+    "retained_evidence_classes": {
+      "statistical_association": 36572,
+      "upstream_supplied_assertion": 17067
+    },
+    "supplied_policy": "upstream_assertion_binary"
+  },
+  "ranking_computed": false,
+  "raw_table_counts": {
+    "alignments": 1564,
+    "assertions": 62463,
+    "orthologs": 16537
+  },
+  "semantic_index": {
+    "components": 69719,
+    "direction": "child_to_parent_only",
+    "multi_node_components": 0,
+    "neutral_components": 36737,
+    "nodes": 69719,
+    "sparse_directed_edges": 142010
+  },
+  "semantic_unresolved_identifiers": 50,
+  "status": "coverage_complete_not_ranked",
+  "test_labels_read": false,
+  "upheno": {
+    "duplicate_edges": 2311,
+    "input_named_edges": 158942,
+    "input_records": 194716,
+    "metadata": {
+      "data-version": "upheno/releases/2026-10-19/upheno-full.owl",
+      "ontology": "upheno/upheno-full"
+    },
+    "output_named_edges": 155552,
+    "output_records": 69719,
+    "reasoning": "preclassified named-class axioms plus justified crossSpeciesExactMatch projection to UPHENO; projections are directed semantic links, not biological equivalence",
+    "removed_named_edges": 3390,
+    "removed_records": 124997,
+    "replaced_records": 1428,
+    "unresolved_identifiers": 16181
+  }
+}

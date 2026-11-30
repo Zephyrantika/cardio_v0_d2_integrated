@@ -1,0 +1,42 @@
+schema_version: 1
+run_id: review_20261027_v1
+fusion_run: outputs/cardio_fusion/fusion_20261027_v1
+fusion_data: data/processed/cardio_fusion/fusion_20261027_v1
+baseline_run: outputs/cardio_simplified/simplified_compare_20261026_final
+legacy_validation: data/processed/mechanism_validation_audit/mechanism_review_20261024_verified/study_inventory.parquet
+candidates: data/processed/candidate_scope/candidate_scope_20261023/candidates.parquet
+hiphive_response: data/processed/cardio_simplified/hiphive_human_20261026/official_response.json
+output: outputs/cardio_evidence_review/review_20261027_v1
+processed: data/processed/cardio_evidence_review/review_20261027_v1
+raw: data/raw/cardio_evidence_review/review_20261027_v1
+candidate_methods: [rrf_hiphive_cad2022, rrf_hiphive_cad2022_l2g]
+candidate_top_k: 100
+screening:
+  uses_exposed_labels: false
+  changes_ranking: false
+  mechanism_priority: stable_clamped_core_AND_model_path_AND_positive_clamped_background_excess
+  stable_module_priority: stable_clamped_module_AND_model_path_AND_positive_clamped_background_excess
+  tail_fraction_is_p_value: false
+  missing_experiment_is_negative: false
+independence:
+  same_used_publication: blocked
+  same_inventory_publication_without_retained_rows: not_approved
+  absent_publication_with_unknown_cohort_or_training_overlap: pending
+  assay_support_is_independent_gene_truth: false
+sources:
+  - key: endothelial_perturbseq_2024
+    doi: 10.1038/s41586-024-07022-x
+    pmid: '38326615'
+    pmcid: PMC10921916
+    role: endothelial_functional_support_with_CAD_locus_ascertainment
+    table_url: https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41586-024-07022-x/MediaObjects/41586_2024_7022_MOESM3_ESM.xlsx
+  - key: vascular_ppi_2024
+    doi: 10.1038/s42003-023-05705-1
+    pmid: '38216744'
+    pmcid: PMC10786878
+    role: vascular_cell_PPI_support_not_disease_gene_truth
+  - key: smc_trajectories_2026
+    doi: 10.1038/s41467-026-70530-z
+    pmid: '41844614'
+    pmcid: PMC13139412
+    role: mouse_and_human_SMC_context_not_independent_gene_truth

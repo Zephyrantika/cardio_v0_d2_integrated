@@ -1,0 +1,183 @@
+{
+  "allowed_effective_supports": 0,
+  "canonical_source_supports": 221,
+  "consider_hints_adopted": 0,
+  "diagnostic_run": "failures_20261023",
+  "effective_family_or_ancestor_supports": 47,
+  "effective_other_heldout_supports": 20,
+  "effective_self_supports": 106,
+  "effective_source_supports": 173,
+  "external_validation_read": false,
+  "fold_checks": [
+    {
+      "canonical_source_supports": 54,
+      "fold": 0,
+      "raw_record_traces": 59,
+      "source_reconstruction": "passed",
+      "target_relations": 25,
+      "unexplained_gaps": 0
+    },
+    {
+      "canonical_source_supports": 47,
+      "fold": 1,
+      "raw_record_traces": 53,
+      "source_reconstruction": "passed",
+      "target_relations": 23,
+      "unexplained_gaps": 0
+    },
+    {
+      "canonical_source_supports": 49,
+      "fold": 2,
+      "raw_record_traces": 54,
+      "source_reconstruction": "passed",
+      "target_relations": 22,
+      "unexplained_gaps": 0
+    },
+    {
+      "canonical_source_supports": 35,
+      "fold": 3,
+      "raw_record_traces": 41,
+      "source_reconstruction": "passed",
+      "target_relations": 17,
+      "unexplained_gaps": 0
+    },
+    {
+      "canonical_source_supports": 36,
+      "fold": 4,
+      "raw_record_traces": 49,
+      "source_reconstruction": "passed",
+      "target_relations": 19,
+      "unexplained_gaps": 0
+    }
+  ],
+  "ineffective_source_supports": {
+    "eligible_hpo_but_all_zero_training_ic": 0,
+    "hpo_present_but_parent_gate_rejects_all": 0,
+    "no_policy_hpo_records": 48
+  },
+  "limitations": [
+    "Repeatedly used development folds; post-hoc provenance, not independent validation.",
+    "Counts describe the frozen human HPOA/DG projection, not all public evidence or all failure causes.",
+    "Embargoed known disease evidence must not be restored to improve strict-discovery metrics.",
+    "Alternative-source mapping context is review-only; consider/ancestor hints are not identity mappings."
+  ],
+  "new_predictions": false,
+  "phenotype_trace_rows": 5191,
+  "policy_source_counts": {
+    "benchmark_genes": {
+      "input_records": 688,
+      "output_records": 688,
+      "removed_records": 0,
+      "unresolved_identifiers": 0
+    },
+    "benchmark_phenotypes": {
+      "input_records": 12310,
+      "output_records": 12310,
+      "removed_records": 0,
+      "unresolved_identifiers": 0
+    },
+    "source_genes": {
+      "input_records": 15517,
+      "output_records": 14829,
+      "removed_records": 688,
+      "unresolved_identifiers": 0
+    },
+    "source_phenotypes": {
+      "input_records": 280138,
+      "output_records": 268046,
+      "removed_records": 12092,
+      "unresolved_identifiers": 0
+    }
+  },
+  "primary_reasons": {
+    "also_family_or_ancestor_evidence_embargoed": 44,
+    "only_query_disease_evidence_embargoed": 55,
+    "query_and_other_heldout_evidence_embargoed": 7
+  },
+  "provenance_expansion_counts": {
+    "input_target_relations": 106,
+    "note": "one-to-many provenance expansion; source rows may support multiple target relations",
+    "output_phenotype_links": 5191,
+    "output_raw_record_links": 256,
+    "output_source_supports": 221,
+    "removed_records": 0,
+    "unlinked_policy_parent_assertions": 0,
+    "unresolved_raw_record_links": 1
+  },
+  "raw_source_ids_without_literal_mondo_context": [],
+  "raw_source_partitions": {
+    "genes": {
+      "input_records": 15944,
+      "output_records": 15517,
+      "removed_records": 427,
+      "unaccounted_records": 0,
+      "unresolved_identifiers": 427
+    },
+    "phenotypes": {
+      "input_records": 285598,
+      "output_records": 280138,
+      "removed_records": 5460,
+      "unaccounted_records": 0,
+      "unresolved_identifiers": 1715
+    }
+  },
+  "raw_trace_records": 256,
+  "reconstructed_parent_gates": {
+    "base_parent": {
+      "decision_counts": {
+        "conflicting_parent_assertions": 28,
+        "eligible_positive_parent": 12078,
+        "negative_or_zero_parent_assertion": 204
+      },
+      "derived_input_records": 12310,
+      "derived_output_audited_records": 12310,
+      "eligible_records": 12078,
+      "parent_assertion_counts": {
+        "negative_phenotype": 727,
+        "positive_phenotype": 281837,
+        "zero_frequency": 3034
+      },
+      "parent_input_records": 285598,
+      "parent_malformed_records": 0,
+      "parent_output_records": 285598,
+      "policy": "positive original-disease parent required; negative/conflict/unknown veto",
+      "rejected_records": 232,
+      "unresolved_parent_records": 0
+    },
+    "source_parent": {
+      "decision_counts": {
+        "conflicting_parent_assertions": 62,
+        "eligible_positive_parent": 280076
+      },
+      "derived_input_records": 280138,
+      "derived_output_audited_records": 280138,
+      "eligible_records": 280076,
+      "parent_assertion_counts": {
+        "negative_phenotype": 727,
+        "positive_phenotype": 281837,
+        "zero_frequency": 3034
+      },
+      "parent_input_records": 285598,
+      "parent_malformed_records": 0,
+      "parent_output_records": 285598,
+      "policy": "positive original-disease parent required; negative/conflict/unknown veto",
+      "rejected_records": 62,
+      "unresolved_parent_records": 0
+    }
+  },
+  "source_run": "scope_20261022_final",
+  "target_diseases": 106,
+  "target_raw_removed_records": 1,
+  "target_relations": 106,
+  "target_relations_with_unresolved_alternatives": 1,
+  "target_selection_counts": {
+    "input_diseases": 451,
+    "output_diseases": 106,
+    "removed_diseases": 345,
+    "unresolved_identifiers": 0
+  },
+  "training_data_modified": false,
+  "unique_raw_gene_source_rows": 236,
+  "unique_target_genes": 101,
+  "unresolved_consider_hint_rows": 1
+}

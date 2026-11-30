@@ -1,0 +1,58 @@
+schema_version: 1
+run_id: branch_modules_20261027_v1
+seed: 42
+parent_network: outputs/nhanes_network_research/nhanes_network_20261027_v1
+parent_profiles: data/processed/nhanes_network_research/nhanes_network_20261027_v1/participant_research_signals.parquet
+baseline_config: configs/cardio_simplified.yaml
+processed: data/processed/cardio_branch_modules/branch_modules_20261027_v1
+output: outputs/cardio_branch_modules/branch_modules_20261027_v1
+branches:
+  - {branch: lipid, feature: ldl_c, hpo_id: 'HP:0003141', prior_profile: I_100_continuous}
+  - {branch: urate, feature: uric_acid, hpo_id: 'HP:0002149', prior_profile: I_010_continuous}
+  - {branch: inflammation, feature: hs_crp, hpo_id: 'HP:0011227', prior_profile: I_001_continuous}
+propagation: inherit_fixed_baseline_clamped_diffusion_and_graph
+module_comparison:
+  methods: [weighted_leiden, local_conductance]
+  candidates: identical_top300_genes_top80_pathways_from_baseline
+  edge_weights: identical_upper_triangle_mechanism_edges_times_sqrt_log_signal_product
+  primary_leiden: highest_signal_mass_module_before_stability_filter
+  local_order: descending_propagation_potential_tie_global_node_index
+  local_root: highest_potential_gene_in_candidate_component_with_at_least_minimum_genes
+  local_sets: root_connected_component_of_each_ordered_prefix_deduplicated
+  local_objective: minimum_conductance_on_identical_candidate_graph
+  local_ties: conductance_then_fewer_genes_then_fewer_vertices_then_node_indices
+  sizes: inherit_baseline_minimum5_maximum150_genes
+  full_mechanism_conductance: supplementary_not_selection_objective
+  pagerank_theory_guarantee_claimed: false
+  change_gene_ranking: false
+stability:
+  graph_modes: [edge_noise, network_subsample]
+  runs_per_mode: 20
+  random_seed_runs: 10
+  threshold_mode_mean_jaccard: 0.60
+  core_frequency: 0.80
+  minimum_core_genes: 5
+  paired_graph_perturbations: true
+  common_primary_gate: graph_modes_only_both_algorithms
+  algorithm_seed_gate: additional_for_stochastic_leiden_only_deterministic_local_not_evidence
+  single_seed_dropout: not_evaluable_no_signal_remaining_not_passed
+  removing_other_branch: branch_specificity_analysis_not_stability_failure
+functional:
+  parent: outputs/cardio_functional_validation/functional_20261027_v1
+  data: data/processed/cardio_functional_validation/functional_20261027_v1
+  endpoints: [neutral_lipid_basal, LDL_rich, LDL_depleted]
+  module_tests: lipid_branch_two_primary_modules_three_endpoints
+  ranking_controls: lipid_branch_historical_mixed_profile_historical_CAD_fusion
+  global_k: [100]
+  measured_k: [100, 500]
+  multiplicity: BH_all_33_tests_27_ranking_and6_module
+  urate_inflammation_endpoint_matched_validation_available: false
+  exposed_development_material: true
+  blind_validation: false
+  use_outcomes_to_select_roots_modules_or_parameters: false
+acceptance:
+  algorithm_default_promoted_automatically: false
+  structural_pass_is_biological_validation: false
+  historical_mixed_zero_pass_result_revised: false
+  source_budget_replaced: false
+  clinical_calibration_approved: false

@@ -1,0 +1,64 @@
+schema_version: 1
+project_root: ..
+seed: 42
+query_file: outputs/cases/coronary_case_packets/coronary_case_20261022_final/minimal_query.yaml
+candidate_file: data/processed/candidate_scope/candidate_scope_20261023/candidates.parquet
+hpo_nodes: data/processed/hpo_nodes.parquet
+hiphive_store: data/processed/cardio_simplified/hiphive_human_20261026
+legacy_store: outputs/cases/coronary_comparisons/coronary_20261022_minimal/hiphive_store
+graph_dir: data/graphs/evidence_channels/channels_20261023/fold_0/human_complete
+ic_file: data/processed/background_expansion/fold_0/train_hpo_ic.parquet
+case_embargo: data/processed/mechanism_background/mechanism_case_20261024/case_embargo.parquet
+allowed_sources: data/processed/background_scope/scope_20261022_final/fold_0/all_disease/allowed_diseases.parquet
+lineage_edges: data/processed/evidence_channels/channels_20261023/fold_0/phenotype_gene_edges.parquet
+output_root: outputs/cardio_simplified
+draft_file: C:/Users/ChenMingJun/Desktop/心血管项目万全/心血管横向draft.docx
+reactome_dir: data/processed/reactome_snapshot/reactome_v97_complete_20261023_final
+annotations_enabled: true
+degree_control_runs: 200
+ledgers:
+  - outputs/public_data_milestone/public_data_20261026_v2/contract.json
+  - outputs/evidence_channels/channels_20261023/contract.json
+  - outputs/evidence_channels/channels_20261023/manifest.json
+  - outputs/candidate_scope/candidate_scope_20261023/manifest.json
+  - outputs/reactome_snapshot/reactome_v97_complete_20261023_final/manifest.json
+official_jar: D:/projects/CardioMechanism_Model-main-fixed/.cache/comparators/exomiser-rest-prioritiser-15.1.0.jar
+ranking:
+  engine: hiphive
+  protocol: knowledge_assisted
+  endpoint: http://127.0.0.1:8085/exomiser-prioritiser/api/v1/prioritise/gene
+  prioritiser_params: ""
+  timeout: 600
+  resource_versions:
+    exomiser: "15.1.0"
+    phenotype_database: "2512"
+relation_budget:
+  phenotype:
+    phenotype_is_a_phenotype: 0.40
+    phenotype_associated_with_gene: 0.60
+  gene:
+    gene_associated_with_phenotype: 0.15
+    gene_interacts_with_gene: 0.60
+    gene_participates_in_pathway: 0.25
+  pathway:
+    pathway_contains_gene: 0.70
+    pathway_part_of_pathway: 0.30
+diffusion:
+  continuation: 0.70
+  tolerance: 1.0e-10
+  max_iterations: 500
+modules:
+  top_genes: 300
+  top_pathways: 80
+  minimum_genes: 5
+  maximum_genes: 150
+  resolution: 1.0
+stability:
+  runs_per_mode: 20
+  leiden_seed_runs: 10
+  drop_fraction: 0.15
+  edge_noise_sigma: 0.10
+  minimum_mode_jaccard: 0.60
+  core_frequency: 0.80
+explanations:
+  top_nodes: 10

@@ -1,0 +1,72 @@
+schema_version: 1
+release_id: mechanism_cohorts_20261031_v1
+project_root: ..
+raw: data/raw/cardio_mechanism_cohorts/mechanism_cohorts_20261031_v1
+processed: data/processed/cardio_mechanism_cohorts/mechanism_cohorts_20261031_v1
+output: outputs/cardio_mechanism_cohorts/mechanism_cohorts_20261031_v1
+parent_processed: data/processed/cardio_data_line/data_line_20261030_v1
+parent_seal: outputs/cardio_data_line/data_line_20261030_v1/completion_manifest.json
+public_cohorts: data/processed/cardio_public_cohorts/cohort_review_20261030_v1
+private_gateway: docs/cardio_cohort_gateway.md
+draft: C:/Users/ChenMingJun/Desktop/心血管项目万全/心血管横向draft.docx
+roles:
+  PESA: primary_mechanism_association
+  MESA: cross_cohort_association_replication
+  NHANES: three_biomarker_clinical_outcome_line
+  GSE43292: paired_carotid_tissue_support
+  existing_functional_screens: separate_endpoint_functional_reference
+  METSIM_GSE135134: supplementary_not_primary
+  SAMARA_GSE90074: supplementary_not_primary
+analysis:
+  module_source: frozen_parent_membership_no_label_based_reselection
+  module_gene_background: common_variable_genes_in_PESA_and_MESA
+  minimum_module_genes: 5
+  minimum_module_fraction: 0.5
+  module_score: unweighted_mean_within_cohort_gene_z_scores
+  PESA_endpoint: ordered_pesa_burden
+  PESA_order: ['No', Focal, Intermediate, Generalized]
+  PESA_covariates: [age, sex]
+  MESA_endpoints: [plaque, cac]
+  MESA_covariates: [age_numeric, racegendersite, bcell_numeric, tcell_numeric, nkcell_numeric, neutro_numeric]
+  association: partial_spearman_ranks_adjusted_for_available_predeclared_covariates
+  tissue_association: two_sided_wilcoxon_of_within_subject_score_difference
+  fdr_families: graph_gate_modules_vs_other_modules_across_all_cohorts_and_endpoints
+  alpha: 0.05
+  minimum_association_people: 20
+  seed: 20261031
+policy:
+  branches: [lipid, urate, inflammation]
+  graph_rebuilt: false
+  modules_refitted: false
+  new_model_family: false
+  methylation_matrix_downloaded: false
+  methylation_sample_linkage_only: true
+  clinical_three_biomarker_omics_IVUS_chain_complete: false
+  causal_validation_claimed: false
+  predictive_accuracy_gain_claimed: false
+  untouched_final_test_claimed: false
+sources:
+  - file: GSE221615_series_matrix.txt.gz
+    url: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE221nnn/GSE221615/matrix/GSE221615_series_matrix.txt.gz
+    max_bytes: 10000000
+    scope: PESA_RNA_public_sample_metadata
+  - file: GSE220622_series_matrix.txt.gz
+    url: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE220nnn/GSE220622/matrix/GSE220622_series_matrix.txt.gz
+    max_bytes: 10000000
+    scope: PESA_methylation_public_sample_metadata_only
+  - file: GSE221615_normalizedCounts.tsv.gz
+    url: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE221nnn/GSE221615/suppl/GSE221615_normalizedCounts.tsv.gz
+    max_bytes: 80000000
+    scope: author_filtered_TMM_normalized_expression_preserved_as_published
+  - file: GSE221615_rsemCounts.tsv.gz
+    url: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE221nnn/GSE221615/suppl/GSE221615_rsemCounts.tsv.gz
+    max_bytes: 60000000
+    scope: author_unfiltered_RSEM_expected_counts_for_filter_audit
+  - file: GSE43292_series_matrix.txt.gz
+    url: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE43nnn/GSE43292/matrix/GSE43292_series_matrix.txt.gz
+    max_bytes: 80000000
+    scope: author_RMA_expression_and_paired_tissue_metadata
+  - file: GPL6244.annot.gz
+    url: https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL6nnn/GPL6244/annot/GPL6244.annot.gz
+    max_bytes: 20000000
+    scope: published_probe_gene_identifiers

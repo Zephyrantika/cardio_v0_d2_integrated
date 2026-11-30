@@ -1,0 +1,131 @@
+{
+  "default_changed": false,
+  "disease_missing_reason_counts": [
+    {
+      "coverage_stratum": "newly_supported",
+      "diseases": 388,
+      "full_graph_reachable_positive_pairs": 394,
+      "missing_main_reason": "all_positive_pairs_projected",
+      "positive_pairs": 394
+    },
+    {
+      "coverage_stratum": "newly_supported",
+      "diseases": 1,
+      "full_graph_reachable_positive_pairs": 3,
+      "missing_main_reason": "mixed_missing_causes",
+      "positive_pairs": 3
+    },
+    {
+      "coverage_stratum": "newly_supported",
+      "diseases": 4,
+      "full_graph_reachable_positive_pairs": 10,
+      "missing_main_reason": "no_other_source_disease_gene_assertion",
+      "positive_pairs": 10
+    },
+    {
+      "coverage_stratum": "newly_supported",
+      "diseases": 1,
+      "full_graph_reachable_positive_pairs": 3,
+      "missing_main_reason": "other_assertions_not_qualified_mendelian",
+      "positive_pairs": 3
+    },
+    {
+      "coverage_stratum": "newly_supported",
+      "diseases": 1,
+      "full_graph_reachable_positive_pairs": 2,
+      "missing_main_reason": "other_donors_all_current_query_family_ancestor_embargoed",
+      "positive_pairs": 2
+    },
+    {
+      "coverage_stratum": "newly_supported",
+      "diseases": 1,
+      "full_graph_reachable_positive_pairs": 1,
+      "missing_main_reason": "outside_registered_candidate_universe",
+      "positive_pairs": 2
+    },
+    {
+      "coverage_stratum": "previously_supported",
+      "diseases": 283,
+      "full_graph_reachable_positive_pairs": 291,
+      "missing_main_reason": "all_positive_pairs_projected",
+      "positive_pairs": 291
+    },
+    {
+      "coverage_stratum": "previously_supported",
+      "diseases": 1,
+      "full_graph_reachable_positive_pairs": 5,
+      "missing_main_reason": "mixed_missing_causes",
+      "positive_pairs": 6
+    },
+    {
+      "coverage_stratum": "previously_supported",
+      "diseases": 2,
+      "full_graph_reachable_positive_pairs": 5,
+      "missing_main_reason": "no_other_source_disease_gene_assertion",
+      "positive_pairs": 5
+    },
+    {
+      "coverage_stratum": "previously_supported",
+      "diseases": 2,
+      "full_graph_reachable_positive_pairs": 5,
+      "missing_main_reason": "other_donors_all_current_query_family_ancestor_embargoed",
+      "positive_pairs": 5
+    },
+    {
+      "coverage_stratum": "still_unsupported",
+      "diseases": 4,
+      "full_graph_reachable_positive_pairs": 9,
+      "missing_main_reason": "mixed_missing_causes",
+      "positive_pairs": 9
+    },
+    {
+      "coverage_stratum": "still_unsupported",
+      "diseases": 1104,
+      "full_graph_reachable_positive_pairs": 1035,
+      "missing_main_reason": "no_other_source_disease_gene_assertion",
+      "positive_pairs": 1106
+    },
+    {
+      "coverage_stratum": "still_unsupported",
+      "diseases": 388,
+      "full_graph_reachable_positive_pairs": 378,
+      "missing_main_reason": "other_assertions_not_qualified_mendelian",
+      "positive_pairs": 388
+    },
+    {
+      "coverage_stratum": "still_unsupported",
+      "diseases": 151,
+      "full_graph_reachable_positive_pairs": 151,
+      "missing_main_reason": "other_donors_all_current_query_family_ancestor_embargoed",
+      "positive_pairs": 153
+    },
+    {
+      "coverage_stratum": "still_unsupported",
+      "diseases": 2,
+      "full_graph_reachable_positive_pairs": 2,
+      "missing_main_reason": "other_donors_without_reliable_mondo_root_path",
+      "positive_pairs": 2
+    }
+  ],
+  "diseases": 2333,
+  "full_graph_reachable_positive_pairs": 2294,
+  "main_reason_counts": {
+    "no_other_source_disease_gene_assertion": 1118,
+    "other_assertions_not_qualified_mendelian": 393,
+    "other_donors_all_current_query_family_ancestor_embargoed": 162,
+    "other_donors_without_reliable_mondo_root_path": 2,
+    "outside_registered_candidate_universe": 1,
+    "positive_projection_and_query_semantic_support": 703
+  },
+  "new_independent_validation": false,
+  "outside_candidate_positive_pairs": 1,
+  "positive_pairs_without_other_source_donors": 1118,
+  "positives": 2379,
+  "projected_positive_pairs": 703,
+  "seconds": 35.92886499967426,
+  "semantic_support_without_positive_projection": 0,
+  "sources_added": 0,
+  "status": "complete_diagnostic_audit",
+  "still_unsupported_diseases": 1649,
+  "supported_diseases": 684
+}

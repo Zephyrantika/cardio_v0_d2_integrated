@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "curation_status": "retrospective_manual_design_annotation_with_source_checked_numeric_extraction",
+  "studies": [
+    {
+      "study_id": "PLTP2016",
+      "pmcid": "PMC5114417",
+      "publication_status": "peer_reviewed",
+      "defaults": {
+        "symbol": "PLTP", "perturbation": "shRNA_KD", "perturbation_entity": "PLTP",
+        "context": "HepG2_LDLR_intact", "species": "Homo_sapiens",
+        "condition": "basal_serum_deprived", "comparator": "stable_non_targeting_shRNA",
+        "biological_repeats": 3, "repeat_unit": "author_independent_experiments",
+        "paired_observations": null, "effect_value": null, "dispersion": null,
+        "reference_value": null, "p_value": null, "p_operator": "not_assigned",
+        "raw_replicates_available": false, "full_transcriptome": false
+      },
+      "facts": [
+        {
+          "fact_id": "PLTP2016_uptake", "endpoint": "LDL_uptake", "readout": "DiI_LDL_cell_count_normalised",
+          "direction": "increase", "author_result": "detected", "scale": "percent_change_mean_SD",
+          "contains": "with a 67 ± 16% increase in DiI-LDL uptake",
+          "extract": {"effect_value": "with a (?P<value>\\d+) ± \\d+% increase", "dispersion": "with a \\d+ ± (?P<value>\\d+)% increase"},
+          "support": ["Results are the average of three independent experiments with the standard deviation as error bars", "Raw fluorescence units were normalized by cell numbers per well using CyQUANT"],
+          "source_figure": "Figure_8", "interpretation": "targeted_assay_not_genomewide_replication"
+        },
+        {
+          "fact_id": "PLTP2016_LDLR_mRNA", "endpoint": "LDLR_mRNA", "readout": "LDLR_qPCR_actin_normalised",
+          "direction": "increase", "author_result": "reported_change_p_not_assigned", "scale": "percent_change",
+          "contains": "LDLR mRNA by only 27%",
+          "extract": {"effect_value": "LDLR mRNA by only (?P<value>\\d+)%"},
+          "support": ["Results are shown as three independent experiments"],
+          "source_figure": "Figure_9A", "interpretation": "one_gene_mRNA_not_cell_program"
+        },
+        {
+          "fact_id": "PLTP2016_LDLR_protein", "endpoint": "LDLR_total_protein", "readout": "LDLR_WB_beta_actin_normalised",
+          "direction": "increase", "author_result": "detected", "scale": "fold_vs_control_representative_WB",
+          "contains": "1.8- and 1.9-fold in GPC3 and PLTP",
+          "extract": {"effect_value": "1\\.8- and (?P<value>[\\d.]+)-fold"},
+          "support": ["Duplicates for each condition are shown, and results are representative of three independent experiments"],
+          "source_figure": "Figure_9B", "interpretation": "total_not_surface_receptor_no_mediation_rescue"
+        },
+        {
+          "fact_id": "PLTP2016_PCSK9_EC50", "endpoint": "PCSK9_exogenous_EC50", "readout": "PCSK9_RS_concentration_for_half_LDL_uptake",
+          "condition": "PCSK9_RS_dose_response", "direction": "not_detected", "author_result": "not_detected",
+          "scale": "microgram_per_mL_mean_SEM", "p_value": 0.2, "p_operator": "=",
+          "contains": "shPLTP (1.77 ± 0.36 μg/ml)",
+          "extract": {"effect_value": "shPLTP \\((?P<value>[\\d.]+) ±", "dispersion": "shPLTP \\([\\d.]+ ± (?P<value>[\\d.]+)", "reference_value": "shNT \\((?P<value>[\\d.]+) ±", "reference_dispersion": "shNT \\([\\d.]+ ± (?P<value>[\\d.]+)"},
+          "support": ["Results are the average of three independent experiments with the standard error of the mean"],
+          "source_figure": "Figures_10_11", "interpretation": "does_not_support_PLTP_mediation_via_extracellular_PCSK9"
+        },
+        {
+          "fact_id": "PLTP2016_PCSK9_protein_null", "endpoint": "PCSK9_induced_LDLR_protein_change", "readout": "relative_LDLR_protein_response",
+          "condition": "PCSK9_RS_10_microgram_per_mL_6h", "direction": "not_detected", "author_result": "not_detected",
+          "scale": "author_qualitative_no_source_mean", "biological_repeats": 2,
+          "contains": "LDLR protein levels remained unchanged in HepG2 shPLTP versus shNT",
+          "support": ["two independent experiments (B)"], "source_figure": "Figure_12B",
+          "interpretation": "no_extracellular_PCSK9_sensitivity_change_not_no_basal_LDLR_effect"
+        },
+        {
+          "fact_id": "PLTP2016_GPC3_uptake_comparator", "symbol": "GPC3", "perturbation_entity": "GPC3",
+          "endpoint": "LDL_uptake", "readout": "DiI_LDL_cell_count_normalised", "direction": "increase",
+          "author_result": "detected", "scale": "percent_change_mean_SD",
+          "contains": "with a 67 ± 16% increase in DiI-LDL uptake",
+          "extract": {"effect_value": "increased by (?P<value>\\d+) ± \\d+%", "dispersion": "increased by \\d+ ± (?P<value>\\d+)%"},
+          "source_figure": "Figure_8", "interpretation": "source_comparator_not_added_to_candidate_pool"
+        },
+        {"fact_id": "PLTP2016_MATN3_null", "symbol": "MATN3", "perturbation_entity": "MATN3", "endpoint": "LDL_uptake", "readout": "DiI_LDL_cell_count_normalised", "direction": "not_detected", "author_result": "not_detected", "scale": "author_qualitative_no_source_mean", "contains": "with a 67 ± 16% increase in DiI-LDL uptake", "source_figure": "Figure_8", "interpretation": "source_comparator_not_disease_negative"},
+        {"fact_id": "PLTP2016_TFPI_null", "symbol": "TFPI", "perturbation_entity": "TFPI", "endpoint": "LDL_uptake", "readout": "DiI_LDL_cell_count_normalised", "direction": "not_detected", "author_result": "not_detected", "scale": "author_qualitative_no_source_mean", "contains": "with a 67 ± 16% increase in DiI-LDL uptake", "source_figure": "Figure_8", "interpretation": "source_comparator_not_disease_negative"},
+        {"fact_id": "PLTP2016_FGL1_null", "symbol": "FGL1", "perturbation_entity": "FGL1", "endpoint": "LDL_uptake", "readout": "DiI_LDL_cell_count_normalised", "direction": "not_detected", "author_result": "not_detected", "scale": "author_qualitative_no_source_mean", "contains": "with a 67 ± 16% increase in DiI-LDL uptake", "source_figure": "Figure_8", "interpretation": "source_comparator_not_disease_negative"},
+        {"fact_id": "PLTP2016_SERPINE1_null", "symbol": "SERPINE1", "perturbation_entity": "PAI1_reported_alias", "endpoint": "LDL_uptake", "readout": "DiI_LDL_cell_count_normalised", "direction": "not_detected", "author_result": "not_detected", "scale": "author_qualitative_no_source_mean", "contains": "with a 67 ± 16% increase in DiI-LDL uptake", "source_figure": "Figure_8", "interpretation": "source_comparator_not_disease_negative"}
+      ]
+    },
+    {
+      "study_id": "LIPG2025", "pmcid": "PMC12154949", "publication_status": "preprint",
+      "defaults": {
+        "symbol": "LIPG", "perturbation": "LIPG_OE", "perturbation_entity": "LIPG",
+        "context": "HepG2_LDLR_KO", "species": "Homo_sapiens", "condition": "72h_post_transfection_90min_LDL",
+        "comparator": "matched_context_empty_plasmid", "biological_repeats": null,
+        "repeat_unit": "not_explicit_in_text_events_are_not_independent_repeats", "paired_observations": null,
+        "effect_value": null, "dispersion": null, "reference_value": null,
+        "p_value": null, "p_operator": "not_assigned", "raw_replicates_available": false, "full_transcriptome": false
+      },
+      "facts": [
+        {
+          "fact_id": "LIPG2025_WT_uptake", "context": "HepG2_LDLR_intact", "endpoint": "LDL_uptake",
+          "readout": "Alexa568_LDL_FACS", "direction": "decrease", "author_result": "detected", "scale": "percent_change",
+          "contains": "While control cells exhibited a slight reduction", "p_value": 0.0001, "p_operator": "<",
+          "extract": {"effect_value": "\\((?P<value>−\\d+)%; p"}, "source_figure": "Figure_2B",
+          "interpretation": "context_opposite_to_LDLR_KO_no_universal_benefit"
+        },
+        {
+          "fact_id": "LIPG2025_KO_uptake", "endpoint": "LDL_uptake", "readout": "Alexa568_LDL_FACS",
+          "direction": "increase", "author_result": "detected", "scale": "author_approximate_fold",
+          "contains": "While control cells exhibited a slight reduction", "effect_text": "almost_2_fold_not_exact_numeric_mean",
+          "p_value": 0.0001, "p_operator": "<", "source_figure": "Figure_2C",
+          "interpretation": "conditional_OE_not_inverse_of_gene_KO"
+        },
+        {
+          "fact_id": "LIPG2025_KO_rate", "condition": "pHrodo_LDL_10_20_30_45min", "endpoint": "LDL_internalisation_rate",
+          "readout": "pHrodo_FACS_regression_slope", "direction": "increase", "author_result": "detected",
+          "scale": "author_slope_with_95CI", "contains": "Slope [95% CI]: 7.6", "p_value": 0.0012, "p_operator": "=",
+          "extract": {"effect_value": "Slope \\[95% CI\\]: (?P<value>[\\d.]+) \\[5\\.5", "reference_value": "vs (?P<value>[\\d.]+) \\[0\\.6"},
+          "effect_CI": "5.5_to_9.8", "reference_CI": "0.6_to_4.7", "source_figure": "Figure_2E",
+          "interpretation": "same_study_timecourse_not_independent_replication"
+        },
+        {
+          "fact_id": "LIPG2025_WT_rate", "context": "HepG2_LDLR_intact", "condition": "pHrodo_LDL_10_20_30_45min",
+          "endpoint": "LDL_internalisation_rate", "readout": "pHrodo_FACS_regression_slope",
+          "direction": "not_detected", "author_result": "not_detected", "scale": "author_slope_with_95CI",
+          "contains": "Slope [95% CI]: 7.6", "p_value": 0.37, "p_operator": "=",
+          "extract": {"effect_value": "vs (?P<value>[\\d.]+) \\[8\\.0", "reference_value": "Slope \\[95% CI\\]: (?P<value>[\\d.]+) \\[10\\.8"},
+          "effect_CI": "8.0_to_15.9", "reference_CI": "10.8_to_17.2", "source_figure": "Figure_2E",
+          "interpretation": "rate_null_does_not_cancel_static_WT_decrease"
+        },
+        {
+          "fact_id": "LIPG2025_binding_null", "condition": "4C_LDL_surface_binding", "endpoint": "LDL_surface_binding",
+          "readout": "DiI_LDL_FACS_cold", "direction": "not_detected", "author_result": "not_detected",
+          "scale": "author_qualitative_no_source_mean", "contains": "However, LDL binding was not affected by EL overexpression",
+          "source_figure": "Figure_2H_caption_text_misrefers_2F", "interpretation": "binding_distinct_from_internalisation"
+        },
+        {
+          "fact_id": "LIPG2025_KO_heparinase", "perturbation": "HSPG_blockade", "perturbation_entity": "heparinase_cocktail",
+          "condition": "30min_heparinase_pretreatment_with_and_without_LIPG_OE", "endpoint": "LDL_uptake",
+          "comparator": "matched_LIPG_expression_vehicle_PBS", "readout": "Alexa568_LDL_FACS",
+          "direction": "decrease", "author_result": "detected", "scale": "author_qualitative_no_source_mean",
+          "contains": "heparinases markedly decreased cellular LDL uptake", "p_value": 0.0013, "p_operator": "<",
+          "source_figure": "Figure_3F", "interpretation": "also_blocks_residual_uptake_without_LIPG_OE_not_LIPG_specific_rescue"
+        },
+        {
+          "fact_id": "LIPG2025_WT_heparinase", "perturbation": "HSPG_blockade", "perturbation_entity": "heparinase_cocktail",
+          "context": "HepG2_LDLR_intact", "condition": "30min_heparinase_pretreatment_with_and_without_LIPG_OE",
+          "endpoint": "LDL_uptake", "comparator": "matched_LIPG_expression_vehicle_PBS", "readout": "Alexa568_LDL_FACS",
+          "direction": "not_detected", "author_result": "not_detected", "scale": "author_qualitative_no_source_mean",
+          "contains": "heparinases markedly decreased cellular LDL uptake", "p_value": 0.98, "p_operator": ">",
+          "source_figure": "Figure_3C", "interpretation": "context_control_not_disease_negative"
+        },
+        {
+          "fact_id": "LIPG2025_THL_OE", "perturbation": "panlipase_inhibitor", "perturbation_entity": "THL",
+          "condition": "LIPG_OE_THL_25_microgram_per_mL_3h", "endpoint": "LDL_uptake",
+          "comparator": "LIPG_OE_DMSO_vehicle", "readout": "Alexa568_LDL_FACS", "direction": "decrease",
+          "author_result": "detected", "scale": "author_qualitative_no_source_mean", "contains": "p=0.0015",
+          "p_value": 0.0015, "p_operator": "=", "source_figure": "F4_caption_results_misrefer_F5",
+          "interpretation": "panlipase_inhibitor_support_not_specific_genetic_mediation"
+        },
+        {
+          "fact_id": "LIPG2025_THL_empty_null", "perturbation": "panlipase_inhibitor", "perturbation_entity": "THL",
+          "condition": "empty_plasmid_THL_25_microgram_per_mL_3h", "endpoint": "LDL_uptake",
+          "comparator": "empty_plasmid_DMSO_vehicle", "readout": "Alexa568_LDL_FACS", "direction": "not_detected",
+          "author_result": "not_detected", "scale": "author_qualitative_no_source_mean", "contains": "p=0.0015",
+          "p_value": 0.98, "p_operator": "=", "source_figure": "F4_caption_results_misrefer_F5",
+          "interpretation": "context_control_not_disease_negative"
+        }
+      ]
+    },
+    {
+      "study_id": "SORT12017", "pmcid": "PMC5746470", "publication_status": "peer_reviewed_online2017_issue2018",
+      "defaults": {
+        "symbol": "SORT1", "perturbation": "regulatory_edit", "perturbation_entity": "rs12740374_minor_allele_sequence",
+        "context": "primary_human_hepatocytes", "species": "Homo_sapiens", "condition": "48h_CRISPR_minor_allele_disruption",
+        "comparator": "CRISPR_control_adenovirus_same_donor", "biological_repeats": 6,
+        "repeat_unit": "independent_donor_lots_19_paired_culture_observations", "paired_observations": 19,
+        "effect_value": null, "dispersion": null, "reference_value": null, "p_value": 0.0002,
+        "p_operator": "=", "raw_replicates_available": false, "full_transcriptome": false
+      },
+      "facts": [
+        {
+          "fact_id": "SORT12017_SORT1_edit", "endpoint": "regulatory_edit_mRNA", "readout": "SORT1_qPCR",
+          "direction": "decrease", "author_result": "detected", "scale": "percent_reduction_author_aggregated",
+          "contains": "N = 19 pairs across six lots", "extract": {"effect_value": "SORT1 expression was reduced by (?P<value>\\d+)%"},
+          "source_figure": "Figure_2B_D", "interpretation": "variant_edit_not_SORT1_gene_knockdown_6_donors_not19_people"
+        },
+        {
+          "fact_id": "SORT12017_PSRC1_edit", "symbol": "PSRC1", "endpoint": "regulatory_edit_mRNA", "readout": "PSRC1_qPCR",
+          "direction": "decrease", "author_result": "detected", "scale": "percent_reduction_author_aggregated",
+          "contains": "N = 19 pairs across six lots", "extract": {"effect_value": "PSRC1 expression was reduced by (?P<value>\\d+)%"},
+          "source_figure": "Figure_2B_D", "interpretation": "same_edit_affects_two_genes_no_unique_effector_assignment"
+        },
+        {
+          "fact_id": "SORT12017_SORT1_genotype", "perturbation": "genotype_comparison", "condition": "day3_after_plating_genotype_qPCR",
+          "comparator": "6_heterozygous_vs_14_major_homozygous_donors", "biological_repeats": 20,
+          "repeat_unit": "20_donors_technical_triplicates_not60_donors", "paired_observations": null,
+          "endpoint": "genotype_associated_mRNA", "readout": "SORT1_qPCR", "direction": "increase", "author_result": "detected",
+          "scale": "fold_heterozygous_vs_major_homozygous", "contains": "10.5-fold higher SORT1 expression",
+          "extract": {"effect_value": "had (?P<value>[\\d.]+)-fold higher SORT1"}, "p_value": 0.0006,
+          "source_figure": "Figure_1B", "interpretation": "observational_eQTL_not_colocalisation_or_LDL_uptake"
+        },
+        {
+          "fact_id": "SORT12017_PSRC1_genotype", "symbol": "PSRC1", "perturbation": "genotype_comparison", "condition": "day3_after_plating_genotype_qPCR",
+          "comparator": "6_heterozygous_vs_14_major_homozygous_donors", "biological_repeats": 20,
+          "repeat_unit": "20_donors_technical_triplicates_not60_donors", "paired_observations": null,
+          "endpoint": "genotype_associated_mRNA", "readout": "PSRC1_qPCR", "direction": "increase", "author_result": "nominal_boundary_p0.05",
+          "scale": "fold_heterozygous_vs_major_homozygous", "contains": "10.5-fold higher SORT1 expression",
+          "extract": {"effect_value": "observed (?P<value>[\\d.]+)-fold higher PSRC1"}, "p_value": 0.05,
+          "source_figure": "Figure_1C", "interpretation": "same_locus_does_not_identify_unique_effector"
+        },
+        {
+          "fact_id": "SORT12017_SORT1_HLC_null", "perturbation": "genotype_comparison", "context": "iPSC_hepatocyte_like_cells",
+          "condition": "HLC_genotype_qPCR", "comparator": "27_heterozygous_vs_55_major_homozygous_donors",
+          "biological_repeats": 82, "repeat_unit": "donors_qPCR_subsets_not86_RNAseq_cohort", "paired_observations": null,
+          "endpoint": "genotype_associated_mRNA", "readout": "SORT1_qPCR", "direction": "not_detected", "author_result": "not_detected",
+          "scale": "fold_heterozygous_vs_major_homozygous", "contains": "for SORT1, 1.7-fold increase, P = 0.15",
+          "extract": {"effect_value": "for SORT1, (?P<value>[\\d.]+)-fold increase"}, "p_value": 0.15,
+          "source_figure": "Figure_1B", "interpretation": "cell_maturity_context_control_not_gene_perturbation"
+        },
+        {
+          "fact_id": "SORT12017_PSRC1_HLC_null", "symbol": "PSRC1", "perturbation": "genotype_comparison", "context": "iPSC_hepatocyte_like_cells",
+          "condition": "HLC_genotype_qPCR", "comparator": "27_heterozygous_vs_55_major_homozygous_donors",
+          "biological_repeats": 82, "repeat_unit": "donors_qPCR_subsets_not86_RNAseq_cohort", "paired_observations": null,
+          "endpoint": "genotype_associated_mRNA", "readout": "PSRC1_qPCR", "direction": "not_detected", "author_result": "not_detected",
+          "scale": "author_qualitative_no_source_mean", "contains": "for SORT1, 1.7-fold increase, P = 0.15", "p_value": 0.94,
+          "source_figure": "Figure_1C", "interpretation": "same_locus_same_study_not_another_replication"
+        }
+      ]
+    }
+  ]
+}

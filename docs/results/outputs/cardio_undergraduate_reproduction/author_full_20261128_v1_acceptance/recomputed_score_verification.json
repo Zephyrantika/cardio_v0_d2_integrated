@@ -1,0 +1,68 @@
+{
+  "folds": [
+    {
+      "fold": 0,
+      "queries": 91,
+      "genes": 16992,
+      "iterations": 95,
+      "max_iterations": 500,
+      "tolerance": 1e-10,
+      "max_abs_score_difference": 1.6729909402268817e-09,
+      "float32_scores_identical": true,
+      "rank_differences": 0,
+      "score_input_sha256": "00d1370e293277f2cbd1e8264659128ae73027f7d06cc0506872a729e5dc140b"
+    },
+    {
+      "fold": 1,
+      "queries": 91,
+      "genes": 16992,
+      "iterations": 19,
+      "max_iterations": 500,
+      "tolerance": 1e-10,
+      "max_abs_score_difference": 1.8145000085789675e-09,
+      "float32_scores_identical": true,
+      "rank_differences": 0,
+      "score_input_sha256": "416a5ecef271d21bd8d1164e7bf26482e1ffac2d0ecb08ba31139fc979a64c1c"
+    },
+    {
+      "fold": 2,
+      "queries": 90,
+      "genes": 16992,
+      "iterations": 201,
+      "max_iterations": 500,
+      "tolerance": 1e-10,
+      "max_abs_score_difference": 1.681150114951624e-09,
+      "float32_scores_identical": true,
+      "rank_differences": 0,
+      "score_input_sha256": "1a24761ce925adc5b6843388cf52ac27f4d2d5494be1d83e9a16957cb2956a46"
+    },
+    {
+      "fold": 3,
+      "queries": 90,
+      "genes": 16992,
+      "iterations": 34,
+      "max_iterations": 500,
+      "tolerance": 1e-10,
+      "max_abs_score_difference": 3.6729919800082556e-09,
+      "float32_scores_identical": true,
+      "rank_differences": 0,
+      "score_input_sha256": "1d6e2a0c09b859d070fbd71db34497c2d86fb1398a64054de73fc62d13a9cdeb"
+    },
+    {
+      "fold": 4,
+      "queries": 90,
+      "genes": 16992,
+      "iterations": 197,
+      "max_iterations": 500,
+      "tolerance": 1e-10,
+      "max_abs_score_difference": 1.7712573144312849e-09,
+      "float32_scores_identical": true,
+      "rank_differences": 0,
+      "score_input_sha256": "3454c51a6c098a65aeadefe623a005f598c064f42324022b5eaacf52e86b4e84"
+    }
+  ],
+  "total_queries": 452,
+  "disease_gene_labels_opened": false,
+  "all_scores_match_float32": true,
+  "all_ranks_identical": true
+}

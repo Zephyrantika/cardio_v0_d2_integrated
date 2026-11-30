@@ -1,0 +1,28 @@
+{
+  "run_id": "typed_graph_20261119_v1",
+  "seed": 20261119,
+  "plan": "docs/cardio_typed_graph_protocol_20261119.md",
+  "processed": "data/processed/cardio_typed_graph/typed_graph_20261119_v1",
+  "output": "outputs/cardio_typed_graph/typed_graph_20261119_v1",
+  "parent": "outputs/cardio_network_methods/network_methods_20261118_v3/completion_manifest.json",
+  "task_config": "configs/cardio_task_evidence.json",
+  "pool_dir": "data/processed/cardio_public_background/public_background_20261101_v1/pools",
+  "lineage": "data/processed/evidence_channels/channels_20261023/fold_0/phenotype_gene_edges.parquet",
+  "allowed": "data/processed/background_scope/scope_20261022_final/fold_0/all_disease/allowed_diseases.parquet",
+  "blocked": "data/processed/background_expansion/fold_0/embargo.parquet",
+  "case_blocked": "data/processed/mechanism_background/mechanism_case_20261024/case_embargo.parquet",
+  "queries": [
+    {"name":"lipid","hpo_ids":["HP:0003141"],"weights":[1.0]},
+    {"name":"urate","hpo_ids":["HP:0002149"],"weights":[1.0]},
+    {"name":"inflammation","hpo_ids":["HP:0011227"],"weights":[1.0]},
+    {"name":"lipid_inflammation","hpo_ids":["HP:0003141","HP:0011227"],"weights":[0.5,0.5]}
+  ],
+  "solver":{"continuation":0.7,"tolerance":1e-10,"max_iterations":500,"trajectory_steps":20},
+  "sparse":{"calibration_draws":32,"positive_gene_quantile":0.95,"factor":0.1},
+  "modules":{"minimum_genes":5,"maximum_genes":150},
+  "nulls":{"draws":199,"batch_size":8},
+  "stability":{"runs_per_mode":20,"drop_fraction":0.15,"edge_noise_sigma":0.1,"minimum_mean_jaccard":0.6,"core_frequency":0.8},
+  "explanations":{"nodes_per_method":4,"maximum_edges":6},
+  "evaluation":{"top_k":[10,20,100,500],"bootstrap_draws":500},
+  "policy":{"default_changed":false,"functional_outcome_fitting":false,"new_independent_validation":false,"new_downloads":false,"protein_layer":"NCBI_gene_proxy"}
+}

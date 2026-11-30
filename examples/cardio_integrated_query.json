@@ -1,0 +1,4 @@
+[
+  {"hpo_id":"HP:0003141","weight":0.5,"source":"public_research_scenario_LDL_C"},
+  {"hpo_id":"HP:0011227","weight":0.5,"source":"public_research_scenario_CRP"}
+]

@@ -1,0 +1,103 @@
+{
+  "author_grades_validated": false,
+  "default_changed": false,
+  "full_author_reproduction": false,
+  "import_fold_disagreements": 160,
+  "new_independent_functional_validation": false,
+  "paired_recall": [
+    {
+      "ci_high": 0.03976284910537783,
+      "ci_low": 0.003693125839677564,
+      "delta": 0.01927437641723356,
+      "diseases": 441,
+      "draws": 2000,
+      "families": 209,
+      "reference": "baseline_top25"
+    },
+    {
+      "ci_high": 0.02005909453741769,
+      "ci_low": -0.02320021029525761,
+      "delta": -0.0030234315948601655,
+      "diseases": 441,
+      "draws": 2000,
+      "families": 209,
+      "reference": "baseline_full"
+    }
+  ],
+  "portable_core_refinement_completed": true,
+  "ranking_scores_changed": false,
+  "reported_metrics": [
+    {
+      "connected_modules": 114,
+      "diseases": 451,
+      "diseases_with_hit": 46,
+      "evaluable_diseases": 441,
+      "hit_pairs": 47,
+      "known_pairs": 553,
+      "macro_recall": 0.09473661259375543,
+      "mean_density": 0.294249815225425,
+      "mean_hub": 0.17583078582305953,
+      "mean_known_member_fraction": 0.004263038548752834,
+      "mean_size": 25.0,
+      "median_density": 0.27,
+      "median_hub": 0.17153259678597516,
+      "median_size": 25.0,
+      "median_z_spec": 2.135027765171363,
+      "variant": "D2_fixed_refinement"
+    },
+    {
+      "connected_modules": 451,
+      "diseases": 451,
+      "diseases_with_hit": 48,
+      "evaluable_diseases": 441,
+      "hit_pairs": 50,
+      "known_pairs": 553,
+      "macro_recall": 0.0977600441886156,
+      "mean_density": 0.30816364222473985,
+      "mean_hub": 0.08683838750938004,
+      "mean_known_member_fraction": 0.0021408289322912646,
+      "mean_size": 55.49667405764967,
+      "median_density": 0.2987012987012987,
+      "median_hub": 0.0850907175617256,
+      "median_size": 54.0,
+      "median_z_spec": 1.7451585180468119,
+      "variant": "baseline_full"
+    },
+    {
+      "connected_modules": 128,
+      "diseases": 451,
+      "diseases_with_hit": 38,
+      "evaluable_diseases": 441,
+      "hit_pairs": 39,
+      "known_pairs": 553,
+      "macro_recall": 0.0754622361765219,
+      "mean_density": 0.3404360679970437,
+      "mean_hub": 0.17520488612695273,
+      "mean_known_member_fraction": 0.0035374149659863946,
+      "mean_size": 25.0,
+      "median_density": 0.31333333333333335,
+      "median_hub": 0.1676958819351655,
+      "median_size": 25.0,
+      "median_z_spec": 1.6381873846979649,
+      "variant": "baseline_top25"
+    },
+    {
+      "connected_modules": 188,
+      "diseases": 451,
+      "diseases_with_hit": 38,
+      "evaluable_diseases": 441,
+      "hit_pairs": 38,
+      "known_pairs": 553,
+      "macro_recall": 0.07860922146636432,
+      "mean_density": 0.31388351497502265,
+      "mean_hub": 0.18778121663151323,
+      "mean_known_member_fraction": 0.0037115188618948016,
+      "mean_size": 24.277161862527716,
+      "median_density": 0.2789473684210526,
+      "median_hub": 0.17789970501474925,
+      "median_size": 25.0,
+      "median_z_spec": 1.4873383458121416,
+      "variant": "external_historical_only"
+    }
+  ]
+}

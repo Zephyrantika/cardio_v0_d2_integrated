@@ -1,0 +1,74 @@
+{
+  "status": "completed_real_effect_reliability_analysis",
+  "stop_reasons": [],
+  "limma_executed": true,
+  "true_method": "official_limma_lmFit_contrastsFit_eBayes_trend_TRUE_robust_FALSE",
+  "input_counts": {
+    "expression_genes": 18288,
+    "source_samples": 15,
+    "primary_samples": 12,
+    "functional_records": 111976,
+    "functional_conditions": 13
+  },
+  "output_counts": {
+    "targets": 3,
+    "effect_rows": 54864,
+    "well_split_rows": 27,
+    "condition_pairs": 9,
+    "continuous_qualified_pairs": 1,
+    "condition_gene_rows": 36629,
+    "limma_rows": 54864
+  },
+  "well_sensitivity": [
+    {
+      "target": "CYP51A1",
+      "input_genes": 18288,
+      "output_genes": 18288,
+      "removed_genes": 0,
+      "unresolved_identifiers": 0,
+      "controls": 3,
+      "treatment_wells": 3,
+      "median_abs_mean_difference": 0.13147500000000045,
+      "fraction_direction_stable_under_all_six_deletions": 0.6100721784776902,
+      "median_disjoint_split_spearman": 0.28321017447556474,
+      "minimum_disjoint_split_spearman": 0.12807491846443736,
+      "maximum_disjoint_split_spearman": 0.3262235562299572,
+      "role": "descriptive_culture_well_sensitivity_not_external_validation"
+    },
+    {
+      "target": "DHCR24",
+      "input_genes": 18288,
+      "output_genes": 18288,
+      "removed_genes": 0,
+      "unresolved_identifiers": 0,
+      "controls": 3,
+      "treatment_wells": 3,
+      "median_abs_mean_difference": 0.14027999999999974,
+      "fraction_direction_stable_under_all_six_deletions": 0.6375218722659668,
+      "median_disjoint_split_spearman": 0.3313799518740911,
+      "minimum_disjoint_split_spearman": 0.2939051259113831,
+      "maximum_disjoint_split_spearman": 0.3688747476995424,
+      "role": "descriptive_culture_well_sensitivity_not_external_validation"
+    },
+    {
+      "target": "SC5D",
+      "input_genes": 18288,
+      "output_genes": 18288,
+      "removed_genes": 0,
+      "unresolved_identifiers": 0,
+      "controls": 3,
+      "treatment_wells": 3,
+      "median_abs_mean_difference": 0.14893333333333203,
+      "fraction_direction_stable_under_all_six_deletions": 0.6265857392825896,
+      "median_disjoint_split_spearman": 0.31249541279135395,
+      "minimum_disjoint_split_spearman": 0.2589465969002773,
+      "maximum_disjoint_split_spearman": 0.37141542162349395,
+      "role": "descriptive_culture_well_sensitivity_not_external_validation"
+    }
+  ],
+  "new_gene_rankings": 0,
+  "new_independent_validation": false,
+  "functional_AP_improvement_not_estimated": true,
+  "default_changed": false,
+  "scientific_scope": "culture_well_repeat_sensitivity_and_descriptive_conditions_not_mechanism_validation"
+}

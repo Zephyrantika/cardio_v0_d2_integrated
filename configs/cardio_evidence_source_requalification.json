@@ -1,0 +1,14 @@
+{
+  "run_id": "source_requalification_20261124_v1",
+  "base_config": "configs/cardio_evidence_resolution_qualification.json",
+  "processed": "data/processed/cardio_evidence_resolution/evidence_resolution_20261124_v1/source_requalification",
+  "output": "outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/source_requalification",
+  "protocol": "docs/cardio_evidence_source_requalification_protocol_20261124.md",
+  "prior_processed": "data/processed/cardio_evidence_resolution/evidence_resolution_20261124_v1/qualification",
+  "prior_manifest": "outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/qualification/completion_manifest.json",
+  "source_existing_pair_reference": "sealed_qualified_background_not_raw_shared",
+  "fixed_semantic_method_unchanged": true,
+  "development_labels_unchanged": true,
+  "default_changed": false,
+  "independent_validation_added": 0
+}

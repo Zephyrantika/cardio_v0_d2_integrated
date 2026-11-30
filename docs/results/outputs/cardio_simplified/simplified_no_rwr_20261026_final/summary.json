@@ -1,0 +1,46 @@
+{
+  "accuracy_improvement_established": false,
+  "active_hpo_count": 1,
+  "approved_independent_validation_records": 0,
+  "clamped": {
+    "accepted_gene_count": 56,
+    "accepted_mean_jaccard": 0.7879410861536118,
+    "accepted_modules": 2,
+    "accepted_modules_with_descriptive_immunometabolic_overlap": 2,
+    "accepted_stable_core_gene_count": 37,
+    "all_candidate_mean_jaccard": 0.5863844419838686,
+    "candidate_gene_count": 275,
+    "candidate_modules": 12,
+    "effective_perturbations": 50,
+    "hpo_dropout_evaluable": false,
+    "model_path_found_count": 16,
+    "model_path_target_count": 16,
+    "primary_top10_with_model_path": 10
+  },
+  "clinical_draft_acceptance_complete": false,
+  "clinical_measurements_used_by_model": false,
+  "mechanism_status": "experimental_alternative_not_accuracy_validated",
+  "mode": "full",
+  "patient_data_used": false,
+  "primary_candidates": 65692,
+  "primary_engine": "official_hiphive",
+  "primary_ranking_changed_by_mechanism": false,
+  "primary_scored_candidates": 19813,
+  "protocol": "knowledge_assisted",
+  "run_id": "simplified_no_rwr_20261026_final",
+  "rwr_called_by_default": false,
+  "rwr_enabled": false,
+  "stability_gate": {
+    "core_frequency": 0.8,
+    "minimum_core_genes": 5,
+    "minimum_mode_jaccard": 0.6
+  },
+  "strict_novel_gene_discovery_claim_allowed": false,
+  "timings": {
+    "clamped_single_fit_and_partition_seconds": 0.1708753999992041,
+    "clamped_stability_seconds": 9.591883299999608,
+    "ranking_from_verified_frozen_store_seconds": 0.3529464999992342,
+    "total_seconds": 14.460031000002346,
+    "verified_graph_loading_seconds": 0.3018119999978808
+  }
+}

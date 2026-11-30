@@ -1,0 +1,61 @@
+{
+  "release_id": "repair_program_20261102_v1",
+  "seed": 20261102,
+  "plan": "docs/cardio_repair_program_cycle_20261102.md",
+  "processed": "data/processed/cardio_repair_program/repair_program_20261102_v1",
+  "output": "outputs/cardio_repair_program/repair_program_20261102_v1",
+  "raw": "data/raw/cardio_repair_program/repair_program_20261102_v1",
+  "parent_config": "configs/cardio_trait_cells.json",
+  "parent_seal": "outputs/cardio_trait_cells/trait_cells_20261102_v1/completion_manifest.json",
+  "trait_data": "data/processed/cardio_trait_cells/trait_cells_20261102_v1",
+  "genetic_data": "data/processed/cardio_fusion/fusion_20261027_v1",
+  "functional_data": "data/processed/cardio_source_repair/source_repair_cycle_20261027_v1/assays",
+  "perturbation_data": "data/processed/cardio_evidence_review/review_20261027_v1",
+  "cohort_data": "data/processed/cardio_mechanism_cohorts/mechanism_cohorts_20261031_v1",
+  "public_cohort_data": "data/processed/cardio_public_cohorts/cohort_review_20261030_v1",
+  "pilot_data": "data/processed/cardio_modular/modular_pilot_20261031_v1",
+  "programs": {
+    "official_package": "cnmf==1.7.0", "cell_types": ["macrophage", "endothelial cell"],
+    "fit_role": "development", "projection_role": "heldout", "K": [10, 20],
+    "restarts": 30, "max_NMF_iter": 500, "hvg_genes": 2000, "minimum_cells_per_gene": 10,
+    "density_threshold": 0.5,
+    "K_selection": "highest_silhouette_among_K_with_prediction_error_within_15_percent_of_minimum_then_smallest_K",
+    "top_program_genes": 100, "minimum_gene_score": 0.0,
+    "projection": "official_fixed_spectra_refit_usage_train_HVG_and_train_TPM_std",
+    "outcome_labels_used_to_fit": false, "maximum_cpu_hours_per_celltype": 8
+  },
+  "mechanism": {
+    "methods": ["M0_Leiden", "M1_program_connected"],
+    "M1": "each_frozen_program_top100_positive_score_genes_induced_existing_molecular_graph_components_5_to_150_genes",
+    "gene_program_score": "sum_over_L1_normalized_positive_top100_program_weights_times_program_weighted_original_gene_potential",
+    "program_score_scope": "additional_program_support_channel_not_replacement_of_original_potential",
+    "minimum_genes": 5, "maximum_genes": 150,
+    "edge_noise_runs": 20, "network_subsample_runs": 20, "algorithm_seed_runs": 10,
+    "minimum_mean_jaccard": 0.6, "core_frequency": 0.8,
+    "matched_HPO_evaluation": "reuse_parent_199_evaluation_HPO_sets_not_calibration_sets_repeat_M1_full_selection_on_original_graph",
+    "hypothesis_family": "four_queries_times_two_methods_maximum_gene_normalized_module_statistic",
+    "locus_family_random_null": "not_evaluable_without_verified_trait_matched_LD_blocks_and_exchangeability",
+    "genetics_changes_HPO_edges": false
+  },
+  "evaluation": {
+    "assays": ["neutral_lipid_basal", "LDL_rich", "LDL_depleted"],
+    "queries": ["lipid", "lipid_inflammation"], "bootstrap_draws": 500,
+    "domains": ["all_common_measured_genes", "common_measured_program_supported_genes"],
+    "minimum_module_genes": 5, "minimum_module_fraction": 0.5,
+    "cohorts": ["PESA", "MESA", "GSE43292"], "minimum_people": 20,
+    "all_existing_outcomes_exposed": true, "automatic_default_replacement": false,
+    "perturbation_program_readouts": "significant_only_table_cannot_be_used_as_complete_response_training_matrix"
+  },
+  "data_access": {
+    "api": "https://api.platform.opentargets.org/api/v4/graphql",
+    "maximum_attempts": 3, "timeout_seconds": 30,
+    "public_summary_fallback": "official_documentation_and_existing_pinned_study_inventory",
+    "exact_trait_matches_required": true
+  },
+  "policy": {
+    "private_data_used": false, "clinical_accuracy_claim": false,
+    "new_blind_test_claim": false, "raw_or_historical_seals_overwritten": false,
+    "routine_stage_confirmation": false, "new_background_automation": false,
+    "conditional_model_training_requires_complete_target_matrix_and_group_labels": true
+  }
+}

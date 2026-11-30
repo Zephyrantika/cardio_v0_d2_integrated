@@ -1,0 +1,27 @@
+{
+  "FDR_pass_by_cohort": {
+    "GSE43292": 13,
+    "MESA": 5,
+    "PESA": 2
+  },
+  "GSE43292_people": 32,
+  "GSE43292_tissue_samples": 64,
+  "MESA_people": 1202,
+  "PESA_current_genes": 11218,
+  "PESA_methylation_links": 391,
+  "PESA_methylation_matrix_downloaded": false,
+  "PESA_people": 391,
+  "causal_validation_claimed": false,
+  "frozen_modules": 38,
+  "full_tests": "1051 passed in 111.89s (0:01:51)",
+  "graph_rebuilt": false,
+  "module_tests": 94,
+  "modules_refitted": false,
+  "predictive_accuracy_gain_claimed": false,
+  "private_gateway_preserved": "docs/cardio_cohort_gateway.md",
+  "release_id": "mechanism_cohorts_20261031_v1",
+  "same_direction_both_FDR_PESA_MESA_comparisons": 0,
+  "shared_variable_genes": 10664,
+  "status": "complete",
+  "three_biomarker_omics_IVUS_chain_complete": false
+}

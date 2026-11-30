@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "run_id": "task_evidence_20261118_v1",
+  "seed": 20261118,
+  "plan": "docs/cardio_task_evidence_protocol_20261118.md",
+  "processed": "data/processed/cardio_task_evidence/task_evidence_20261118_v1",
+  "output": "outputs/cardio_task_evidence/task_evidence_20261118_v1",
+  "parent": "outputs/cardio_data_completion/data_completion_20261118_v1/completion_manifest.json",
+  "graph": "data/graphs/evidence_channels/channels_20261023/fold_0/human_complete",
+  "baseline_config": "configs/cardio_simplified.yaml",
+  "integrated_config": "configs/cardio_integrated.json",
+  "reactome": "data/processed/reactome_snapshot/reactome_v97_complete_20261023_final",
+  "reactome_raw": "data/raw/reactome_snapshot/v97_2026-10-23/NCBI2Reactome_All_Levels.txt",
+  "features": "data/processed/cardio_context_effect/context_effect_20261116_v1/context_features.parquet",
+  "recovery": "data/processed/cardio_condition_recovery/condition_recovery_20261117_v2",
+  "reference_metrics": "data/processed/cardio_network_evidence/network_evidence_20261117_v1/functional_metrics.parquet",
+  "queries": [
+    {"name": "lipid", "hpo_ids": ["HP:0003141"], "weights": [1.0]},
+    {"name": "lipid_inflammation", "hpo_ids": ["HP:0003141", "HP:0011227"], "weights": [0.5, 0.5]}
+  ],
+  "task_pathways": [
+    {"id": "R-HSA-8964038", "process": "LDL clearance"},
+    {"id": "R-HSA-8856828", "process": "Clathrin-mediated endocytosis"},
+    {"id": "R-HSA-917729", "process": "Endosomal Sorting Complex Required For Transport (ESCRT)"},
+    {"id": "R-HSA-432720", "process": "Lysosome Vesicle Biogenesis"},
+    {"id": "R-HSA-1655829", "process": "Regulation of cholesterol biosynthesis by SREBP (SREBF)"},
+    {"id": "R-HSA-9031525", "process": "NR1H2 & NR1H3 regulate gene expression to limit cholesterol uptake"}
+  ],
+  "task_mass": 0.5,
+  "solver": {"continuation": 0.7, "tolerance": 1e-10, "max_iterations": 500, "trajectory_steps": 20},
+  "controls": {"draws": 199, "pool_size": 30, "batch_size": 8},
+  "evaluation": {"top_k": [10, 20, 100, 500], "bootstrap_draws": 500},
+  "policy": {"new_downloads": false, "outcome_fitting": false, "default_changed": false, "new_blind_validation": false, "strict_source_independence_established": false}
+}

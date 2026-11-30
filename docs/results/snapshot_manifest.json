@@ -1,0 +1,1977 @@
+{
+  "date": "2026-11-28",
+  "files": [
+    {
+      "source": "data/processed/cardio_undergraduate_integration/undergraduate_20261128_v1/backgrounds.parquet",
+      "snapshot": "docs/results/data/processed/cardio_undergraduate_integration/undergraduate_20261128_v1/backgrounds.parquet",
+      "bytes": 31406,
+      "sha256": "48f0590db7342713f892df80d91b2d620a115e40fcdb8e5eed3903dcf4ecd019",
+      "kind": "latest_per_disease_evaluation"
+    },
+    {
+      "source": "data/processed/cardio_undergraduate_integration/undergraduate_20261128_v1/external_module_members.parquet",
+      "snapshot": "docs/results/data/processed/cardio_undergraduate_integration/undergraduate_20261128_v1/external_module_members.parquet",
+      "bytes": 58928,
+      "sha256": "042c340d7b30ad66bde131c1a78d393712834e4bb31bf2a8d768eeb4fe98aafd",
+      "kind": "latest_per_disease_evaluation"
+    },
+    {
+      "source": "data/processed/cardio_undergraduate_integration/undergraduate_20261128_v1/external_module_registry.parquet",
+      "snapshot": "docs/results/data/processed/cardio_undergraduate_integration/undergraduate_20261128_v1/external_module_registry.parquet",
+      "bytes": 14324,
+      "sha256": "2c8da4ef869bbe899a2e883297ac2a3679b8bb3440543368237eee2799813688",
+      "kind": "latest_per_disease_evaluation"
+    },
+    {
+      "source": "data/processed/cardio_undergraduate_integration/undergraduate_20261128_v1/import_audit.parquet",
+      "snapshot": "docs/results/data/processed/cardio_undergraduate_integration/undergraduate_20261128_v1/import_audit.parquet",
+      "bytes": 4251,
+      "sha256": "63ae0986fa368dc14fe40ab8dec68bf6a6781af72409c8f0cec81fb6e84b14a9",
+      "kind": "latest_per_disease_evaluation"
+    },
+    {
+      "source": "data/processed/cardio_undergraduate_integration/undergraduate_20261128_v1/label_audit.parquet",
+      "snapshot": "docs/results/data/processed/cardio_undergraduate_integration/undergraduate_20261128_v1/label_audit.parquet",
+      "bytes": 4601,
+      "sha256": "d28bd083e26770da4c2e79c47bee80e3dbb349823a50beedd4cd07b9e6d20534",
+      "kind": "latest_per_disease_evaluation"
+    },
+    {
+      "source": "data/processed/cardio_undergraduate_integration/undergraduate_20261128_v1/module_metrics.parquet",
+      "snapshot": "docs/results/data/processed/cardio_undergraduate_integration/undergraduate_20261128_v1/module_metrics.parquet",
+      "bytes": 168560,
+      "sha256": "012286088ecc396bf7cf52b0ad32a9fcd66f3adeb934c16df089d0364a8642d1",
+      "kind": "latest_per_disease_evaluation"
+    },
+    {
+      "source": "data/processed/cardio_undergraduate_integration/undergraduate_20261128_v1/paired_recall.parquet",
+      "snapshot": "docs/results/data/processed/cardio_undergraduate_integration/undergraduate_20261128_v1/paired_recall.parquet",
+      "bytes": 4568,
+      "sha256": "3d2fbe3e6d2d6daa9f4926fc42e73e995fd7366e304fbf7c5cb68324ca79e299",
+      "kind": "latest_per_disease_evaluation"
+    },
+    {
+      "source": "data/processed/cardio_undergraduate_integration/undergraduate_20261128_v1/ppi_audit.parquet",
+      "snapshot": "docs/results/data/processed/cardio_undergraduate_integration/undergraduate_20261128_v1/ppi_audit.parquet",
+      "bytes": 2290,
+      "sha256": "199bedf2139ec5cde638018440de9aada7dc9cd1acd38d1b584139db6a546d3b",
+      "kind": "latest_per_disease_evaluation"
+    },
+    {
+      "source": "data/processed/cardio_undergraduate_integration/undergraduate_20261128_v1/prediction_audit.parquet",
+      "snapshot": "docs/results/data/processed/cardio_undergraduate_integration/undergraduate_20261128_v1/prediction_audit.parquet",
+      "bytes": 2290,
+      "sha256": "199bedf2139ec5cde638018440de9aada7dc9cd1acd38d1b584139db6a546d3b",
+      "kind": "latest_per_disease_evaluation"
+    },
+    {
+      "source": "data/processed/cardio_undergraduate_integration/undergraduate_20261128_v1/predictions.parquet",
+      "snapshot": "docs/results/data/processed/cardio_undergraduate_integration/undergraduate_20261128_v1/predictions.parquet",
+      "bytes": 163045,
+      "sha256": "169e4f9b5bbbaddad7fa3d275f16449d8c96715813b1231fdc09fa837d585a73",
+      "kind": "latest_per_disease_evaluation"
+    },
+    {
+      "source": "data/processed/cardio_undergraduate_integration/undergraduate_20261128_v1/summary.parquet",
+      "snapshot": "docs/results/data/processed/cardio_undergraduate_integration/undergraduate_20261128_v1/summary.parquet",
+      "bytes": 10627,
+      "sha256": "33dbb60c68020bdcbf9eb63f07f65272f5eda0d80f9c1a1719f1a51a0e1d7940",
+      "kind": "latest_per_disease_evaluation"
+    },
+    {
+      "source": "data/processed/cardio_undergraduate_integration/undergraduate_20261128_v1/swaps.parquet",
+      "snapshot": "docs/results/data/processed/cardio_undergraduate_integration/undergraduate_20261128_v1/swaps.parquet",
+      "bytes": 49370,
+      "sha256": "73b9e89f9637b884aa0e6de6554ae65869ba436dc87537a98f811f25ee4e5e68",
+      "kind": "latest_per_disease_evaluation"
+    },
+    {
+      "source": "data/processed/cardio_undergraduate_reproduction/author_full_20261128_v1/core_jaccard.parquet",
+      "snapshot": "docs/results/data/processed/cardio_undergraduate_reproduction/author_full_20261128_v1/core_jaccard.parquet",
+      "bytes": 16690,
+      "sha256": "2e52ccc28ea3f437cee9732d844a691331ff8328006e0a22515988684a389f4a",
+      "kind": "latest_per_disease_evaluation"
+    },
+    {
+      "source": "data/processed/cardio_undergraduate_reproduction/author_full_20261128_v1/crossfit.parquet",
+      "snapshot": "docs/results/data/processed/cardio_undergraduate_reproduction/author_full_20261128_v1/crossfit.parquet",
+      "bytes": 24108,
+      "sha256": "14ac52e1aee3e5fdc363b43342ae70b3f88661ea905b8bd81424540a5e4ee9bf",
+      "kind": "latest_per_disease_evaluation"
+    },
+    {
+      "source": "data/processed/cardio_undergraduate_reproduction/author_full_20261128_v1/graded_modules.parquet",
+      "snapshot": "docs/results/data/processed/cardio_undergraduate_reproduction/author_full_20261128_v1/graded_modules.parquet",
+      "bytes": 62569,
+      "sha256": "dfd87902066859364cba37668f951e8fd46645b892f2a017d1cd076ae1cb0768",
+      "kind": "latest_per_disease_evaluation"
+    },
+    {
+      "source": "data/processed/cardio_undergraduate_reproduction/author_full_20261128_v1/independent_grades.parquet",
+      "snapshot": "docs/results/data/processed/cardio_undergraduate_reproduction/author_full_20261128_v1/independent_grades.parquet",
+      "bytes": 44548,
+      "sha256": "0e3b7ad4d4a0bc6b76c236097dac0630be79e444471a3075b506e9f1f795fcb0",
+      "kind": "latest_per_disease_evaluation"
+    },
+    {
+      "source": "data/processed/cardio_undergraduate_reproduction/author_full_20261128_v1/label_audit.parquet",
+      "snapshot": "docs/results/data/processed/cardio_undergraduate_reproduction/author_full_20261128_v1/label_audit.parquet",
+      "bytes": 4750,
+      "sha256": "d7fac6be6047f36232e7a8e20564319d2441efab343ac9e97139935d41af6555",
+      "kind": "latest_per_disease_evaluation"
+    },
+    {
+      "source": "data/processed/cardio_undergraduate_reproduction/author_full_20261128_v1/member_audit.parquet",
+      "snapshot": "docs/results/data/processed/cardio_undergraduate_reproduction/author_full_20261128_v1/member_audit.parquet",
+      "bytes": 2651,
+      "sha256": "9f6c85b49569a629a0d0301760f9375ae85f040397a9188a34c46ddffe36b024",
+      "kind": "latest_per_disease_evaluation"
+    },
+    {
+      "source": "data/processed/cardio_undergraduate_reproduction/author_full_20261128_v1/module_quality.parquet",
+      "snapshot": "docs/results/data/processed/cardio_undergraduate_reproduction/author_full_20261128_v1/module_quality.parquet",
+      "bytes": 90013,
+      "sha256": "230ee8684bdae5419a6f21df61bdf4616ae49bae8d9499fa3771a37951135b67",
+      "kind": "latest_per_disease_evaluation"
+    },
+    {
+      "source": "data/processed/cardio_undergraduate_reproduction/author_full_20261128_v1/per_fold.parquet",
+      "snapshot": "docs/results/data/processed/cardio_undergraduate_reproduction/author_full_20261128_v1/per_fold.parquet",
+      "bytes": 6001,
+      "sha256": "c01910846c8a515328084833748fe436a0f6f3fd26d26ed17a288bdb9a79fbf8",
+      "kind": "latest_per_disease_evaluation"
+    },
+    {
+      "source": "data/processed/cardio_undergraduate_reproduction/author_full_20261128_v1/ppi_audit.parquet",
+      "snapshot": "docs/results/data/processed/cardio_undergraduate_reproduction/author_full_20261128_v1/ppi_audit.parquet",
+      "bytes": 2290,
+      "sha256": "199bedf2139ec5cde638018440de9aada7dc9cd1acd38d1b584139db6a546d3b",
+      "kind": "latest_per_disease_evaluation"
+    },
+    {
+      "source": "data/processed/cardio_undergraduate_reproduction/author_full_20261128_v1/published_overlap.parquet",
+      "snapshot": "docs/results/data/processed/cardio_undergraduate_reproduction/author_full_20261128_v1/published_overlap.parquet",
+      "bytes": 7875,
+      "sha256": "9f05eeb18ee39a25574f3ee7ea4dac7add8a9f18aa9d5f91670e1795da3b97d7",
+      "kind": "latest_per_disease_evaluation"
+    },
+    {
+      "source": "data/processed/cardio_undergraduate_reproduction/author_full_20261128_v1/published_reference.parquet",
+      "snapshot": "docs/results/data/processed/cardio_undergraduate_reproduction/author_full_20261128_v1/published_reference.parquet",
+      "bytes": 48614,
+      "sha256": "1a1d81dc1b3d258264bb818f3fceeb64d94caa706fe9947d6cd0480b467bed3f",
+      "kind": "latest_per_disease_evaluation"
+    },
+    {
+      "source": "data/processed/cardio_undergraduate_reproduction/author_full_20261128_v1/reseed.parquet",
+      "snapshot": "docs/results/data/processed/cardio_undergraduate_reproduction/author_full_20261128_v1/reseed.parquet",
+      "bytes": 7227,
+      "sha256": "4265a171cb8fe9c65925820a7228f56ba762c3804446f39042d5282ee401f4bb",
+      "kind": "latest_per_disease_evaluation"
+    },
+    {
+      "source": "data/processed/cardio_undergraduate_reproduction/author_full_20261128_v1/summary.parquet",
+      "snapshot": "docs/results/data/processed/cardio_undergraduate_reproduction/author_full_20261128_v1/summary.parquet",
+      "bytes": 14349,
+      "sha256": "12cdb4bc7cdb0daa27fe89e41e904544fd466360b4ef89922b3c389803129681",
+      "kind": "latest_per_disease_evaluation"
+    },
+    {
+      "source": "outputs/background_gap_trace/gaps_20261023/summary.json",
+      "snapshot": "docs/results/outputs/background_gap_trace/gaps_20261023/summary.json",
+      "bytes": 5077,
+      "sha256": "ad6ad052cf96cc9c88d2b4aad868f3c288808904f4ca083ec70f36d3e898d034",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/background_gap_trace/gaps_20261023_final/summary.json",
+      "snapshot": "docs/results/outputs/background_gap_trace/gaps_20261023_final/summary.json",
+      "bytes": 5870,
+      "sha256": "87c7a26a4c2925c3b89442af9609a97b34fd637453ace334f6e938ba4c9b2c55",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/background_scope_diagnostics/failures_20261023/summary.json",
+      "snapshot": "docs/results/outputs/background_scope_diagnostics/failures_20261023/summary.json",
+      "bytes": 8851,
+      "sha256": "4d93302ad720621e9d78573e189843b922c6b52fff0270b8d82891b4a5459945",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/candidate_scope/candidate_scope_20261023/summary.json",
+      "snapshot": "docs/results/outputs/candidate_scope/candidate_scope_20261023/summary.json",
+      "bytes": 2482,
+      "sha256": "7b2b0234ad1dd247bc63edd66dbb278ecd7df50c4aa0a5df2310b4b80aa50128",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_affinity_modules/affinity_modules_20261124_v1/decision.json",
+      "snapshot": "docs/results/outputs/cardio_affinity_modules/affinity_modules_20261124_v1/decision.json",
+      "bytes": 334,
+      "sha256": "c15363fe70b9ac987d7d91d03587f294d977511b822fb2751cadce859b668302",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_affinity_modules/affinity_modules_20261124_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_affinity_modules/affinity_modules_20261124_v1/report_zh.md",
+      "bytes": 2429,
+      "sha256": "a3e7187c062b7baa7dcaac29ef2776d36d6f46366b228a023cf63c2de8adc6e8",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_alternative_methods/alternative_methods_20261126_v1/coessential/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_alternative_methods/alternative_methods_20261126_v1/coessential/report_zh.md",
+      "bytes": 2000,
+      "sha256": "dd0080327756e622f9659446b40b05924342ff6d43b0ea9ec818edb132edeb40",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_alternative_methods/alternative_methods_20261126_v1/coessential/summary.json",
+      "snapshot": "docs/results/outputs/cardio_alternative_methods/alternative_methods_20261126_v1/coessential/summary.json",
+      "bytes": 8363,
+      "sha256": "29aa575794ec4fe78e4efbc9cf349eff7d8f5cb5d93aab3b2477c793ab92b86c",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_alternative_methods/alternative_methods_20261126_v1/regulatory/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_alternative_methods/alternative_methods_20261126_v1/regulatory/report_zh.md",
+      "bytes": 2262,
+      "sha256": "7addb387f6a269d3e9296fd188c98d356d40aac54e83778d9571825a0f959e8d",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_alternative_methods/alternative_methods_20261126_v1/regulatory/summary.json",
+      "snapshot": "docs/results/outputs/cardio_alternative_methods/alternative_methods_20261126_v1/regulatory/summary.json",
+      "bytes": 4606,
+      "sha256": "f8df85be099716e276d21ca5256482a3485f3080bb5e90c0f0913a9cfe665365",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_alternative_methods/alternative_methods_20261126_v1/reliability/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_alternative_methods/alternative_methods_20261126_v1/reliability/report_zh.md",
+      "bytes": 4228,
+      "sha256": "62c9b8b829cba81a746ca111aa1b91d6999205d96eb225b0256f82ad5fa2bdff",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_alternative_methods/alternative_methods_20261126_v1/reliability/summary.json",
+      "snapshot": "docs/results/outputs/cardio_alternative_methods/alternative_methods_20261126_v1/reliability/summary.json",
+      "bytes": 2746,
+      "sha256": "f737295938860fe23f1eeebb0bcabe3d7f62e8c2fe6bcebbdff78fd47a8187de",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_alternative_methods/alternative_methods_20261126_v1/summary.json",
+      "snapshot": "docs/results/outputs/cardio_alternative_methods/alternative_methods_20261126_v1/summary.json",
+      "bytes": 18112,
+      "sha256": "aeffa2be37cd633f96d67ed4d8847db8acc151d64af18bf9b80f769bc61121be",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_author_reproduction/author_reproduction_20261103_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_author_reproduction/author_reproduction_20261103_v1/report_zh.md",
+      "bytes": 4668,
+      "sha256": "adf258b4dce2cb9cb5d6a7ec5d36dc3fb7bfdc8247c39e49076e1a34ab3fa454",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_branch_modules/branch_modules_20261027_v1/decision.json",
+      "snapshot": "docs/results/outputs/cardio_branch_modules/branch_modules_20261027_v1/decision.json",
+      "bytes": 508,
+      "sha256": "b224c80f30645f9168bc42502ace824994ad3e56c14e7e2b3a69cd8af4abfdf5",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_broad_evidence/broad_evidence_20261124_v1/decision.json",
+      "snapshot": "docs/results/outputs/cardio_broad_evidence/broad_evidence_20261124_v1/decision.json",
+      "bytes": 346,
+      "sha256": "200b2f3d3cce24059cead2e1d8108e180920d8af5b369de589df49c8b862aa80",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_broad_evidence/broad_evidence_20261124_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_broad_evidence/broad_evidence_20261124_v1/report_zh.md",
+      "bytes": 5859,
+      "sha256": "b3378866690185e3c8833a242e5ec33f93cf169d75b1e1bee76c2aa7f6e9dd2b",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_candidate_specificity/candidate_specificity_20261105_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_candidate_specificity/candidate_specificity_20261105_v1/report_zh.md",
+      "bytes": 4086,
+      "sha256": "cd8d6014538f744bc1cc4732a63d36b4c42f64f1948ff2825c75f250e0aef58f",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_cell_identity/cell_identity_20261103_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_cell_identity/cell_identity_20261103_v1/report_zh.md",
+      "bytes": 9776,
+      "sha256": "cd88d861cfd98ca8a40a3e5bb599f3ab6015a3aabc5b8cbe77b685598c200ee9",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_condition_recovery/condition_recovery_20261117_v2/decision.json",
+      "snapshot": "docs/results/outputs/cardio_condition_recovery/condition_recovery_20261117_v2/decision.json",
+      "bytes": 374,
+      "sha256": "283c6ee188751c3809bc712202a460fbef64b44abd5464bf7e80e7bc679495e2",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_condition_recovery/condition_recovery_20261117_v2/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_condition_recovery/condition_recovery_20261117_v2/report_zh.md",
+      "bytes": 7211,
+      "sha256": "f42701c9eb920fd949544cb9ec39ace4f9c8f5c6ca5e901d89a5509876d6db76",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_consensus/lipid_consensus_20261027_v1/decision.json",
+      "snapshot": "docs/results/outputs/cardio_consensus/lipid_consensus_20261027_v1/decision.json",
+      "bytes": 911,
+      "sha256": "c96710d36ac7bfd2c645c96d302a5d182887a718b8222307c32679360fe2fc1d",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_context_effect/context_effect_20261116_v1/decision.json",
+      "snapshot": "docs/results/outputs/cardio_context_effect/context_effect_20261116_v1/decision.json",
+      "bytes": 1313,
+      "sha256": "face1cefce67f72c5e2d117b15eaf82f24004dcb4bc01f76182e3668e6fd32a2",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_context_effect/context_effect_20261116_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_context_effect/context_effect_20261116_v1/report_zh.md",
+      "bytes": 6116,
+      "sha256": "61c7f6b3dc90e47b29d889ad8913626817d6edbcb5ae059d9f974c92cdf3dec5",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_data_chain/data_chain_20261114_v2/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_data_chain/data_chain_20261114_v2/report_zh.md",
+      "bytes": 8164,
+      "sha256": "afe7d50e8587c7b319aef09162d2ca5ef66f9038d59be9574a0102cc60420c48",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_data_completion/data_completion_20261118_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_data_completion/data_completion_20261118_v1/report_zh.md",
+      "bytes": 5687,
+      "sha256": "9d0d05e5a5c37460118eaae6040ab984015903fd235a577d9258196df265a1fb",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_data_line/data_line_20261030_v1/summary.json",
+      "snapshot": "docs/results/outputs/cardio_data_line/data_line_20261030_v1/summary.json",
+      "bytes": 1230,
+      "sha256": "99225674e11e3e9ecb42a79decf71457fde619fdcb35ba0d7aff6bc5122f3def",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_data_optimization/data_opt_20261116_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_data_optimization/data_opt_20261116_v1/report_zh.md",
+      "bytes": 3510,
+      "sha256": "60450a7e301c03268bcd3eb37ff8173612f83db729713cd4e8d09de5a0212962",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_diagnostics/signal_edge_diagnostics_20261027_v1/decision.json",
+      "snapshot": "docs/results/outputs/cardio_diagnostics/signal_edge_diagnostics_20261027_v1/decision.json",
+      "bytes": 514,
+      "sha256": "1e0d30a693388bb5a22b2d8213c7038324365b8a37a516725af39b1e77cf8cff",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_entry_ablation/entry_20261027_v1/summary.json",
+      "snapshot": "docs/results/outputs/cardio_entry_ablation/entry_20261027_v1/summary.json",
+      "bytes": 588,
+      "sha256": "3fe01916b543b08d4963ee2e2aac1fa451cd360d1441ae492a27cd38d2ad5db5",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/audit/decision.json",
+      "snapshot": "docs/results/outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/audit/decision.json",
+      "bytes": 4457,
+      "sha256": "d673590afbb6a4dc18bb950eb23b8e0007675eb4c0f31f989a17e155828f4045",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/audit/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/audit/report_zh.md",
+      "bytes": 2929,
+      "sha256": "c7a5dd89f56abb18049fd29e1a4f8caaf8f7cb812612a43c6d7ab41f1920d29c",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/controls/decision.json",
+      "snapshot": "docs/results/outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/controls/decision.json",
+      "bytes": 133,
+      "sha256": "9055e56332c01510cb8fce23e96158f2307a8aed2b65b5e092debdfaec8f50c2",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/controls/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/controls/report_zh.md",
+      "bytes": 1317,
+      "sha256": "2a279035683f1af67176a1353621f3337afebde3ea6b3976d515c7dc458f5ab5",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/qualification/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/qualification/report_zh.md",
+      "bytes": 4553,
+      "sha256": "f2d8b5213f14df15403a3155e5c952f7bceb7ca489723a0132e7cbd8e15e363a",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/ranking/decision.json",
+      "snapshot": "docs/results/outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/ranking/decision.json",
+      "bytes": 897,
+      "sha256": "da15d6cd0794e6cf1d7657b1666f4ad6d30245623d4b66a58fb978b6137fa2b6",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/ranking/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/ranking/report_zh.md",
+      "bytes": 4984,
+      "sha256": "73402fa69637c80dc94e7798329fa589546989b216850114beb9a2809a0df0a9",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/source_requalification/decision.json",
+      "snapshot": "docs/results/outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/source_requalification/decision.json",
+      "bytes": 9219,
+      "sha256": "4a6ea34a178027ace47ec3a7a5f195d4ed79585c0f5264b735039fc3d6258cf0",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/source_requalification/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/source_requalification/report_zh.md",
+      "bytes": 14807,
+      "sha256": "fb4ad8b03a3cad662fce9a84e77044b790175e83191cbf5d723112863ae7b902",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_evidence_resolution_acceptance/research_20261124_v1/data/processed/cardio_evidence_resolution/evidence_resolution_20261124_v1/diagnostics/source_requalification/summary.json",
+      "snapshot": "docs/results/outputs/cardio_evidence_resolution_acceptance/research_20261124_v1/data/processed/cardio_evidence_resolution/evidence_resolution_20261124_v1/diagnostics/source_requalification/summary.json",
+      "bytes": 828,
+      "sha256": "6ce5e967ec99031dfa8384f988b98dba8b6b8045642e38591a5428a1692f9e2a",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_evidence_review/review_20261027_v1/summary.json",
+      "snapshot": "docs/results/outputs/cardio_evidence_review/review_20261027_v1/summary.json",
+      "bytes": 2389,
+      "sha256": "93ce2e7ed74b08d7931c6532393c9f6d26bba2fcbe92fe442eb06399290735af",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_evidence_store/evidence_store_20261030_v1/summary.json",
+      "snapshot": "docs/results/outputs/cardio_evidence_store/evidence_store_20261030_v1/summary.json",
+      "bytes": 1230,
+      "sha256": "5a6a65254bd64fbb1914e66eb61ed19fcc4ed97f059b25877bdd494b12dfbc68",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_expanded_donors/expanded_donor_supervision_20261124_v1/decision.json",
+      "snapshot": "docs/results/outputs/cardio_expanded_donors/expanded_donor_supervision_20261124_v1/decision.json",
+      "bytes": 1307,
+      "sha256": "d23dfe51442d790d9716efa4164d9d165a21ab883e3985faf0af41f10fbaf15e",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_expanded_donors/expanded_donor_supervision_20261124_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_expanded_donors/expanded_donor_supervision_20261124_v1/report_zh.md",
+      "bytes": 6708,
+      "sha256": "e409facb748d697bf5e24c071e051063b033e549387761f12bc8f5d2f92525e2",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_focused/focused_improvement_20261031_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_focused/focused_improvement_20261031_v1/report_zh.md",
+      "bytes": 17190,
+      "sha256": "fafbd2c06d44e49954965674c93c9d1a13b576d0053afc14d1c4182891b8f55b",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_focused/focused_improvement_20261031_v1/summary.json",
+      "snapshot": "docs/results/outputs/cardio_focused/focused_improvement_20261031_v1/summary.json",
+      "bytes": 4740,
+      "sha256": "b06aee2ed148a2e93aed89384fd846d7081d0a95104d1c3be8ec47055dcc2456",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_full_program/full_program_20261102_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_full_program/full_program_20261102_v1/report_zh.md",
+      "bytes": 14569,
+      "sha256": "6ba07b0d24029eaf4925b4a6295f03fc506e53566903daf9808cbbabfbc0d94d",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_functional_transfer/functional_transfer_20261116_v1/decision.json",
+      "snapshot": "docs/results/outputs/cardio_functional_transfer/functional_transfer_20261116_v1/decision.json",
+      "bytes": 1432,
+      "sha256": "00d99f12a0b435146f0a01d4e1c736fe98678c70dba0704f54df24d01d9a98cf",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_functional_transfer/functional_transfer_20261116_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_functional_transfer/functional_transfer_20261116_v1/report_zh.md",
+      "bytes": 7902,
+      "sha256": "04d5fbc9d5b624397a4048ff10a63102ed6466ebae10f55dff112d3da847eb6c",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_genept/genept_pilot_20261027_v2/comparison.csv",
+      "snapshot": "docs/results/outputs/cardio_genept/genept_pilot_20261027_v2/comparison.csv",
+      "bytes": 1028,
+      "sha256": "52a11df0bea9e4e45e79bc4669ca53b5800a33cb7567380d4a0cc13fef687e7f",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_affinity_modules/affinity_modules_20261124_v1/decision.json",
+      "snapshot": "docs/results/outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_affinity_modules/affinity_modules_20261124_v1/decision.json",
+      "bytes": 334,
+      "sha256": "c15363fe70b9ac987d7d91d03587f294d977511b822fb2751cadce859b668302",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_affinity_modules/affinity_modules_20261124_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_affinity_modules/affinity_modules_20261124_v1/report_zh.md",
+      "bytes": 2429,
+      "sha256": "a3e7187c062b7baa7dcaac29ef2776d36d6f46366b228a023cf63c2de8adc6e8",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_broad_evidence/broad_evidence_20261124_v1/decision.json",
+      "snapshot": "docs/results/outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_broad_evidence/broad_evidence_20261124_v1/decision.json",
+      "bytes": 346,
+      "sha256": "200b2f3d3cce24059cead2e1d8108e180920d8af5b369de589df49c8b862aa80",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_broad_evidence/broad_evidence_20261124_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_broad_evidence/broad_evidence_20261124_v1/report_zh.md",
+      "bytes": 5859,
+      "sha256": "b3378866690185e3c8833a242e5ec33f93cf169d75b1e1bee76c2aa7f6e9dd2b",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_condition_recovery/condition_recovery_20261117_v2/decision.json",
+      "snapshot": "docs/results/outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_condition_recovery/condition_recovery_20261117_v2/decision.json",
+      "bytes": 374,
+      "sha256": "283c6ee188751c3809bc712202a460fbef64b44abd5464bf7e80e7bc679495e2",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_condition_recovery/condition_recovery_20261117_v2/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_condition_recovery/condition_recovery_20261117_v2/report_zh.md",
+      "bytes": 7211,
+      "sha256": "f42701c9eb920fd949544cb9ec39ace4f9c8f5c6ca5e901d89a5509876d6db76",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_context_effect/context_effect_20261116_v1/decision.json",
+      "snapshot": "docs/results/outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_context_effect/context_effect_20261116_v1/decision.json",
+      "bytes": 1313,
+      "sha256": "face1cefce67f72c5e2d117b15eaf82f24004dcb4bc01f76182e3668e6fd32a2",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_context_effect/context_effect_20261116_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_context_effect/context_effect_20261116_v1/report_zh.md",
+      "bytes": 6116,
+      "sha256": "61c7f6b3dc90e47b29d889ad8913626817d6edbcb5ae059d9f974c92cdf3dec5",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_data_completion/data_completion_20261118_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_data_completion/data_completion_20261118_v1/report_zh.md",
+      "bytes": 5687,
+      "sha256": "9d0d05e5a5c37460118eaae6040ab984015903fd235a577d9258196df265a1fb",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_data_optimization/data_opt_20261116_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_data_optimization/data_opt_20261116_v1/report_zh.md",
+      "bytes": 3510,
+      "sha256": "60450a7e301c03268bcd3eb37ff8173612f83db729713cd4e8d09de5a0212962",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_expanded_donors/expanded_donor_supervision_20261124_v1/decision.json",
+      "snapshot": "docs/results/outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_expanded_donors/expanded_donor_supervision_20261124_v1/decision.json",
+      "bytes": 1307,
+      "sha256": "d23dfe51442d790d9716efa4164d9d165a21ab883e3985faf0af41f10fbaf15e",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_expanded_donors/expanded_donor_supervision_20261124_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_expanded_donors/expanded_donor_supervision_20261124_v1/report_zh.md",
+      "bytes": 6708,
+      "sha256": "e409facb748d697bf5e24c071e051063b033e549387761f12bc8f5d2f92525e2",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_functional_transfer/functional_transfer_20261116_v1/decision.json",
+      "snapshot": "docs/results/outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_functional_transfer/functional_transfer_20261116_v1/decision.json",
+      "bytes": 1432,
+      "sha256": "00d99f12a0b435146f0a01d4e1c736fe98678c70dba0704f54df24d01d9a98cf",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_functional_transfer/functional_transfer_20261116_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_functional_transfer/functional_transfer_20261116_v1/report_zh.md",
+      "bytes": 7902,
+      "sha256": "04d5fbc9d5b624397a4048ff10a63102ed6466ebae10f55dff112d3da847eb6c",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_graph_audit/graph_audit_20261118_v1/decision.json",
+      "snapshot": "docs/results/outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_graph_audit/graph_audit_20261118_v1/decision.json",
+      "bytes": 5418,
+      "sha256": "9d21bc559a76507503177085a8502b59e57d416ef62308cf9dde15f5d27d9291",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_graph_audit/graph_audit_20261118_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_graph_audit/graph_audit_20261118_v1/report_zh.md",
+      "bytes": 9582,
+      "sha256": "95a222754014e6ace0fc7dc146a117162da2c388e575d3eb8d5d89b2d339addc",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_label_resolution/label_resolution_20261117_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_label_resolution/label_resolution_20261117_v1/report_zh.md",
+      "bytes": 5595,
+      "sha256": "8840eba9adafe2ca05356eaff57ee28db2f3a6743189524393c3e1eebb7e3660",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_network_evidence/network_evidence_20261117_v1/decision.json",
+      "snapshot": "docs/results/outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_network_evidence/network_evidence_20261117_v1/decision.json",
+      "bytes": 272,
+      "sha256": "b5b24cf0ab3566e7a37fbc2b8953815b59968d4d3eef148f45d78bd8697eda86",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_network_evidence/network_evidence_20261117_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_network_evidence/network_evidence_20261117_v1/report_zh.md",
+      "bytes": 5018,
+      "sha256": "348f5dc73a2b4b4936e280dccea39cef9396e61d1f6f07db6f394f94cdcc4168",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_network_methods/network_methods_20261118_v3/decision.json",
+      "snapshot": "docs/results/outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_network_methods/network_methods_20261118_v3/decision.json",
+      "bytes": 985,
+      "sha256": "36870f2dc80e0614621ea79b0795e61005ff59be015c3ca4e529b097edf71e57",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_network_methods/network_methods_20261118_v3/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_network_methods/network_methods_20261118_v3/report_zh.md",
+      "bytes": 6327,
+      "sha256": "fd29ec7e006a26680e4c915be8532faf3484850c08a49e248eba087f6ddc0b86",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_node_calibrated_modules/node_calibrated_20261124_v1/decision.json",
+      "snapshot": "docs/results/outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_node_calibrated_modules/node_calibrated_20261124_v1/decision.json",
+      "bytes": 369,
+      "sha256": "00a3102fd9d5b17aa3e7aa618da6f7706b774995bc63a4a6c1e51173303bab75",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_node_calibrated_modules/node_calibrated_20261124_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_node_calibrated_modules/node_calibrated_20261124_v1/report_zh.md",
+      "bytes": 3644,
+      "sha256": "f9b46db6fc1ad09649f03d8c2fda222248bfbb176d79548499c50e1146d98dd0",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_seed_recovery/seed_recovery_20261121_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_seed_recovery/seed_recovery_20261121_v1/report_zh.md",
+      "bytes": 8876,
+      "sha256": "751791b68b1680458ca0dc841389c36894f5f695c8bf54a75d36c53d6a35a25a",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_shared_supervision/shared_supervision_20261124_v4/decision.json",
+      "snapshot": "docs/results/outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_shared_supervision/shared_supervision_20261124_v4/decision.json",
+      "bytes": 460,
+      "sha256": "8917b787c13a5f4b72edd2e771ad75d02a009dd6e02430bee567751a1d6d9f48",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_shared_supervision/shared_supervision_20261124_v4/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_shared_supervision/shared_supervision_20261124_v4/report_zh.md",
+      "bytes": 9201,
+      "sha256": "64f42609737e9eb22185fc8dcb8348b5c0f8658b9aa067c441f9b960447766e5",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_task_evidence/task_evidence_20261118_v1/decision.json",
+      "snapshot": "docs/results/outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_task_evidence/task_evidence_20261118_v1/decision.json",
+      "bytes": 340,
+      "sha256": "2e3e1ad5090a7a968d4a20fcc9ccc728bc2ad2cfc3bab01ef17218bbfdb52cbb",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_task_evidence/task_evidence_20261118_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_task_evidence/task_evidence_20261118_v1/report_zh.md",
+      "bytes": 6974,
+      "sha256": "2091c040e04408b263b875683b6051e3f4c8703164c2ce7a7c407c7355f1ac85",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_typed_graph/typed_graph_20261119_v1/decision.json",
+      "snapshot": "docs/results/outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_typed_graph/typed_graph_20261119_v1/decision.json",
+      "bytes": 746,
+      "sha256": "5171eace318508cd4ab15448649363e69c31527998402808d1a1168c144b7699",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_typed_graph/typed_graph_20261119_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/cardio_typed_graph/typed_graph_20261119_v1/report_zh.md",
+      "bytes": 8278,
+      "sha256": "3ae699a98674b4e7880d0e1148ce0017ddcad0a791143544ee6d6a055bc28250",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/query_acceptance/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_graph_alignment_acceptance/research_20261124_v1/outputs/query_acceptance/report_zh.md",
+      "bytes": 312,
+      "sha256": "91c499332f9c2ae8744b937a735d44449ab7db60727c81fbfb5e88537d5d8b9b",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_graph_audit/graph_audit_20261118_v1/decision.json",
+      "snapshot": "docs/results/outputs/cardio_graph_audit/graph_audit_20261118_v1/decision.json",
+      "bytes": 5418,
+      "sha256": "9d21bc559a76507503177085a8502b59e57d416ef62308cf9dde15f5d27d9291",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_graph_audit/graph_audit_20261118_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_graph_audit/graph_audit_20261118_v1/report_zh.md",
+      "bytes": 9582,
+      "sha256": "95a222754014e6ace0fc7dc146a117162da2c388e575d3eb8d5d89b2d339addc",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_hepatic_gapfill/hepatic_gapfill_20261106_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_hepatic_gapfill/hepatic_gapfill_20261106_v1/report_zh.md",
+      "bytes": 6931,
+      "sha256": "f5f7cfbfcf2119745b51ecdd3de2479c026139d5cb4f7428d6c49a218a71d31f",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_hepg2_depth_audit/hepg2_depth_audit_20261106_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_hepg2_depth_audit/hepg2_depth_audit_20261106_v1/report_zh.md",
+      "bytes": 8880,
+      "sha256": "e7e9d910522b6142d255e54ebdf9a54850e736e4224f1d4e686bae61b631bba8",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_hepg2_followup/hepg2_followup_20261106_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_hepg2_followup/hepg2_followup_20261106_v1/report_zh.md",
+      "bytes": 7804,
+      "sha256": "e58b56bc75b0fd0754efba1336bc313ba7ad577ddbe252a1d0cb469b2b0abf37",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_integrated/integrated_20261114_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_integrated/integrated_20261114_v1/report_zh.md",
+      "bytes": 5805,
+      "sha256": "4cbab1268ad4f8301c83920af593f0d6188200b4bd6cbeb169e9f7cf97bf33e1",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_joint/joint_fused_20261114_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_joint/joint_fused_20261114_v1/report_zh.md",
+      "bytes": 10010,
+      "sha256": "08656fab836f430bcb03762d56e6722ecc80778dfea3042edbe7a3dda29a89dc",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_joint/joint_mechanism_20261114_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_joint/joint_mechanism_20261114_v1/report_zh.md",
+      "bytes": 8013,
+      "sha256": "d30d1e2e6b5af51a277d1fa93b483c2c6d6436a5fafdc9c4f58d643c0d854511",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_label_resolution/label_resolution_20261117_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_label_resolution/label_resolution_20261117_v1/report_zh.md",
+      "bytes": 5595,
+      "sha256": "8840eba9adafe2ca05356eaff57ee28db2f3a6743189524393c3e1eebb7e3660",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_mechanism_cohorts/mechanism_cohorts_20261031_v1/summary.json",
+      "snapshot": "docs/results/outputs/cardio_mechanism_cohorts/mechanism_cohorts_20261031_v1/summary.json",
+      "bytes": 839,
+      "sha256": "327b8f3c322610afc6b5567d14f261e0f7e97315cfbd4db155053275b88084e6",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_model_feasibility/model_feasibility_20261125_v1/carnival/summary.json",
+      "snapshot": "docs/results/outputs/cardio_model_feasibility/model_feasibility_20261125_v1/carnival/summary.json",
+      "bytes": 1433,
+      "sha256": "bef62dea2ac9ca43936f969f25cb877290794de85338f3882ed0ecc9c915d6b0",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_model_feasibility/model_feasibility_20261125_v1/pinnacle/summary.json",
+      "snapshot": "docs/results/outputs/cardio_model_feasibility/model_feasibility_20261125_v1/pinnacle/summary.json",
+      "bytes": 3281,
+      "sha256": "24c8e3ac9d131e51602b981c4f89e2af6bd6cab9d4224ec74ada1c02c59c2065",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_model_feasibility/model_feasibility_20261125_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_model_feasibility/model_feasibility_20261125_v1/report_zh.md",
+      "bytes": 2349,
+      "sha256": "e941413a6f320eef561bef2e42340006eea8c430156be81c907b9762aeac7997",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_model_feasibility/model_feasibility_20261125_v1/summary.json",
+      "snapshot": "docs/results/outputs/cardio_model_feasibility/model_feasibility_20261125_v1/summary.json",
+      "bytes": 1704,
+      "sha256": "522bf6645ddaa2b54b7be787926ad87dbda1d1df6d0b3384228b02ab807f6c8d",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_modular/bulkformer_recovery_20261031_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_modular/bulkformer_recovery_20261031_v1/report_zh.md",
+      "bytes": 5910,
+      "sha256": "0736aa58c36f563c55f9b496102014619d7dbd11720e939d4458289a52119c12",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_modular/bulkformer_recovery_20261031_v1/summary.json",
+      "snapshot": "docs/results/outputs/cardio_modular/bulkformer_recovery_20261031_v1/summary.json",
+      "bytes": 1963,
+      "sha256": "c5ef4ab9e5a54a314a884707c9b3dd75c7dbe19bac749926dbcac34580913026",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_modular/modular_pilot_20261031_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_modular/modular_pilot_20261031_v1/report_zh.md",
+      "bytes": 14156,
+      "sha256": "e5d934fb14fc2f24ceb2e2f7593ede5217b41d5cca0afd7d99d7b3ace466ba75",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_modular/modular_pilot_20261031_v1/summary.json",
+      "snapshot": "docs/results/outputs/cardio_modular/modular_pilot_20261031_v1/summary.json",
+      "bytes": 4765,
+      "sha256": "927d8dd8462994159648e7d8dd9eadddc28f847fd972553e417fc76474487536",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_network_evidence/network_evidence_20261117_v1/decision.json",
+      "snapshot": "docs/results/outputs/cardio_network_evidence/network_evidence_20261117_v1/decision.json",
+      "bytes": 272,
+      "sha256": "b5b24cf0ab3566e7a37fbc2b8953815b59968d4d3eef148f45d78bd8697eda86",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_network_evidence/network_evidence_20261117_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_network_evidence/network_evidence_20261117_v1/report_zh.md",
+      "bytes": 5018,
+      "sha256": "348f5dc73a2b4b4936e280dccea39cef9396e61d1f6f07db6f394f94cdcc4168",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_network_methods/network_methods_20261118_v3/decision.json",
+      "snapshot": "docs/results/outputs/cardio_network_methods/network_methods_20261118_v3/decision.json",
+      "bytes": 985,
+      "sha256": "36870f2dc80e0614621ea79b0795e61005ff59be015c3ca4e529b097edf71e57",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_network_methods/network_methods_20261118_v3/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_network_methods/network_methods_20261118_v3/report_zh.md",
+      "bytes": 6327,
+      "sha256": "fd29ec7e006a26680e4c915be8532faf3484850c08a49e248eba087f6ddc0b86",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_new_sources/new_sources_20261027_v1/decision.json",
+      "snapshot": "docs/results/outputs/cardio_new_sources/new_sources_20261027_v1/decision.json",
+      "bytes": 569,
+      "sha256": "5c5cbe5fe5caefa99b0cd3faba9afa5d5f92672b2fe86e6ba3516845be8d0ae2",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next/next_cycle_20261124_v1/query_combined/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_next/next_cycle_20261124_v1/query_combined/report_zh.md",
+      "bytes": 312,
+      "sha256": "91c499332f9c2ae8744b937a735d44449ab7db60727c81fbfb5e88537d5d8b9b",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next/next_cycle_20261124_v1/query_inflammation/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_next/next_cycle_20261124_v1/query_inflammation/report_zh.md",
+      "bytes": 312,
+      "sha256": "91c499332f9c2ae8744b937a735d44449ab7db60727c81fbfb5e88537d5d8b9b",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next/next_cycle_20261124_v1/query_lipid/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_next/next_cycle_20261124_v1/query_lipid/report_zh.md",
+      "bytes": 312,
+      "sha256": "98d0541ead127e6d651df0b1283bd65803e05739b88cdea9eea72f78656c8634",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next/next_cycle_20261124_v1/query_lipid_inflammation/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_next/next_cycle_20261124_v1/query_lipid_inflammation/report_zh.md",
+      "bytes": 312,
+      "sha256": "91c499332f9c2ae8744b937a735d44449ab7db60727c81fbfb5e88537d5d8b9b",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next/next_cycle_20261124_v1/query_urate/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_next/next_cycle_20261124_v1/query_urate/report_zh.md",
+      "bytes": 312,
+      "sha256": "7dcb97273a25ed494dca00ae96c360dceb47d23ed0a30a0904250b211820c2d7",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next/next_cycle_20261124_v1/relocated_smoke/outputs/query_001/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_next/next_cycle_20261124_v1/relocated_smoke/outputs/query_001/report_zh.md",
+      "bytes": 312,
+      "sha256": "91c499332f9c2ae8744b937a735d44449ab7db60727c81fbfb5e88537d5d8b9b",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_acceptance/inference_20261124_v1/outputs/query_acceptance/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_next_acceptance/inference_20261124_v1/outputs/query_acceptance/report_zh.md",
+      "bytes": 312,
+      "sha256": "91c499332f9c2ae8744b937a735d44449ab7db60727c81fbfb5e88537d5d8b9b",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_broad_evidence/broad_evidence_20261124_v1/decision.json",
+      "snapshot": "docs/results/outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_broad_evidence/broad_evidence_20261124_v1/decision.json",
+      "bytes": 346,
+      "sha256": "200b2f3d3cce24059cead2e1d8108e180920d8af5b369de589df49c8b862aa80",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_broad_evidence/broad_evidence_20261124_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_broad_evidence/broad_evidence_20261124_v1/report_zh.md",
+      "bytes": 5859,
+      "sha256": "b3378866690185e3c8833a242e5ec33f93cf169d75b1e1bee76c2aa7f6e9dd2b",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_condition_recovery/condition_recovery_20261117_v2/decision.json",
+      "snapshot": "docs/results/outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_condition_recovery/condition_recovery_20261117_v2/decision.json",
+      "bytes": 374,
+      "sha256": "283c6ee188751c3809bc712202a460fbef64b44abd5464bf7e80e7bc679495e2",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_condition_recovery/condition_recovery_20261117_v2/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_condition_recovery/condition_recovery_20261117_v2/report_zh.md",
+      "bytes": 7211,
+      "sha256": "f42701c9eb920fd949544cb9ec39ace4f9c8f5c6ca5e901d89a5509876d6db76",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_context_effect/context_effect_20261116_v1/decision.json",
+      "snapshot": "docs/results/outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_context_effect/context_effect_20261116_v1/decision.json",
+      "bytes": 1313,
+      "sha256": "face1cefce67f72c5e2d117b15eaf82f24004dcb4bc01f76182e3668e6fd32a2",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_context_effect/context_effect_20261116_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_context_effect/context_effect_20261116_v1/report_zh.md",
+      "bytes": 6116,
+      "sha256": "61c7f6b3dc90e47b29d889ad8913626817d6edbcb5ae059d9f974c92cdf3dec5",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_data_completion/data_completion_20261118_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_data_completion/data_completion_20261118_v1/report_zh.md",
+      "bytes": 5687,
+      "sha256": "9d0d05e5a5c37460118eaae6040ab984015903fd235a577d9258196df265a1fb",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_data_optimization/data_opt_20261116_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_data_optimization/data_opt_20261116_v1/report_zh.md",
+      "bytes": 3510,
+      "sha256": "60450a7e301c03268bcd3eb37ff8173612f83db729713cd4e8d09de5a0212962",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_functional_transfer/functional_transfer_20261116_v1/decision.json",
+      "snapshot": "docs/results/outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_functional_transfer/functional_transfer_20261116_v1/decision.json",
+      "bytes": 1432,
+      "sha256": "00d99f12a0b435146f0a01d4e1c736fe98678c70dba0704f54df24d01d9a98cf",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_functional_transfer/functional_transfer_20261116_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_functional_transfer/functional_transfer_20261116_v1/report_zh.md",
+      "bytes": 7902,
+      "sha256": "04d5fbc9d5b624397a4048ff10a63102ed6466ebae10f55dff112d3da847eb6c",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_graph_audit/graph_audit_20261118_v1/decision.json",
+      "snapshot": "docs/results/outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_graph_audit/graph_audit_20261118_v1/decision.json",
+      "bytes": 5418,
+      "sha256": "9d21bc559a76507503177085a8502b59e57d416ef62308cf9dde15f5d27d9291",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_graph_audit/graph_audit_20261118_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_graph_audit/graph_audit_20261118_v1/report_zh.md",
+      "bytes": 9582,
+      "sha256": "95a222754014e6ace0fc7dc146a117162da2c388e575d3eb8d5d89b2d339addc",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_label_resolution/label_resolution_20261117_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_label_resolution/label_resolution_20261117_v1/report_zh.md",
+      "bytes": 5595,
+      "sha256": "8840eba9adafe2ca05356eaff57ee28db2f3a6743189524393c3e1eebb7e3660",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_network_evidence/network_evidence_20261117_v1/decision.json",
+      "snapshot": "docs/results/outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_network_evidence/network_evidence_20261117_v1/decision.json",
+      "bytes": 272,
+      "sha256": "b5b24cf0ab3566e7a37fbc2b8953815b59968d4d3eef148f45d78bd8697eda86",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_network_evidence/network_evidence_20261117_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_network_evidence/network_evidence_20261117_v1/report_zh.md",
+      "bytes": 5018,
+      "sha256": "348f5dc73a2b4b4936e280dccea39cef9396e61d1f6f07db6f394f94cdcc4168",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_network_methods/network_methods_20261118_v3/decision.json",
+      "snapshot": "docs/results/outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_network_methods/network_methods_20261118_v3/decision.json",
+      "bytes": 985,
+      "sha256": "36870f2dc80e0614621ea79b0795e61005ff59be015c3ca4e529b097edf71e57",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_network_methods/network_methods_20261118_v3/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_network_methods/network_methods_20261118_v3/report_zh.md",
+      "bytes": 6327,
+      "sha256": "fd29ec7e006a26680e4c915be8532faf3484850c08a49e248eba087f6ddc0b86",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_next/next_cycle_20261124_v1/query_combined/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_next/next_cycle_20261124_v1/query_combined/report_zh.md",
+      "bytes": 312,
+      "sha256": "91c499332f9c2ae8744b937a735d44449ab7db60727c81fbfb5e88537d5d8b9b",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_next/next_cycle_20261124_v1/query_inflammation/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_next/next_cycle_20261124_v1/query_inflammation/report_zh.md",
+      "bytes": 312,
+      "sha256": "91c499332f9c2ae8744b937a735d44449ab7db60727c81fbfb5e88537d5d8b9b",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_next/next_cycle_20261124_v1/query_lipid/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_next/next_cycle_20261124_v1/query_lipid/report_zh.md",
+      "bytes": 312,
+      "sha256": "98d0541ead127e6d651df0b1283bd65803e05739b88cdea9eea72f78656c8634",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_next/next_cycle_20261124_v1/query_lipid_inflammation/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_next/next_cycle_20261124_v1/query_lipid_inflammation/report_zh.md",
+      "bytes": 312,
+      "sha256": "91c499332f9c2ae8744b937a735d44449ab7db60727c81fbfb5e88537d5d8b9b",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_next/next_cycle_20261124_v1/query_urate/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_next/next_cycle_20261124_v1/query_urate/report_zh.md",
+      "bytes": 312,
+      "sha256": "7dcb97273a25ed494dca00ae96c360dceb47d23ed0a30a0904250b211820c2d7",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_next/next_cycle_20261124_v1/relocated_smoke/outputs/query_001/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_next/next_cycle_20261124_v1/relocated_smoke/outputs/query_001/report_zh.md",
+      "bytes": 312,
+      "sha256": "91c499332f9c2ae8744b937a735d44449ab7db60727c81fbfb5e88537d5d8b9b",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_next_evidence/next_evidence_20261124_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_next_evidence/next_evidence_20261124_v1/report_zh.md",
+      "bytes": 3174,
+      "sha256": "96008092dd6b57707ede9e7ab25b3f827c43e1510b15647e347f3ac75089c2ec",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_next_evidence/next_evidence_20261124_v1/summary.json",
+      "snapshot": "docs/results/outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_next_evidence/next_evidence_20261124_v1/summary.json",
+      "bytes": 3344,
+      "sha256": "81c04da93d55bf2c1d7fc777e3bc6222c34eb6328b3f310b32dacf2478902457",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_node_calibrated_modules/node_calibrated_20261124_v1/decision.json",
+      "snapshot": "docs/results/outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_node_calibrated_modules/node_calibrated_20261124_v1/decision.json",
+      "bytes": 369,
+      "sha256": "00a3102fd9d5b17aa3e7aa618da6f7706b774995bc63a4a6c1e51173303bab75",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_node_calibrated_modules/node_calibrated_20261124_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_node_calibrated_modules/node_calibrated_20261124_v1/report_zh.md",
+      "bytes": 3644,
+      "sha256": "f9b46db6fc1ad09649f03d8c2fda222248bfbb176d79548499c50e1146d98dd0",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_seed_recovery/seed_recovery_20261121_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_seed_recovery/seed_recovery_20261121_v1/report_zh.md",
+      "bytes": 8876,
+      "sha256": "751791b68b1680458ca0dc841389c36894f5f695c8bf54a75d36c53d6a35a25a",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_shared_supervision/shared_supervision_20261124_v4/decision.json",
+      "snapshot": "docs/results/outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_shared_supervision/shared_supervision_20261124_v4/decision.json",
+      "bytes": 460,
+      "sha256": "8917b787c13a5f4b72edd2e771ad75d02a009dd6e02430bee567751a1d6d9f48",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_shared_supervision/shared_supervision_20261124_v4/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_shared_supervision/shared_supervision_20261124_v4/report_zh.md",
+      "bytes": 9201,
+      "sha256": "64f42609737e9eb22185fc8dcb8348b5c0f8658b9aa067c441f9b960447766e5",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_task_evidence/task_evidence_20261118_v1/decision.json",
+      "snapshot": "docs/results/outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_task_evidence/task_evidence_20261118_v1/decision.json",
+      "bytes": 340,
+      "sha256": "2e3e1ad5090a7a968d4a20fcc9ccc728bc2ad2cfc3bab01ef17218bbfdb52cbb",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_task_evidence/task_evidence_20261118_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_task_evidence/task_evidence_20261118_v1/report_zh.md",
+      "bytes": 6974,
+      "sha256": "2091c040e04408b263b875683b6051e3f4c8703164c2ce7a7c407c7355f1ac85",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_typed_graph/typed_graph_20261119_v1/decision.json",
+      "snapshot": "docs/results/outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_typed_graph/typed_graph_20261119_v1/decision.json",
+      "bytes": 746,
+      "sha256": "5171eace318508cd4ab15448649363e69c31527998402808d1a1168c144b7699",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_typed_graph/typed_graph_20261119_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_next_acceptance/research_20261124_v1/outputs/cardio_typed_graph/typed_graph_20261119_v1/report_zh.md",
+      "bytes": 8278,
+      "sha256": "3ae699a98674b4e7880d0e1148ce0017ddcad0a791143544ee6d6a055bc28250",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_acceptance/research_20261124_v1/outputs/query_acceptance/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_next_acceptance/research_20261124_v1/outputs/query_acceptance/report_zh.md",
+      "bytes": 312,
+      "sha256": "91c499332f9c2ae8744b937a735d44449ab7db60727c81fbfb5e88537d5d8b9b",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_evidence/next_evidence_20261124_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_next_evidence/next_evidence_20261124_v1/report_zh.md",
+      "bytes": 3174,
+      "sha256": "96008092dd6b57707ede9e7ab25b3f827c43e1510b15647e347f3ac75089c2ec",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_next_evidence/next_evidence_20261124_v1/summary.json",
+      "snapshot": "docs/results/outputs/cardio_next_evidence/next_evidence_20261124_v1/summary.json",
+      "bytes": 3344,
+      "sha256": "81c04da93d55bf2c1d7fc777e3bc6222c34eb6328b3f310b32dacf2478902457",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_node_calibrated_modules/node_calibrated_20261124_v1/decision.json",
+      "snapshot": "docs/results/outputs/cardio_node_calibrated_modules/node_calibrated_20261124_v1/decision.json",
+      "bytes": 369,
+      "sha256": "00a3102fd9d5b17aa3e7aa618da6f7706b774995bc63a4a6c1e51173303bab75",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_node_calibrated_modules/node_calibrated_20261124_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_node_calibrated_modules/node_calibrated_20261124_v1/report_zh.md",
+      "bytes": 3644,
+      "sha256": "f9b46db6fc1ad09649f03d8c2fda222248bfbb176d79548499c50e1146d98dd0",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_node_contribution/contribution_20261027_v1/summary.json",
+      "snapshot": "docs/results/outputs/cardio_node_contribution/contribution_20261027_v1/summary.json",
+      "bytes": 783,
+      "sha256": "c4c7c1cb955516fd19c3f53f816166e465c51b12502f45ca7408cb6e44fd4a35",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_perturbation_transcriptome/perturbation_transcriptome_20261106_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_perturbation_transcriptome/perturbation_transcriptome_20261106_v1/report_zh.md",
+      "bytes": 6473,
+      "sha256": "2ee2975092d26796a1d36d916acd0f7dc45f00f31b4eb9451e6d164b06fc70a3",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_primary/primary_20261125_v1/acceptance/inflammation/mechanism/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_primary/primary_20261125_v1/acceptance/inflammation/mechanism/report_zh.md",
+      "bytes": 312,
+      "sha256": "91c499332f9c2ae8744b937a735d44449ab7db60727c81fbfb5e88537d5d8b9b",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_primary/primary_20261125_v1/acceptance/inflammation/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_primary/primary_20261125_v1/acceptance/inflammation/report_zh.md",
+      "bytes": 529,
+      "sha256": "d645232e2f4e14a9d4c9a0938cceb38f58cb2bc4ebb86713eda8e176abd215eb",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_primary/primary_20261125_v1/acceptance/lipid/mechanism/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_primary/primary_20261125_v1/acceptance/lipid/mechanism/report_zh.md",
+      "bytes": 312,
+      "sha256": "98d0541ead127e6d651df0b1283bd65803e05739b88cdea9eea72f78656c8634",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_primary/primary_20261125_v1/acceptance/lipid/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_primary/primary_20261125_v1/acceptance/lipid/report_zh.md",
+      "bytes": 529,
+      "sha256": "418c4af78904ccf28ca2ed4787051642f1953be525949e71b0ca1779d0a9fbc2",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_primary/primary_20261125_v1/acceptance/lipid_inflammation/mechanism/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_primary/primary_20261125_v1/acceptance/lipid_inflammation/mechanism/report_zh.md",
+      "bytes": 312,
+      "sha256": "91c499332f9c2ae8744b937a735d44449ab7db60727c81fbfb5e88537d5d8b9b",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_primary/primary_20261125_v1/acceptance/lipid_inflammation/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_primary/primary_20261125_v1/acceptance/lipid_inflammation/report_zh.md",
+      "bytes": 529,
+      "sha256": "d645232e2f4e14a9d4c9a0938cceb38f58cb2bc4ebb86713eda8e176abd215eb",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_primary/primary_20261125_v1/acceptance/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_primary/primary_20261125_v1/acceptance/report_zh.md",
+      "bytes": 1931,
+      "sha256": "59dc34b4ba9fbd26d66bc776c5b54870f207f2b7e24cadd0150fd2a61116fa66",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_primary/primary_20261125_v1/acceptance/urate/mechanism/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_primary/primary_20261125_v1/acceptance/urate/mechanism/report_zh.md",
+      "bytes": 312,
+      "sha256": "7dcb97273a25ed494dca00ae96c360dceb47d23ed0a30a0904250b211820c2d7",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_primary/primary_20261125_v1/acceptance/urate/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_primary/primary_20261125_v1/acceptance/urate/report_zh.md",
+      "bytes": 529,
+      "sha256": "d242ae3e4f7f78b283dedad68420aa8dfb8e83b203ba17bea4db1df24a468ac7",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_primary/primary_20261125_v1/demo/mechanism/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_primary/primary_20261125_v1/demo/mechanism/report_zh.md",
+      "bytes": 312,
+      "sha256": "91c499332f9c2ae8744b937a735d44449ab7db60727c81fbfb5e88537d5d8b9b",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_primary/primary_20261125_v1/demo/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_primary/primary_20261125_v1/demo/report_zh.md",
+      "bytes": 529,
+      "sha256": "d645232e2f4e14a9d4c9a0938cceb38f58cb2bc4ebb86713eda8e176abd215eb",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_program_specificity/program_specificity_20261110_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_program_specificity/program_specificity_20261110_v1/report_zh.md",
+      "bytes": 9791,
+      "sha256": "74e4d2590213e81a1494b4b1558a076e9412f1d8fbfbc3b30955df76afb78c36",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_public_background/public_background_20261101_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_public_background/public_background_20261101_v1/report_zh.md",
+      "bytes": 9059,
+      "sha256": "9cd87d795765596889d3b7dedf208a33e44f415877f734c40777293ddd2c371e",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_public_cohorts/cohort_review_20261030_v1/summary.json",
+      "snapshot": "docs/results/outputs/cardio_public_cohorts/cohort_review_20261030_v1/summary.json",
+      "bytes": 854,
+      "sha256": "155aa88cab9eaa35c3b597bcbb544cd51da1711fb968105c60f44dbe3a349d89",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_repair_program/repair_program_20261102_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_repair_program/repair_program_20261102_v1/report_zh.md",
+      "bytes": 18556,
+      "sha256": "668f5cc1090bb5e6f95d8c9091ac7bb4f3de86f9d8d8ea99cde715ddc5684641",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_seed_recovery/seed_recovery_20261121_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_seed_recovery/seed_recovery_20261121_v1/report_zh.md",
+      "bytes": 8876,
+      "sha256": "751791b68b1680458ca0dc841389c36894f5f695c8bf54a75d36c53d6a35a25a",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_shared_supervision/shared_supervision_20261124_v1/decision.json",
+      "snapshot": "docs/results/outputs/cardio_shared_supervision/shared_supervision_20261124_v1/decision.json",
+      "bytes": 1026,
+      "sha256": "29aaca3d18c66944cde55dcf1174322cdbb1afb4e1d1defec87c8fae426715b5",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_shared_supervision/shared_supervision_20261124_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_shared_supervision/shared_supervision_20261124_v1/report_zh.md",
+      "bytes": 981,
+      "sha256": "b6c20417d0cfab61138a2ec4633507179f26e8423f306b654f1aa4a129804e14",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_shared_supervision/shared_supervision_20261124_v2/decision.json",
+      "snapshot": "docs/results/outputs/cardio_shared_supervision/shared_supervision_20261124_v2/decision.json",
+      "bytes": 1183,
+      "sha256": "ee9c2946fc126d787d2246fc3e4f1165d8dd3528a27582fa38bee110eca61b00",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_shared_supervision/shared_supervision_20261124_v2/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_shared_supervision/shared_supervision_20261124_v2/report_zh.md",
+      "bytes": 1013,
+      "sha256": "681faed09eef303c619f15a468f35db18fe121cf9bedb307dbb2bf623326a7aa",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_shared_supervision/shared_supervision_20261124_v4/decision.json",
+      "snapshot": "docs/results/outputs/cardio_shared_supervision/shared_supervision_20261124_v4/decision.json",
+      "bytes": 460,
+      "sha256": "8917b787c13a5f4b72edd2e771ad75d02a009dd6e02430bee567751a1d6d9f48",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_shared_supervision/shared_supervision_20261124_v4/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_shared_supervision/shared_supervision_20261124_v4/report_zh.md",
+      "bytes": 9201,
+      "sha256": "64f42609737e9eb22185fc8dcb8348b5c0f8658b9aa067c441f9b960447766e5",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_simplified/hiphive_only_20261026/summary.json",
+      "snapshot": "docs/results/outputs/cardio_simplified/hiphive_only_20261026/summary.json",
+      "bytes": 759,
+      "sha256": "26690879f9298752f336368be8eb79c048f7cba3acf9fe0a7fc4babc7e4ab087",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_simplified/hiphive_only_20261026_final/summary.json",
+      "snapshot": "docs/results/outputs/cardio_simplified/hiphive_only_20261026_final/summary.json",
+      "bytes": 921,
+      "sha256": "2f61858ba5ceef16acce0cb6efa26934cf25d6d29ccfb5ce06d765875e49d6ef",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_simplified/human_only_candidate_20261026_final/summary.json",
+      "snapshot": "docs/results/outputs/cardio_simplified/human_only_candidate_20261026_final/summary.json",
+      "bytes": 929,
+      "sha256": "feb7e79b7d75e341205f7c3bf54c2b40573cf011eacfa0ae857ccf96252c11a2",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_simplified/simplified_compare_20261026/summary.json",
+      "snapshot": "docs/results/outputs/cardio_simplified/simplified_compare_20261026/summary.json",
+      "bytes": 2021,
+      "sha256": "ddeeefae1a57f54e409441afa25d94362f9742b335f71a190610376b7fa5be10",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_simplified/simplified_compare_20261026_final/summary.json",
+      "snapshot": "docs/results/outputs/cardio_simplified/simplified_compare_20261026_final/summary.json",
+      "bytes": 2286,
+      "sha256": "d876ee021024a78511f0e89ca232c9d277526f08b234ae5e4ab367ac7d08fee5",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_simplified/simplified_no_rwr_20261026_final/summary.json",
+      "snapshot": "docs/results/outputs/cardio_simplified/simplified_no_rwr_20261026_final/summary.json",
+      "bytes": 1694,
+      "sha256": "9a2c80d3973c3a480e4339c91da00c313d6b47b2e6461ad1f74347339060f0af",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_soft_evidence/soft_evidence_20261114_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_soft_evidence/soft_evidence_20261114_v1/report_zh.md",
+      "bytes": 6750,
+      "sha256": "8d93dfa9f2822f3041eefde82d364c516a061431b63f0c0fce05296dea960de9",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_source_compare/source_compare_20261027_v2/decision.json",
+      "snapshot": "docs/results/outputs/cardio_source_compare/source_compare_20261027_v2/decision.json",
+      "bytes": 721,
+      "sha256": "a1f1282f4aeb77113d6885f4aa17dbba85af415739b7c65b810fcb951a6f4655",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_targeted/targeted_optimization_20261031_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_targeted/targeted_optimization_20261031_v1/report_zh.md",
+      "bytes": 13517,
+      "sha256": "82f15a4eef2b20fd07ad2014bfad4f78849653f97ea7708db9a2e4d231e71cc2",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_targeted/targeted_optimization_20261031_v1/summary.json",
+      "snapshot": "docs/results/outputs/cardio_targeted/targeted_optimization_20261031_v1/summary.json",
+      "bytes": 1441,
+      "sha256": "f190e584d5e0b60c1fb7e05996fbb413793959a1c7aa1d4928727c6d6fd99c18",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_task_evidence/task_evidence_20261118_v1/decision.json",
+      "snapshot": "docs/results/outputs/cardio_task_evidence/task_evidence_20261118_v1/decision.json",
+      "bytes": 340,
+      "sha256": "2e3e1ad5090a7a968d4a20fcc9ccc728bc2ad2cfc3bab01ef17218bbfdb52cbb",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_task_evidence/task_evidence_20261118_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_task_evidence/task_evidence_20261118_v1/report_zh.md",
+      "bytes": 6974,
+      "sha256": "2091c040e04408b263b875683b6051e3f4c8703164c2ce7a7c407c7355f1ac85",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_trait_cells/trait_cells_20261102_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_trait_cells/trait_cells_20261102_v1/report_zh.md",
+      "bytes": 13371,
+      "sha256": "2f5e43fd73b952af45bef040ac20b500d3fe1885b27742157c9dade606b39775",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_two_case_bridge/two_case_bridge_20261114_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_two_case_bridge/two_case_bridge_20261114_v1/report_zh.md",
+      "bytes": 2054,
+      "sha256": "a45e378636808ac68756cb8d8cc940f79a4b6d63e14cc34b3807043115aa1311",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_two_case_bridge/two_case_bridge_20261114_v1/summary.json",
+      "snapshot": "docs/results/outputs/cardio_two_case_bridge/two_case_bridge_20261114_v1/summary.json",
+      "bytes": 1561,
+      "sha256": "cb02d6474afa85099f2d46050c894d775e8b33ef88c60d929b847bbf8a1869ef",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_typed_graph/typed_graph_20261119_v1/decision.json",
+      "snapshot": "docs/results/outputs/cardio_typed_graph/typed_graph_20261119_v1/decision.json",
+      "bytes": 746,
+      "sha256": "5171eace318508cd4ab15448649363e69c31527998402808d1a1168c144b7699",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_typed_graph/typed_graph_20261119_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_typed_graph/typed_graph_20261119_v1/report_zh.md",
+      "bytes": 8278,
+      "sha256": "3ae699a98674b4e7880d0e1148ce0017ddcad0a791143544ee6d6a055bc28250",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_typed_graph_trial/typed_graph_trial_20261125_v1/decision.json",
+      "snapshot": "docs/results/outputs/cardio_typed_graph_trial/typed_graph_trial_20261125_v1/decision.json",
+      "bytes": 576,
+      "sha256": "e482ebf5974c81e5274942a1a83733fbc566b93b8391d4673ed4302d7d3be8b6",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_typed_graph_trial/typed_graph_trial_20261125_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_typed_graph_trial/typed_graph_trial_20261125_v1/report_zh.md",
+      "bytes": 8376,
+      "sha256": "5120bb2c69899f371c8a61ea2721d9eb343cc47ef30299bc5002867e0bb4b69f",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cardio_undergraduate_integration/undergraduate_20261128_v1/completion_manifest.json",
+      "snapshot": "docs/results/outputs/cardio_undergraduate_integration/undergraduate_20261128_v1/completion_manifest.json",
+      "bytes": 10270,
+      "sha256": "206da2b1323513be722ca698d895609bac1a2f2996f61a29e700fa8920064676",
+      "kind": "latest_module_experiment"
+    },
+    {
+      "source": "outputs/cardio_undergraduate_integration/undergraduate_20261128_v1/decision.json",
+      "snapshot": "docs/results/outputs/cardio_undergraduate_integration/undergraduate_20261128_v1/decision.json",
+      "bytes": 3220,
+      "sha256": "aee1b1c3843e9852d9faddf29a18dcb5a8e35fd88f874f663ad9685340f51cfd",
+      "kind": "latest_module_experiment"
+    },
+    {
+      "source": "outputs/cardio_undergraduate_integration/undergraduate_20261128_v1/import_counts.json",
+      "snapshot": "docs/results/outputs/cardio_undergraduate_integration/undergraduate_20261128_v1/import_counts.json",
+      "bytes": 300,
+      "sha256": "5ae40b35eeab61cd59b52dfaecf8079b52d5bca1f4893b93e9776533a47f5506",
+      "kind": "latest_module_experiment"
+    },
+    {
+      "source": "outputs/cardio_undergraduate_integration/undergraduate_20261128_v1/prediction_freeze.json",
+      "snapshot": "docs/results/outputs/cardio_undergraduate_integration/undergraduate_20261128_v1/prediction_freeze.json",
+      "bytes": 6831,
+      "sha256": "a320886adca9ef2991ff84ea2c04fce4c429d8516ffd77c3a1fdd5907bbf8fe2",
+      "kind": "latest_module_experiment"
+    },
+    {
+      "source": "outputs/cardio_undergraduate_integration/undergraduate_20261128_v1/protocol_frozen.json",
+      "snapshot": "docs/results/outputs/cardio_undergraduate_integration/undergraduate_20261128_v1/protocol_frozen.json",
+      "bytes": 4688,
+      "sha256": "a42af5bb17cedd8f1e09d2f5854720be02c9075e0058a0ca10c24223fbe6f818",
+      "kind": "latest_module_experiment"
+    },
+    {
+      "source": "outputs/cardio_undergraduate_integration/undergraduate_20261128_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_undergraduate_integration/undergraduate_20261128_v1/report_zh.md",
+      "bytes": 2105,
+      "sha256": "4b953ef34cd934c51a4f837365fd75149603016ac8283a96a6393746d306c40b",
+      "kind": "latest_module_experiment"
+    },
+    {
+      "source": "outputs/cardio_undergraduate_integration/undergraduate_20261128_v1/summary.csv",
+      "snapshot": "docs/results/outputs/cardio_undergraduate_integration/undergraduate_20261128_v1/summary.csv",
+      "bytes": 993,
+      "sha256": "d84bc9b584a6c219f6fe8b093a049f4f8726b1fb68464528f334a284deba554f",
+      "kind": "latest_module_experiment"
+    },
+    {
+      "source": "outputs/cardio_undergraduate_integration/undergraduate_20261128_v1/transformation_counts.json",
+      "snapshot": "docs/results/outputs/cardio_undergraduate_integration/undergraduate_20261128_v1/transformation_counts.json",
+      "bytes": 790,
+      "sha256": "842b98ea603aefaa5a720654d1bd4fa19b28e705aedb9b83d54e9f10cf00435e",
+      "kind": "latest_module_experiment"
+    },
+    {
+      "source": "outputs/cardio_undergraduate_reproduction/author_full_20261128_v1/author_convergence_audit.json",
+      "snapshot": "docs/results/outputs/cardio_undergraduate_reproduction/author_full_20261128_v1/author_convergence_audit.json",
+      "bytes": 123486,
+      "sha256": "128612c629f95608d2e902a9ecfc0c81b629cc3d91251ab1f57843bb78a87b32",
+      "kind": "latest_module_experiment"
+    },
+    {
+      "source": "outputs/cardio_undergraduate_reproduction/author_full_20261128_v1/candidate_pool_summary.json",
+      "snapshot": "docs/results/outputs/cardio_undergraduate_reproduction/author_full_20261128_v1/candidate_pool_summary.json",
+      "bytes": 3847,
+      "sha256": "21b09b2b4dc3d5d4805243a3f09064734eba348a05aabe4bb6b11d6aaa35e47d",
+      "kind": "latest_module_experiment"
+    },
+    {
+      "source": "outputs/cardio_undergraduate_reproduction/author_full_20261128_v1/completion_manifest.json",
+      "snapshot": "docs/results/outputs/cardio_undergraduate_reproduction/author_full_20261128_v1/completion_manifest.json",
+      "bytes": 243074,
+      "sha256": "193bf3bc39df33e1c538bbbebc54a33e96d6da3aaac6dfc88764da169db5ad02",
+      "kind": "latest_module_experiment"
+    },
+    {
+      "source": "outputs/cardio_undergraduate_reproduction/author_full_20261128_v1/consensus_original_comparison.json",
+      "snapshot": "docs/results/outputs/cardio_undergraduate_reproduction/author_full_20261128_v1/consensus_original_comparison.json",
+      "bytes": 878,
+      "sha256": "8001d616aad62b4c2f20dfd40937af5155f8461cf6bd3ebb4f748da99b7f9586",
+      "kind": "latest_module_experiment"
+    },
+    {
+      "source": "outputs/cardio_undergraduate_reproduction/author_full_20261128_v1/crossfit_summary.json",
+      "snapshot": "docs/results/outputs/cardio_undergraduate_reproduction/author_full_20261128_v1/crossfit_summary.json",
+      "bytes": 244,
+      "sha256": "3a4647150fdfaba2b5d2015dbd267b58828d17221e5638c8cbb39d46cd2501fa",
+      "kind": "latest_module_experiment"
+    },
+    {
+      "source": "outputs/cardio_undergraduate_reproduction/author_full_20261128_v1/evaluation_prediction_freeze.json",
+      "snapshot": "docs/results/outputs/cardio_undergraduate_reproduction/author_full_20261128_v1/evaluation_prediction_freeze.json",
+      "bytes": 117407,
+      "sha256": "76e949b410a0b60b914ab210522bf2fd468a1c7aca3274cc2d4369803dcdef02",
+      "kind": "latest_module_experiment"
+    },
+    {
+      "source": "outputs/cardio_undergraduate_reproduction/author_full_20261128_v1/independent_grade_summary.json",
+      "snapshot": "docs/results/outputs/cardio_undergraduate_reproduction/author_full_20261128_v1/independent_grade_summary.json",
+      "bytes": 289,
+      "sha256": "259a4181ad563b7d41623820c40da3d8dfe607176a6992c43dc708c272a7de83",
+      "kind": "latest_module_experiment"
+    },
+    {
+      "source": "outputs/cardio_undergraduate_reproduction/author_full_20261128_v1/inputs_frozen.json",
+      "snapshot": "docs/results/outputs/cardio_undergraduate_reproduction/author_full_20261128_v1/inputs_frozen.json",
+      "bytes": 64447,
+      "sha256": "8bfc046ccd34022d0ae59a0bdc28c4927db7a81eb0736e7458b85ba0fefade03",
+      "kind": "latest_module_experiment"
+    },
+    {
+      "source": "outputs/cardio_undergraduate_reproduction/author_full_20261128_v1/per_fold.csv",
+      "snapshot": "docs/results/outputs/cardio_undergraduate_reproduction/author_full_20261128_v1/per_fold.csv",
+      "bytes": 789,
+      "sha256": "76c15ddc64195193721a9ccfba29f5acd2864fed259e0aa2b917c21f87e15099",
+      "kind": "latest_module_experiment"
+    },
+    {
+      "source": "outputs/cardio_undergraduate_reproduction/author_full_20261128_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/cardio_undergraduate_reproduction/author_full_20261128_v1/report_zh.md",
+      "bytes": 3949,
+      "sha256": "90ae18e000dd71f59fea4f86eda22ff3fad7ce218962e3212ee6d4f9bef9fa6a",
+      "kind": "latest_module_experiment"
+    },
+    {
+      "source": "outputs/cardio_undergraduate_reproduction/author_full_20261128_v1/runner_amendment.json",
+      "snapshot": "docs/results/outputs/cardio_undergraduate_reproduction/author_full_20261128_v1/runner_amendment.json",
+      "bytes": 2549,
+      "sha256": "3be66e4190df556b56f3dddde3474de166cc5f4725614988943cb373bdc219bb",
+      "kind": "latest_module_experiment"
+    },
+    {
+      "source": "outputs/cardio_undergraduate_reproduction/author_full_20261128_v1/runtime_verification.json",
+      "snapshot": "docs/results/outputs/cardio_undergraduate_reproduction/author_full_20261128_v1/runtime_verification.json",
+      "bytes": 3132,
+      "sha256": "46fde60678c3203ae63ff41ec1ae76b64662ae6e638f7767f41923d73a81cd27",
+      "kind": "latest_module_experiment"
+    },
+    {
+      "source": "outputs/cardio_undergraduate_reproduction/author_full_20261128_v1/summary.csv",
+      "snapshot": "docs/results/outputs/cardio_undergraduate_reproduction/author_full_20261128_v1/summary.csv",
+      "bytes": 909,
+      "sha256": "00f0cc07d32af95d15bd74fdb3a3e1bc2c7f7e5b4abbfc0048dbdfa5f1e53ce9",
+      "kind": "latest_module_experiment"
+    },
+    {
+      "source": "outputs/cardio_undergraduate_reproduction/author_full_20261128_v1/transformation_counts.json",
+      "snapshot": "docs/results/outputs/cardio_undergraduate_reproduction/author_full_20261128_v1/transformation_counts.json",
+      "bytes": 280,
+      "sha256": "3f83516c392155fb23f14089c1ffe3257bfcad168dc391ceb6ada9ec863f5a61",
+      "kind": "latest_module_experiment"
+    },
+    {
+      "source": "outputs/cardio_undergraduate_reproduction/author_full_20261128_v1_acceptance/acceptance_manifest.json",
+      "snapshot": "docs/results/outputs/cardio_undergraduate_reproduction/author_full_20261128_v1_acceptance/acceptance_manifest.json",
+      "bytes": 1792,
+      "sha256": "b446798476a9c6e01514b24c55706a2fcde12e9c5ba43db8e4429fdca488bd0a",
+      "kind": "latest_module_experiment"
+    },
+    {
+      "source": "outputs/cardio_undergraduate_reproduction/author_full_20261128_v1_acceptance/environment.json",
+      "snapshot": "docs/results/outputs/cardio_undergraduate_reproduction/author_full_20261128_v1_acceptance/environment.json",
+      "bytes": 495,
+      "sha256": "2af15662f165d335d8c7d01ac58d2d7f98088aec45a52830ce0544ad0e021ca3",
+      "kind": "latest_module_experiment"
+    },
+    {
+      "source": "outputs/cardio_undergraduate_reproduction/author_full_20261128_v1_acceptance/independent_results_verification.json",
+      "snapshot": "docs/results/outputs/cardio_undergraduate_reproduction/author_full_20261128_v1_acceptance/independent_results_verification.json",
+      "bytes": 736,
+      "sha256": "723dd0c13886811f7e58920114c11dbc9198f38bd4e964a88e6f2653de3066c6",
+      "kind": "latest_module_experiment"
+    },
+    {
+      "source": "outputs/cardio_undergraduate_reproduction/author_full_20261128_v1_acceptance/input_manifest_crosscheck.json",
+      "snapshot": "docs/results/outputs/cardio_undergraduate_reproduction/author_full_20261128_v1_acceptance/input_manifest_crosscheck.json",
+      "bytes": 419,
+      "sha256": "dfa52d8bb3a9da67197cdb4fa6f593a98ea1f7fcdcb2a57cbd38239f8b0369d5",
+      "kind": "latest_module_experiment"
+    },
+    {
+      "source": "outputs/cardio_undergraduate_reproduction/author_full_20261128_v1_acceptance/recomputed_baseline_verification.json",
+      "snapshot": "docs/results/outputs/cardio_undergraduate_reproduction/author_full_20261128_v1_acceptance/recomputed_baseline_verification.json",
+      "bytes": 94616,
+      "sha256": "124e3d5715b9490664c67272e6246abe048cd2b28110ad7cd64b412630a27a38",
+      "kind": "latest_module_experiment"
+    },
+    {
+      "source": "outputs/cardio_undergraduate_reproduction/author_full_20261128_v1_acceptance/recomputed_score_verification.json",
+      "snapshot": "docs/results/outputs/cardio_undergraduate_reproduction/author_full_20261128_v1_acceptance/recomputed_score_verification.json",
+      "bytes": 2089,
+      "sha256": "91273c0c1121b7c737928a597fdd3f8aead25ce1b8b4675a794b142087e2deb2",
+      "kind": "latest_module_experiment"
+    },
+    {
+      "source": "outputs/cardio_undergraduate_reproduction/author_full_20261128_v1_acceptance/tests.json",
+      "snapshot": "docs/results/outputs/cardio_undergraduate_reproduction/author_full_20261128_v1_acceptance/tests.json",
+      "bytes": 406,
+      "sha256": "3a2c7f30707649c46878dd2b52b4f15e1b8735260f63c68795460a96c3528144",
+      "kind": "latest_module_experiment"
+    },
+    {
+      "source": "outputs/cardio_undergraduate_reproduction/author_full_20261128_v1_acceptance/untruncated_baseline_quality.parquet",
+      "snapshot": "docs/results/outputs/cardio_undergraduate_reproduction/author_full_20261128_v1_acceptance/untruncated_baseline_quality.parquet",
+      "bytes": 8388,
+      "sha256": "94f1b229b3061e79f5fc0e1e31d984b2c4d64aaff129b4e08585cf24caea4570",
+      "kind": "latest_module_experiment"
+    },
+    {
+      "source": "outputs/cases/evidence_tracing/coronary_trace_20261022/summary.json",
+      "snapshot": "docs/results/outputs/cases/evidence_tracing/coronary_trace_20261022/summary.json",
+      "bytes": 2879,
+      "sha256": "e320b8437085a0e35cc36f248a24e245e71b05fb0ace5d01f33fd066f966c1ca",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cases/evidence_tracing/coronary_trace_20261022_final/summary.json",
+      "snapshot": "docs/results/outputs/cases/evidence_tracing/coronary_trace_20261022_final/summary.json",
+      "bytes": 3669,
+      "sha256": "3a9d41d5a563087cd82eeb925767a2649e55ee80f80bc0401cb73cba64c6bf5d",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/cross_species_evidence/cross_species_20261023/summary.json",
+      "snapshot": "docs/results/outputs/cross_species_evidence/cross_species_20261023/summary.json",
+      "bytes": 8230,
+      "sha256": "b9a8fef3aa33e58e65b820a42cfabde008df927d840065f0d83c620d9f3e4b90",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/er_a1/data/processed/cardio_evidence_resolution/evidence_resolution_20261124_v1/diagnostics/source_requalification/summary.json",
+      "snapshot": "docs/results/outputs/er_a1/data/processed/cardio_evidence_resolution/evidence_resolution_20261124_v1/diagnostics/source_requalification/summary.json",
+      "bytes": 828,
+      "sha256": "6ce5e967ec99031dfa8384f988b98dba8b6b8045642e38591a5428a1692f9e2a",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/er_a1/outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/audit/decision.json",
+      "snapshot": "docs/results/outputs/er_a1/outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/audit/decision.json",
+      "bytes": 4457,
+      "sha256": "d673590afbb6a4dc18bb950eb23b8e0007675eb4c0f31f989a17e155828f4045",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/er_a1/outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/audit/report_zh.md",
+      "snapshot": "docs/results/outputs/er_a1/outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/audit/report_zh.md",
+      "bytes": 2929,
+      "sha256": "c7a5dd89f56abb18049fd29e1a4f8caaf8f7cb812612a43c6d7ab41f1920d29c",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/er_a1/outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/controls/decision.json",
+      "snapshot": "docs/results/outputs/er_a1/outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/controls/decision.json",
+      "bytes": 133,
+      "sha256": "9055e56332c01510cb8fce23e96158f2307a8aed2b65b5e092debdfaec8f50c2",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/er_a1/outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/controls/report_zh.md",
+      "snapshot": "docs/results/outputs/er_a1/outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/controls/report_zh.md",
+      "bytes": 1317,
+      "sha256": "2a279035683f1af67176a1353621f3337afebde3ea6b3976d515c7dc458f5ab5",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/er_a1/outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/qualification/report_zh.md",
+      "snapshot": "docs/results/outputs/er_a1/outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/qualification/report_zh.md",
+      "bytes": 4553,
+      "sha256": "f2d8b5213f14df15403a3155e5c952f7bceb7ca489723a0132e7cbd8e15e363a",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/er_a1/outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/ranking/decision.json",
+      "snapshot": "docs/results/outputs/er_a1/outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/ranking/decision.json",
+      "bytes": 897,
+      "sha256": "da15d6cd0794e6cf1d7657b1666f4ad6d30245623d4b66a58fb978b6137fa2b6",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/er_a1/outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/ranking/report_zh.md",
+      "snapshot": "docs/results/outputs/er_a1/outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/ranking/report_zh.md",
+      "bytes": 4984,
+      "sha256": "73402fa69637c80dc94e7798329fa589546989b216850114beb9a2809a0df0a9",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/er_a1/outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/source_requalification/decision.json",
+      "snapshot": "docs/results/outputs/er_a1/outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/source_requalification/decision.json",
+      "bytes": 9219,
+      "sha256": "4a6ea34a178027ace47ec3a7a5f195d4ed79585c0f5264b735039fc3d6258cf0",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/er_a1/outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/source_requalification/report_zh.md",
+      "snapshot": "docs/results/outputs/er_a1/outputs/cardio_evidence_resolution/evidence_resolution_20261124_v1/source_requalification/report_zh.md",
+      "bytes": 14807,
+      "sha256": "fb4ad8b03a3cad662fce9a84e77044b790175e83191cbf5d723112863ae7b902",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/er_a1/outputs/cardio_expanded_donors/expanded_donor_supervision_20261124_v1/decision.json",
+      "snapshot": "docs/results/outputs/er_a1/outputs/cardio_expanded_donors/expanded_donor_supervision_20261124_v1/decision.json",
+      "bytes": 1307,
+      "sha256": "d23dfe51442d790d9716efa4164d9d165a21ab883e3985faf0af41f10fbaf15e",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/er_a1/outputs/cardio_expanded_donors/expanded_donor_supervision_20261124_v1/report_zh.md",
+      "snapshot": "docs/results/outputs/er_a1/outputs/cardio_expanded_donors/expanded_donor_supervision_20261124_v1/report_zh.md",
+      "bytes": 6708,
+      "sha256": "e409facb748d697bf5e24c071e051063b033e549387761f12bc8f5d2f92525e2",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/er_a1/outputs/cardio_shared_supervision/shared_supervision_20261124_v4/decision.json",
+      "snapshot": "docs/results/outputs/er_a1/outputs/cardio_shared_supervision/shared_supervision_20261124_v4/decision.json",
+      "bytes": 460,
+      "sha256": "8917b787c13a5f4b72edd2e771ad75d02a009dd6e02430bee567751a1d6d9f48",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/er_a1/outputs/cardio_shared_supervision/shared_supervision_20261124_v4/report_zh.md",
+      "snapshot": "docs/results/outputs/er_a1/outputs/cardio_shared_supervision/shared_supervision_20261124_v4/report_zh.md",
+      "bytes": 9201,
+      "sha256": "64f42609737e9eb22185fc8dcb8348b5c0f8658b9aa067c441f9b960447766e5",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/er_a1/outputs/query_acceptance/report_zh.md",
+      "snapshot": "docs/results/outputs/er_a1/outputs/query_acceptance/report_zh.md",
+      "bytes": 312,
+      "sha256": "91c499332f9c2ae8744b937a735d44449ab7db60727c81fbfb5e88537d5d8b9b",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/evidence_audit/evidence_20261019_final/summary.json",
+      "snapshot": "docs/results/outputs/evidence_audit/evidence_20261019_final/summary.json",
+      "bytes": 3826,
+      "sha256": "fa630d990d0396b112bd212b660d71828cbbabd7be768da405822447d3dcba65",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/g2p/g2p_cardiac_20261020/summary.json",
+      "snapshot": "docs/results/outputs/g2p/g2p_cardiac_20261020/summary.json",
+      "bytes": 12002,
+      "sha256": "df9b544928aacac8d7191826c2d7f2c94f074c9dbc5e279fc4b6011dc91ef3f3",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/gene_validity/clingen_only_20261020/summary.json",
+      "snapshot": "docs/results/outputs/gene_validity/clingen_only_20261020/summary.json",
+      "bytes": 10967,
+      "sha256": "12a5b099d69a25732445389a013d3662953573bed56eb1951906824ddc2ffbb0",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/gene_validity/clingen_only_20261020_final/summary.json",
+      "snapshot": "docs/results/outputs/gene_validity/clingen_only_20261020_final/summary.json",
+      "bytes": 10967,
+      "sha256": "12a5b099d69a25732445389a013d3662953573bed56eb1951906824ddc2ffbb0",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/hiphive_knowledge/hiphive_knowledge_20261020/summary.json",
+      "snapshot": "docs/results/outputs/hiphive_knowledge/hiphive_knowledge_20261020/summary.json",
+      "bytes": 8302,
+      "sha256": "c87011e207d45f4182526777fc8fcf7c1a7171077488285e41a3cd7a7a36f3ce",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/mechanism_background/mechanism_case_20261024/summary.json",
+      "snapshot": "docs/results/outputs/mechanism_background/mechanism_case_20261024/summary.json",
+      "bytes": 8542,
+      "sha256": "4bec16d4015ac21d646dde048ee2cda784ceb5de7fc40b38c6f5d80e4a97260b",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/mechanism_validation_audit/mechanism_review_20261024_final/summary.json",
+      "snapshot": "docs/results/outputs/mechanism_validation_audit/mechanism_review_20261024_final/summary.json",
+      "bytes": 2817,
+      "sha256": "47d8a983b565dc5cc762f11ba91c527c5c9010a587a9beeb5e22989f561dd4e7",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/mechanism_validation_audit/mechanism_review_20261024_verified/summary.json",
+      "snapshot": "docs/results/outputs/mechanism_validation_audit/mechanism_review_20261024_verified/summary.json",
+      "bytes": 3623,
+      "sha256": "6872bb14bcdeb3032993838f34726101f26597b53d1b6443953e87738200ab34",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/mgi_evidence/mgi_evidence_20261023/summary.json",
+      "snapshot": "docs/results/outputs/mgi_evidence/mgi_evidence_20261023/summary.json",
+      "bytes": 2270,
+      "sha256": "b36670ee57f7cd847a8b3f382c2eef70022997b42d1e12f59f56de011e1dfb80",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/mouse_gap_audit/mouse_gaps_20261023/summary.json",
+      "snapshot": "docs/results/outputs/mouse_gap_audit/mouse_gaps_20261023/summary.json",
+      "bytes": 2738,
+      "sha256": "5f8bc415b9602547d42afa3ffac145e36277f42ae710a9ce96a07399e5c075f6",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/nhanes_network_research/nhanes_network_20261027_v1/decision.json",
+      "snapshot": "docs/results/outputs/nhanes_network_research/nhanes_network_20261027_v1/decision.json",
+      "bytes": 698,
+      "sha256": "13d436a6849ad924bb89eaeb73e19db9532090c1439c95e7a127dc528a434571",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/orphadata/orphadata_20261020/summary.json",
+      "snapshot": "docs/results/outputs/orphadata/orphadata_20261020/summary.json",
+      "bytes": 8752,
+      "sha256": "fa9363c5daebec903e25d5bd14ae65eb223364665727698bc949ab4633c6d4a0",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/phenotype_gaps/clingen_gaps_20261020/summary.json",
+      "snapshot": "docs/results/outputs/phenotype_gaps/clingen_gaps_20261020/summary.json",
+      "bytes": 7579,
+      "sha256": "ac8f500784bf0cdb7810be050f790bd50519ae4c68092384d3c60c15dd18de79",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/reactome_snapshot/reactome_v97_complete_20261023/summary.json",
+      "snapshot": "docs/results/outputs/reactome_snapshot/reactome_v97_complete_20261023/summary.json",
+      "bytes": 7511,
+      "sha256": "9840b422ac8574f8d95ddf1eb8156884237da514f8901b62d25cd2a9754b814d",
+      "kind": "historical_summary"
+    },
+    {
+      "source": "outputs/reactome_snapshot/reactome_v97_complete_20261023_final/summary.json",
+      "snapshot": "docs/results/outputs/reactome_snapshot/reactome_v97_complete_20261023_final/summary.json",
+      "bytes": 7511,
+      "sha256": "9840b422ac8574f8d95ddf1eb8156884237da514f8901b62d25cd2a9754b814d",
+      "kind": "historical_summary"
+    }
+  ],
+  "count": 281,
+  "total_bytes": 2476691,
+  "raw_data_included": false,
+  "sealed_sources_modified": false,
+  "complete_runtime_backup": false
+}

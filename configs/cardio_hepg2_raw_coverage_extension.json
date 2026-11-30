@@ -1,0 +1,41 @@
+{
+  "no_strict_gate_relaxation": true,
+  "primary_review": [
+    "HMGCR",
+    "TARS2"
+  ],
+  "private_gateway": "docs/cardio_cohort_gateway.md",
+  "reason": "raw_HepG2_labels_cover14_old_candidates; prior_filtered_PIE_index_only4; metadata_based_include_all_before_expression_analysis",
+  "source_target_counts": {
+    "ABCG1": 57,
+    "ALDOA": 98,
+    "ARPC2": 99,
+    "ATP1A1": 27,
+    "BUD13": 28,
+    "CNN2": 75,
+    "HMGCR": 29,
+    "LST1": 72,
+    "MYC": 52,
+    "PARS2": 66,
+    "POLG": 24,
+    "PSMB4": 70,
+    "PSMG3": 129,
+    "TARS2": 62
+  },
+  "targets": [
+    "ABCG1",
+    "ALDOA",
+    "ARPC2",
+    "ATP1A1",
+    "BUD13",
+    "CNN2",
+    "HMGCR",
+    "LST1",
+    "MYC",
+    "PARS2",
+    "POLG",
+    "PSMB4",
+    "PSMG3",
+    "TARS2"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "name": "legacy_screen_L2_logistic_rank_fusion",
+  "training_assay": "data/processed/cardio_source_repair/source_repair_cycle_20261027_v1/assays/LDL_rich_measured.parquet",
+  "training_endpoint": "Emmer2021_Huh7_LDL_uptake_lipoprotein_rich_primary",
+  "training_label": "author_negative_FDR_lt_0.05_KO_reduces_uptake",
+  "negative_label_interpretation": "assayed_not_detected_at_author_threshold_not_disease_negative",
+  "features": ["hiphive", "pops_cad2022", "lipid_mechanism"],
+  "feature_transform": "one_minus_frozen_candidate_rank_minus_one_divided_by_candidate_count_minus_one",
+  "model": {"algorithm": "LogisticRegression", "penalty": "l2", "C": 1.0, "class_weight": "balanced", "solver": "lbfgs", "max_iter": 1000, "random_state": 42, "fit_intercept": true},
+  "hyperparameter_search": false,
+  "training_outcomes_previously_exposed": true,
+  "new_functional_results_used_for_fitting": false,
+  "train_test_gene_overlap": "expected_same_genes_across_studies;study_experiments_disjoint;not_novel_gene_generalization",
+  "test_studies": ["goedeke2021", "lucero2022"],
+  "primary_test": "Goedeke_author_directional_active_hits_recovery_at_measured100",
+  "secondary_tests": ["measured500_recovery", "Lucero_continuous_readout_in_top100_and500_and_Spearman"],
+  "probability_interpretation": "legacy_cell_screen_detection_score_not_clinical_disease_probability",
+  "new_query_use": "disabled_until_all_base_rankings_recomputed_for_matching_query",
+  "automatic_default_promotion": false,
+  "clinical_prediction": false
+}

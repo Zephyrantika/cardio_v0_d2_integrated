@@ -1,0 +1,51 @@
+{
+  "advancement_gate_passed": false,
+  "baseline_AP": 0.013384770471528553,
+  "default_changed": false,
+  "independently_blind": false,
+  "matched_source_null": {
+    "draws": 0,
+    "performed": false,
+    "reason": "no_positive_primary_AP_signal"
+  },
+  "modules_retested": false,
+  "new_functional_studies": 0,
+  "next_action": "retain_C0_use_transfer_as_diagnostic_only",
+  "no_borrowed_positive_AP": 0.007725714859013684,
+  "no_borrowed_positive_baseline_AP": 0.010145660888503116,
+  "parameter_search": false,
+  "primary_AP": 0.008327680798351871,
+  "primary_bootstrap_difference_high": 0.004036732677403152,
+  "primary_bootstrap_difference_low": -0.03165502899970574,
+  "rules": [
+    {
+      "passed": false,
+      "rule": "primary_relative_AP_gain_at_least_10pct"
+    },
+    {
+      "passed": false,
+      "rule": "primary_top500_not_lower"
+    },
+    {
+      "passed": false,
+      "rule": "no_borrowed_positive_AP_above_C0"
+    },
+    {
+      "passed": false,
+      "rule": "no_borrowed_positive_AP_above_lookup_fusion"
+    },
+    {
+      "passed": false,
+      "rule": "primary_bootstrap_difference_lower_positive"
+    },
+    {
+      "passed": false,
+      "rule": "three_study_median_AP_differences_positive"
+    },
+    {
+      "passed": true,
+      "rule": "primary_AP_above_fixed_shuffled_source_control"
+    }
+  ],
+  "test_study_labels_used_for_training": false
+}

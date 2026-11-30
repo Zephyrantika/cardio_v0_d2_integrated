@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "run_id": "joint_mechanism_20261114_v1",
+  "seed": 20261114,
+  "plan": "docs/cardio_joint_mechanism_plan_20261114.md",
+  "processed": "data/processed/cardio_joint/joint_mechanism_20261114_v1",
+  "output": "outputs/cardio_joint/joint_mechanism_20261114_v1",
+  "baseline_config": "configs/cardio_simplified.yaml",
+  "pool_dir": "data/processed/cardio_public_background/public_background_20261101_v1/pools",
+  "ontology_edges": "data/processed/hpo_edges.parquet",
+  "candidate_catalog": "data/processed/candidate_scope/candidate_scope_20261023/candidates.parquet",
+  "functional_data": "data/processed/cardio_source_repair/source_repair_cycle_20261027_v1/assays",
+  "perturbation_data": "data/processed/cardio_evidence_review/review_20261027_v1",
+  "cohort_config": "configs/cardio_repair_program.json",
+  "historical_rankings": "data/processed/cardio_full_program/full_program_20261102_v1/gene_rankings.parquet",
+  "queries": [
+    {"name": "lipid", "hpo_ids": ["HP:0003141"], "weights": [1.0]},
+    {"name": "urate", "hpo_ids": ["HP:0002149"], "weights": [1.0]},
+    {"name": "inflammation", "hpo_ids": ["HP:0011227"], "weights": [1.0]},
+    {"name": "lipid_inflammation", "hpo_ids": ["HP:0003141", "HP:0011227"], "weights": [0.5, 0.5]}
+  ],
+  "solver": {"continuation": 0.7, "tolerance": 1e-10, "max_iterations": 500, "trajectory_steps": 20},
+  "sparse": {"calibration_draws": 32, "positive_gene_quantile": 0.95, "primary_factor": 0.1, "sensitivity_factors": [0.03, 0.3]},
+  "modules": {"minimum_genes": 5, "maximum_genes": 150},
+  "nulls": {"draws": 199, "batch_size": 8, "methods": ["C0_clamped_Leiden", "J1_joint_sparse", "J2_no_pathway"]},
+  "stability": {"runs_per_mode": 20, "drop_fraction": 0.15, "edge_noise_sigma": 0.1, "minimum_mean_jaccard": 0.6, "core_frequency": 0.8},
+  "contribution": {"nodes_per_query_method": 4, "maximum_path_edges": 6},
+  "evaluation": {"assays": ["LDL_rich", "LDL_depleted", "neutral_lipid_basal"], "queries": ["lipid", "lipid_inflammation"], "top_k": [10, 20, 100, 500], "bootstrap_draws": 500, "all_existing_outcomes_exposed": true},
+  "policy": {"private_data_used": false, "automatic_default_promotion": false, "new_blind_validation": false, "protein_layer": "NCBI_gene_proxy_for_protein_interactions"}
+}

@@ -1,0 +1,26 @@
+{
+  "archive_sha256": "e429dbd4d25d8194292b20119d3a1538195ba8853c20708993032500605b195e",
+  "clinical_validity_established": false,
+  "files_sealed": 119,
+  "live_state_after_completion": "resume_pointer_updated_to_new_entry_historical_snapshot_preserved",
+  "manifest_sha256": "5cab983a49a0723d365fe773181e593faf5b97a4b2f5fe003b1a8087fa7fbfe9",
+  "public_and_synthetic_only": true,
+  "report": "docs\\cardio_public_translation_results.md",
+  "resume_entry": "CARDIO_CURRENT_ENTRY.md",
+  "resume_entry_sha256": "8d6711a41233a3eca46fea0bda72c76a2d0fbdaebabf575f784c464cc65f0761",
+  "run_id": "public_translation_20261027_v1",
+  "status": "complete",
+  "versions_at_delivery": {
+    "distributions": {
+      "PyYAML": "6.0.3",
+      "igraph": "1.0.0",
+      "leidenalg": "0.12.0",
+      "numpy": "2.4.6",
+      "pandas": "3.0.5",
+      "pyarrow": "25.0.0",
+      "scipy": "1.17.1"
+    },
+    "platform": "Windows-10-10.0.26200-SP0",
+    "python": "3.11.15"
+  }
+}

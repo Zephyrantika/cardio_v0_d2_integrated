@@ -1,0 +1,34 @@
+{
+  "default_changed": false,
+  "model_trained": false,
+  "preparation": {
+    "anchor_depth": 4,
+    "checks": {
+      "no_giant_family": false,
+      "no_unknown_main_labels": true,
+      "sufficient_families": true,
+      "sufficient_fold_queries": false
+    },
+    "eligible_for_training": false,
+    "families": 3,
+    "fold_diseases": {
+      "0": 6009,
+      "1": 1,
+      "2": 1
+    },
+    "input_diseases": 6035,
+    "largest_family": 6009,
+    "largest_family_fraction": 0.9996672766594576,
+    "ontology_edge_scope": "explicit_is_a_no_name_or_xref_merging",
+    "output_diseases": 6011,
+    "qualified_source_assertions": 6457,
+    "qualified_unique_pairs": 6456,
+    "removed_diseases": 24,
+    "shared_diseases": 7119,
+    "source_PMid_temporal_independence": "not_established_DG_records_lack_PMID_and_dates",
+    "source_assertions": 12630,
+    "unqualified_source_assertions": 6173,
+    "unresolved_identifiers": 0
+  },
+  "status": "stopped_no_safe_family_development_split"
+}

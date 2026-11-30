@@ -1,0 +1,17 @@
+{
+  "all_existing_benchmarks_exposed": true,
+  "clinical_validation": false,
+  "default_changed": false,
+  "fitted_parameters": 0,
+  "independent_validation": false,
+  "max_sampled_rss_bytes": 801099776,
+  "method_selection_from_outer_labels": false,
+  "multiplicity_corrected": false,
+  "operator_comparisons_descriptive": true,
+  "qualifying_backgrounds": [],
+  "score_batches": 702,
+  "scored_query_background_pairs": 5568,
+  "semantic_controls_not_fused": true,
+  "status": "complete_finite_two_by_two_trial",
+  "summed_batch_seconds": 930.197851001285
+}

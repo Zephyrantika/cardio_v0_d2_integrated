@@ -1,0 +1,45 @@
+{
+  "run_id": "broad_evidence_20261124_v1",
+  "seed": 20261124,
+  "plan": "docs/cardio_broad_evidence_protocol_20261124.md",
+  "raw": "data/raw/cardio_broad_evidence/broad_evidence_20261124_v1",
+  "processed": "data/processed/cardio_broad_evidence/broad_evidence_20261124_v1",
+  "output": "outputs/cardio_broad_evidence/broad_evidence_20261124_v1",
+  "parent": "outputs/cardio_seed_recovery/seed_recovery_20261121_v1/completion_manifest.json",
+  "task_config": "configs/cardio_task_evidence.json",
+  "seed_processed": "data/processed/cardio_seed_recovery/seed_recovery_20261121_v1",
+  "recovery": "data/processed/cardio_condition_recovery/condition_recovery_20261117_v2",
+  "completion": "data/processed/cardio_data_completion/data_completion_20261118_v1",
+  "scope": {
+    "phenotypes": "data/processed/background_expansion/source_phenotypes.parquet",
+    "genes": "data/processed/background_expansion/source_genes.parquet",
+    "allowed": "data/processed/background_scope/scope_20261022_final/fold_0/all_disease/allowed_diseases.parquet",
+    "embargo": "data/processed/background_expansion/fold_0/embargo.parquet",
+    "lineage": "data/processed/evidence_channels/channels_20261023/fold_0/phenotype_gene_edges.parquet",
+    "candidates": "data/processed/candidate_scope/candidate_scope_20261023/candidates.parquet",
+    "benchmark": "data/processed/cardiovascular_disease_samples.parquet"
+  },
+  "hgnc": "data/raw/gene_validity/clingen-2026-10-20/hgnc_complete_set.txt",
+  "source": {
+    "url": "https://ftp.ebi.ac.uk/pub/databases/intact/complex/current/complextab/9606.tsv",
+    "filename": "ComplexPortal_human_20261124.tsv",
+    "maximum_bytes": 16777216
+  },
+  "staged_source": {
+    "path": "data/interim/cardio_broad_evidence/broad_evidence_20261124_v1/transport_complex_proxy.tsv",
+    "headers": "data/interim/cardio_broad_evidence/broad_evidence_20261124_v1/transport_complex_proxy.headers",
+    "sha256": "f9e977e0cce4f518de066eb267c70cabc2f8c1e659cfc1c164fbee41d4380d53",
+    "transport": "existing_local_system_proxy_native_curl_complete_range"
+  },
+  "methods": ["C0", "C0_complex_all", "C0_complex_task"],
+  "complex_fraction": 0.1,
+  "complex_evidence": "ECO:0000353",
+  "queries": [
+    {"name": "lipid", "hpo_ids": ["HP:0003141"], "weights": [1.0]},
+    {"name": "lipid_inflammation", "hpo_ids": ["HP:0003141", "HP:0011227"], "weights": [0.5, 0.5]}
+  ],
+  "primary_endpoints": [{"assay": "LDL_rich", "direction": "any"}, {"assay": "goedeke2021", "direction": "decrease"}],
+  "solver": {"continuation": 0.7, "tolerance": 1e-10, "max_iterations": 500, "trajectory_steps": 20},
+  "evaluation": {"top_k": [10, 20, 100, 500]},
+  "policy": {"default_changed": false, "heldout_labels_in_graph": false, "parameter_search": false, "new_independent_validation": false, "external_only_assets_in_graph": false, "modules_retested": false}
+}

@@ -1,0 +1,13 @@
+{
+  "input_member_tokens": 10974,
+  "input_modules": 452,
+  "output_members": 10949,
+  "output_modules": 451,
+  "reason_counts": {
+    "disease_outside_local_cohort": 1,
+    "fold_disagreement": 160
+  },
+  "removed_member_tokens": 25,
+  "removed_modules": 1,
+  "unresolved_records": 1
+}

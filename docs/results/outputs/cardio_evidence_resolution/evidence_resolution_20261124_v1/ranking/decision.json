@@ -1,0 +1,23 @@
+{
+  "additional_ic_fix": "counterfactual_diagnostic_only; new_reference_IC_would_need_qualification_not_result_picking",
+  "c0_top500_hits": 626,
+  "clinical_validation": false,
+  "default_changed": false,
+  "extra_gate_stopped": "no_prespecified_independent_confidence_rule; avoid third candidate",
+  "fitted_parameters": 0,
+  "formal_candidates": 2,
+  "improved_mrr_folds": 2,
+  "max_sampled_rss_bytes": 685678592,
+  "new_independent_validation": false,
+  "oracle_bound_not_a_model_metric": true,
+  "score_batch_seconds": 667.609597098548,
+  "score_batches": 938,
+  "score_queries": 7450,
+  "selected_rule": "C0_top500_semantic",
+  "semantic_top500_hits": 492,
+  "status": "no_supported_default_upgrade",
+  "top500_reorder_is_optional_coverage_mode_only": true,
+  "union_hits": 727,
+  "union_recall_macro": 0.3014359194170596,
+  "union_set_size_mean": 803.2880411487355
+}

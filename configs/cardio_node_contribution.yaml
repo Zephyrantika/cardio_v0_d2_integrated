@@ -1,0 +1,39 @@
+schema_version: 1
+run_id: contribution_20261027_v1
+baseline_config: configs/cardio_simplified.yaml
+baseline_run: outputs/cardio_simplified/simplified_compare_20261026_final
+review_run: outputs/cardio_evidence_review/review_20261027_v1
+review_data: data/processed/cardio_evidence_review/review_20261027_v1
+output: outputs/cardio_node_contribution/contribution_20261027_v1
+processed: data/processed/cardio_node_contribution/contribution_20261027_v1
+target_selection: all_56_genes_in_both_preexisting_stable_clamped_modules
+expected_modules: {M005: 45, M008: 11}
+seed: 42
+ablation:
+  primary: remove_all_incident_edges_then_rebuild_relation_normalization
+  primary_signal: raw_boundary_potential_sum_of_other_genes_in_own_original_module
+  exclude_deleted_gene_from_before_and_after_signal: true
+  match_modules_after_removing_deleted_gene_from_both_reference_and_found_sets: true
+  fixed_kernel_zero_clamp_diagnostic: all_56_genes_unperturbed_graph_only
+  numerical_sign_gate: sum_error_bound_from_free_equation_residual_over_one_minus_continuation
+  compare_across_module_raw_effect_ranks: false
+robustness:
+  edge_noise_runs: 20
+  network_subsample_runs: 20
+  leiden_seed_runs: 10
+  parent_disturbance_stream_replayed: true
+  signal_sign_robustness_uses_leiden_seed_duplicates: false
+  hpo_dropout_evaluable: false
+  positive_effect_frequency_each_graph_mode: 0.8
+  remaining_module_minimum_mode_jaccard: 0.6
+  remaining_core_frequency_each_mode: 0.8
+  remaining_core_minimum_genes: 5
+ranking:
+  change_fusion_ranking: false
+  contribution_order: within_original_module_relative_signed_signal_drop_descending_then_numeric_gene_id
+  priority_gate: positive_above_numerical_bound_AND_positive_in_at_least_80_percent_each_graph_mode_AND_remaining_module_passes_retention_gate
+validation:
+  labels_used: false
+  independent_validation_records: 0
+  biological_knockout_equivalence: false
+  clinical_accuracy_claim: false

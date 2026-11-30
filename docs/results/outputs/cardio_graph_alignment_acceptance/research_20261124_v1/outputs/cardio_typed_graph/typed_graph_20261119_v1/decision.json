@@ -1,0 +1,31 @@
+{
+  "both_gate_modules": 0,
+  "candidate_modules": 100,
+  "causal_biology_demonstrated": false,
+  "clinical_validation_complete": false,
+  "default_changed": false,
+  "draft_complete": false,
+  "independent_studies_added": 0,
+  "phenotype_q_pass": 0,
+  "projected_association_directness_resolved": false,
+  "protein_layer": "NCBI_gene_proxy",
+  "ranking": [
+    {
+      "descriptive_ranking_gate": false,
+      "method": "T0_typed"
+    },
+    {
+      "descriptive_ranking_gate": false,
+      "method": "T1_roles"
+    },
+    {
+      "descriptive_ranking_gate": false,
+      "method": "T2_specific"
+    },
+    {
+      "descriptive_ranking_gate": false,
+      "method": "T3_active"
+    }
+  ],
+  "stable_modules": 31
+}

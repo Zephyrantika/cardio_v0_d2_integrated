@@ -1,0 +1,136 @@
+{
+  "balanced_sparse_vs_PCA": {
+    "ci95": [
+      -0.04838316319678556,
+      0.0624945509025528
+    ],
+    "delta": 0.008194476420705255
+  },
+  "external_review": {
+    "PESA_MESA_same_direction_both_q_pass": 0,
+    "PESA_evaluation_people": 78,
+    "PESA_outcomes_previously_exposed": true,
+    "existing_q_pass": 39,
+    "existing_tests": 199,
+    "new_cohort_endpoint_differs_from_PESA": true,
+    "new_cohort_used_in_training": false,
+    "new_q_pass": 14,
+    "new_tests_including_sensitivity": 108,
+    "primary": {
+      "analysis": "age_sex_batch_primary",
+      "cohort_id": "GSE202625",
+      "covariates": [
+        "age",
+        "sex",
+        "sequencing_batch"
+      ],
+      "design_rank": 7,
+      "df": 44,
+      "effect": -0.3044145861,
+      "endpoint_id": "CCTA_severe_CAD_vs_no_detectable_CAD",
+      "graph_arm": "knowledge_reference",
+      "module_id": "M006",
+      "module_key": "knowledge_reference|lipid:M006",
+      "n": 52,
+      "n_input": 52,
+      "n_missing": 0,
+      "original_branch": "lipid",
+      "p_value": 0.0396938514,
+      "p_value_interpretation": "single_registered_two_sided_module_test_new_cohort_association_not_clinical_validation",
+      "passes_graph_and_seed_gate": true,
+      "q_value": 0.1779399947,
+      "registered_primary": true,
+      "status": "tested_approximate_partial_spearman"
+    }
+  },
+  "full_tests": "1076 passed, 1 warning in 95.74s (0:01:35)",
+  "prediction_metrics": [
+    {
+      "arm": "age_sex_L2",
+      "balanced_accuracy": 0.329195205479452,
+      "macro_f1": 0.2784055100387143,
+      "multiclass_log_loss": 1.2172610654809797,
+      "ordinal_mae": 1.2020460358056266,
+      "recall_class0": 0.625,
+      "recall_class1": 0.0,
+      "recall_class2": 0.0,
+      "recall_class3": 0.6917808219178082
+    },
+    {
+      "arm": "age_sex_balanced",
+      "balanced_accuracy": 0.37698058675525004,
+      "macro_f1": 0.25843859080931303,
+      "multiclass_log_loss": 1.3355771877792957,
+      "ordinal_mae": 1.2915601023017902,
+      "recall_class0": 0.6911764705882353,
+      "recall_class1": 0.7551020408163265,
+      "recall_class2": 0.0,
+      "recall_class3": 0.06164383561643835
+    },
+    {
+      "arm": "expression32_L2",
+      "balanced_accuracy": 0.35866483579733266,
+      "macro_f1": 0.3445175964333201,
+      "multiclass_log_loss": 1.2728580951959565,
+      "ordinal_mae": 1.0997442455242967,
+      "recall_class0": 0.6323529411764706,
+      "recall_class1": 0.16326530612244897,
+      "recall_class2": 0.05,
+      "recall_class3": 0.589041095890411
+    },
+    {
+      "arm": "pca32_balanced",
+      "balanced_accuracy": 0.3436137811288899,
+      "macro_f1": 0.3265010588335566,
+      "multiclass_log_loss": 1.3409533709096433,
+      "ordinal_mae": 1.1611253196930946,
+      "recall_class0": 0.4632352941176471,
+      "recall_class1": 0.42857142857142855,
+      "recall_class2": 0.13333333333333333,
+      "recall_class3": 0.3493150684931507
+    },
+    {
+      "arm": "genes500_elasticnet",
+      "balanced_accuracy": 0.3260501460858316,
+      "macro_f1": 0.317288211115961,
+      "multiclass_log_loss": 1.6214278954416474,
+      "ordinal_mae": 1.156010230179028,
+      "recall_class0": 0.5441176470588235,
+      "recall_class1": 0.061224489795918366,
+      "recall_class2": 0.11666666666666667,
+      "recall_class3": 0.5821917808219178
+    },
+    {
+      "arm": "genes500_elasticnet_balanced",
+      "balanced_accuracy": 0.3668593122180379,
+      "macro_f1": 0.3623281286874821,
+      "multiclass_log_loss": 1.3415457250033505,
+      "ordinal_mae": 1.1713554987212276,
+      "recall_class0": 0.4485294117647059,
+      "recall_class1": 0.30612244897959184,
+      "recall_class2": 0.23333333333333334,
+      "recall_class3": 0.4794520547945205
+    }
+  ],
+  "private_data_used": false,
+  "release_id": "focused_improvement_20261031_v1",
+  "scientific_audit": {
+    "OOF_metrics_recomputed": true,
+    "OOF_people_per_arm": 391,
+    "association_minimum_people": 20,
+    "classification_is_not_IVUS_prediction": true,
+    "context_fit_uses_outcomes": false,
+    "context_training_and_evaluation_disjoint": true,
+    "module_registry_entries": 80,
+    "new_cohort_sample_matrix_alignment": true,
+    "new_exploratory_q_pass_module_keys": 7,
+    "new_exploratory_q_pass_rows": 14,
+    "new_exploratory_q_pass_unique_gene_sets": 5,
+    "overlapping_modules_are_not_independent_replications": true,
+    "status": "passed",
+    "unique_full_gene_sets": 65
+  },
+  "scientific_defaults_replaced": false,
+  "scope": "public_development_and_new_endpoint_module_association_not_clinical_validation",
+  "status": "complete"
+}

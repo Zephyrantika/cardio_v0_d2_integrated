@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "run_id": "two_case_bridge_20261114_v1",
+  "inputs": {
+    "dhcr24_card": "data/processed/cardio_perturbation_transcriptome/perturbation_transcriptome_20261106_v1/focus_cards.parquet",
+    "dhcr24_programs": "data/processed/cardio_perturbation_transcriptome/perturbation_transcriptome_20261106_v1/program_responses.parquet",
+    "dhcr24_effects": "data/processed/cardio_perturbation_transcriptome/perturbation_transcriptome_20261106_v1/gene_effects.parquet",
+    "dhcr24_samples": "data/processed/cardio_perturbation_transcriptome/perturbation_transcriptome_20261106_v1/sample_design.parquet",
+    "dhcr24_uptake": "data/processed/cardio_perturbation_transcriptome/perturbation_transcriptome_20261106_v1/existing_uptake_crosscheck.parquet",
+    "hmgcr_card": "data/processed/cardio_program_specificity/program_specificity_20261110_v1/mechanism_evidence_summary.parquet",
+    "hmgcr_uptake": "data/processed/cardio_endpoint_concordance/endpoint_concordance_20261106_v1/focus_condition_results.parquet"
+  },
+  "parents": [
+    "outputs/cardio_perturbation_transcriptome/perturbation_transcriptome_20261106_v1/completion_manifest.json",
+    "outputs/cardio_program_specificity/program_specificity_20261110_v1/completion_manifest.json",
+    "outputs/cardio_endpoint_concordance/endpoint_concordance_20261106_v1/completion_manifest.json"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "version_date": "2026-11-24",
+  "state_contract": "Resolve actual completion and scientific decisions from the registered manifests; file existence alone is not completion.",
+  "entry": "CARDIO_NEXT_ENTRY.md",
+  "implementation_plan": "docs/cardio_next_cycle_plan_20261124.md",
+  "execution_notes": "docs/cardio_next_execution_notes_20261124.md",
+  "default_method": "C0_clamped_Leiden",
+  "query_script": "scripts/query_cardio_next.py",
+  "query_config": "configs/cardio_next_inference.json",
+  "candidate_genes": 65692,
+  "java_or_official_HiPhive_required_for_default_query": false,
+  "historical_cardio_system_CLI_is_current_C0_entry": false,
+  "delivery_run": "next_cycle_20261124_v1",
+  "delivery_manifest": "outputs/cardio_next/next_cycle_20261124_v1/completion_manifest.json",
+  "full_test_receipt": "outputs/cardio_next/next_cycle_20261124_v1/pytest_receipt.json",
+  "source_inventory": "outputs/cardio_next/next_cycle_20261124_v1/git_source_inventory.parquet",
+  "results_report": "docs/cardio_next_results_20261124.md",
+  "children": {
+    "shared_supervision": {
+      "run_id": "shared_supervision_20261124_v4",
+      "runner": "scripts/run_cardio_shared_supervision_transfer.py",
+      "manifest": "outputs/cardio_shared_supervision/shared_supervision_20261124_v4/completion_manifest.json",
+      "decision": "outputs/cardio_shared_supervision/shared_supervision_20261124_v4/decision.json"
+    },
+    "node_calibrated_modules": {
+      "run_id": "node_calibrated_20261124_v1",
+      "manifest": "outputs/cardio_node_calibrated_modules/node_calibrated_20261124_v1/completion_manifest.json",
+      "decision": "outputs/cardio_node_calibrated_modules/node_calibrated_20261124_v1/decision.json"
+    },
+    "next_evidence": {
+      "run_id": "next_evidence_20261124_v1",
+      "manifest": "outputs/cardio_next_evidence/next_evidence_20261124_v1/completion_manifest.json",
+      "summary": "outputs/cardio_next_evidence/next_evidence_20261124_v1/summary.json"
+    }
+  },
+  "inference_archive": "dist/cardio_next_inference_20261124_v1.zip",
+  "research_archive": "dist/cardio_next_research_20261124_v1.zip",
+  "archive_status_source": "Each archive has its own .receipt.json; Linux execution status is recorded separately.",
+  "new_independent_clinical_validation": false,
+  "automatic_default_promotion": false,
+  "raw_sources_public_redistribution_authorized": false
+}

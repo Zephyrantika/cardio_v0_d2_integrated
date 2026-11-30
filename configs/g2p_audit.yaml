@@ -1,0 +1,31 @@
+includes:
+  - orphadata_audit.yaml
+
+g2p_audit:
+  raw_dir: "${PHENOTYPE_NETWORK_RAW_DIR:-data/raw}/g2p/cardiac-2026-10-20"
+  interim_dir: "${PHENOTYPE_NETWORK_INTERIM_DIR:-data/interim}/g2p"
+  processed_dir: "${PHENOTYPE_NETWORK_PROCESSED_DIR:-data/processed}/g2p"
+  outputs_dir: "${PHENOTYPE_NETWORK_OUTPUTS_DIR:-outputs}/g2p"
+  orphadata_run_id: orphadata_20261020
+  accepted_confidences: [definitive, strong, moderate]
+  external_validation_policy: never_read
+  phenotype_policy: assertion_scoped_only
+  disease_policy: all_supplied_identifiers_concordant
+  hierarchy_transfer: forbidden
+  sources:
+    cardiac:
+      url: https://www.ebi.ac.uk/gene2phenotype/api/panel/Cardiac/download/
+      filename: cardiac.csv
+      max_bytes: 5000000
+    panels:
+      url: https://www.ebi.ac.uk/gene2phenotype/api/panels/
+      filename: panels.json
+      max_bytes: 1000000
+    site:
+      url: https://www.ebi.ac.uk/gene2phenotype/
+      filename: site.html
+      max_bytes: 1000000
+    terms:
+      url: https://www.ebi.ac.uk/about/terms-of-use/
+      filename: ebi_terms.html
+      max_bytes: 3000000

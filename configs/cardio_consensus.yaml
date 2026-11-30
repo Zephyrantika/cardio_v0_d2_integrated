@@ -1,0 +1,53 @@
+schema_version: 1
+run_id: lipid_consensus_20261027_v1
+baseline_config: configs/cardio_simplified.yaml
+parent_branch: outputs/cardio_branch_modules/branch_modules_20261027_v1
+parent_diagnostics: outputs/cardio_diagnostics/signal_edge_diagnostics_20261027_v1
+processed: data/processed/cardio_consensus/lipid_consensus_20261027_v1
+output: outputs/cardio_consensus/lipid_consensus_20261027_v1
+branch: lipid
+hpo_id: 'HP:0003141'
+partition_seed: 42
+seed_roots:
+  construction: 2026102701
+  evaluation_graphs: 2026102702
+  construction_variations: 2026102703
+  evaluation_partition: 2026102704
+ensemble:
+  modes: [edge_noise, network_subsample]
+  runs_per_mode: 10
+  total_runs: 20
+  partition: all_weighted_Leiden_communities_before_size_filter
+  coassignment_denominator: all_20_runs_absent_candidates_contribute_no_coassignment
+  conditional_joint_presence: diagnostic_only_never_selection
+  candidate_universe: current_center_top300_genes_top80_pathways
+  clustering: scipy_complete_linkage_on_one_minus_unconditional_coassignment
+  threshold: 0.80
+  numeric_tolerance: 1.0e-12
+  split_by_actual_center_graph_connectivity: true
+  size_bounds: inherit_min5_max150_genes
+  module_order: current_center_signal_mass_then_numeric_gene_ids
+  common_inner_schedule_across_graph_centers: true
+  refit_for_every_outer_graph: true
+evaluation:
+  modes: [edge_noise, network_subsample]
+  runs_per_mode: 20
+  algorithm_seed_runs: 10
+  seed_variation: consensus_rebuild_with_new20_inner_draws_and_new_partition_seed
+  outer_graph_seeds_disjoint_from_all_construction_draws: true
+  source_graph_and_perturbation_amplitudes: unchanged
+  methods: [weighted_leiden, ensemble_consensus]
+  primary: highest_signal_mass_M001_selected_before_evaluation
+  mean_jaccard_gate: 0.60
+  core_frequency: 0.80
+  minimum_core_genes: 5
+  primary_to_primary_and_original_M001_recovery: always_report
+  historical_M001_rescue_requires_base_and_both_mode_mean_J_ge_0_60: true
+  no_functional_outcome_tests: true
+  held_out_perturbations_are_independent_biological_data: false
+acceptance:
+  automatic_default_promotion: false
+  ranking_changed: false
+  clinical_prediction: false
+  functional_accuracy_improvement_established: false
+  new_holdout_seed_results_are_development_structure_only: true

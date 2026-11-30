@@ -1,0 +1,11 @@
+includes:
+  - ranking_diagnostics.yaml
+
+human_knowledge_audit:
+  # Match existing HPOA and gene-disease resources: do not mix releases.
+  release_tag: v2026-06-23
+  raw_dir: "${PHENOTYPE_NETWORK_RAW_DIR:-data/raw}/human_knowledge_audit/v2026-06-23-verified"
+  outputs_dir: "${PHENOTYPE_NETWORK_OUTPUTS_DIR:-outputs}/human_knowledge_audit"
+  bootstrap_iterations: 2000
+  profile_method: disease_bma_max
+  external_validation_policy: never_read
